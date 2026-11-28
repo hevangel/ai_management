@@ -3,11 +3,56 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-11-27T14:52:45.597932+00:00",
-  "total_posts": 938,
-  "total_comments": 504,
-  "total_replies": 374,
+  "generated_at": "2026-11-28T15:00:16.398466+00:00",
+  "total_posts": 943,
+  "total_comments": 506,
+  "total_replies": 375,
   "posts": [
+    {
+      "activity_id": "7532293336062341120",
+      "file": "posts/post_7532293336062341120.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532293336062341120/",
+      "posted_at": "2026-11-28T04:55:00+00:00",
+      "title": "Everyone can be a mordern day Da Vinci with the help of AI. Your imagination is…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7532125457639440384",
+      "file": "posts/post_7532125457639440384.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532125457639440384/",
+      "posted_at": "2026-11-27T17:55:00+00:00",
+      "title": "Gemini is my most favorite model of the month. It is not an objective benchmark,…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7532126702768902145",
+      "file": "posts/post_7532126702768902145.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532126702768902145/",
+      "posted_at": "2026-11-27T17:55:00+00:00",
+      "title": "Microsoft owns both Copilot and LinkedIn, but when I ask Copilot questions about…",
+      "likes": 2,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7532136712316313600",
+      "file": "posts/post_7532136712316313600.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532136712316313600/",
+      "posted_at": "2026-11-27T17:55:00+00:00",
+      "title": "When to prompt my AI agents vs my junior engineers depending on how much I trust…",
+      "likes": 0,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7532100072285843456",
+      "file": "posts/post_7532100072285843456.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532100072285843456/",
+      "posted_at": "2026-11-27T15:55:00+00:00",
+      "title": "With AI, you can build everything from scratch form first principle basis First…",
+      "likes": 3,
+      "comment_count": 0
+    },
     {
       "activity_id": "7531856438483329024",
       "file": "posts/post_7531856438483329024.json",

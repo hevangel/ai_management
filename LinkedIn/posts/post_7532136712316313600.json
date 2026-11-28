@@ -1,0 +1,53 @@
+{
+  "activity_id": "7532136712316313600",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532136712316313600/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-11-27T17:55:00+00:00",
+  "posted_at_hint": "21h",
+  "posted_at_approx": true,
+  "text": "When to prompt my AI agents vs my junior engineers depending on how much I trust them to get that particular job done, the goal is to minimize my human attention that I need to spend on babysitting them.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 0,
+  "reposts": 0,
+  "comment_count": 2,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Alexander N. Cutler, M.S.",
+        "profile_url": "https://www.linkedin.com/in/cutleralexander/",
+        "headline": "Deep Tech Operator | Synthetic Semantics"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-11-27T18:55:00+00:00",
+      "posted_at_hint": "20h",
+      "posted_at_approx": true,
+      "text": "I would argue the future of work in the Synthetic Age will not involve delegating production work to junior employees. I predict their role will shift to verification of work produced by seniors, who will specify tasks for machines to execute while retaining ultimate accountability over the outcome.",
+      "likes": 1,
+      "replies": [
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Horace Chan",
+            "profile_url": "https://www.linkedin.com/in/horacechan/",
+            "headline": "Using AI building the chips that power the AI."
+          },
+          "is_author_reply": true,
+          "posted_at": "2026-11-28T00:55:00+00:00",
+          "posted_at_hint": "(edited) 14h",
+          "posted_at_approx": true,
+          "text": "Alexander N. Cutler, M.S. this is a possibility. My junior acts like what a senior used to be now. And as a senior I act like a director or even VC now. Yeap.. I skipped over manager, it is just my chief of staff agent",
+          "likes": 0,
+          "replies": []
+        }
+      ]
+    }
+  ],
+  "scraped_at": "2026-11-28T14:55:00Z"
+}

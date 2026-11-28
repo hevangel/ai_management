@@ -1,0 +1,37 @@
+{
+  "activity_id": "7532126702768902145",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532126702768902145/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-11-27T17:55:00+00:00",
+  "posted_at_hint": "21h",
+  "posted_at_approx": true,
+  "text": "Microsoft owns both Copilot and LinkedIn, but when I ask Copilot questions about someone in tech, it doesn't know how to look up his information in LinkedIn.\n\nFAILED product integration.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Job K Joseph",
+        "profile_url": "https://www.linkedin.com/in/jobkjoseph/",
+        "headline": "Director - Hi-tech | Global Presales Leader | Enterprise Strategy | CXO Advisor | Thought Leader | Insight-Led Digital Transformation /Growth Partner"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-11-28T03:55:00+00:00",
+      "posted_at_hint": "11h",
+      "posted_at_approx": true,
+      "text": "Maybe it is because you dont have an enterprise copilot license? My office copilot can indeed gather #linkedin role/experience/employment history details when doing #prospect or company research.",
+      "likes": 1,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-11-28T14:55:00Z"
+}
