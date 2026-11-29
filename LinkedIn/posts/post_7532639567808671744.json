@@ -1,0 +1,68 @@
+{
+  "activity_id": "7532639567808671744",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532639567808671744/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-11-29T03:50:00+00:00",
+  "posted_at_hint": "11h",
+  "posted_at_approx": true,
+  "text": "With AI, I have lost patience doing any thing that doesn't add value to myself.\n\nThings that add value to me\n\n1. I learn something\n2. I make more money (now or potentially down the road)\n3. Build relationships with family and friends, and people I trust or care about\n4. I get enjoyment out of it\n\nIf anything that doesn't fit in those categories, I try to offload them to my AI as much as I can",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 7,
+  "reposts": 0,
+  "comment_count": 3,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Brandon Allen",
+        "profile_url": "https://www.linkedin.com/in/brandon-allen-621a41255/",
+        "headline": "Agentic AI | Systems Design Specialist"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-11-29T03:50:00+00:00",
+      "posted_at_hint": "11h",
+      "posted_at_approx": true,
+      "text": "AI brings you closer to humanity in the end, peculiar how that works, isn't it?",
+      "likes": 0,
+      "replies": [
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Horace Chan",
+            "profile_url": "https://www.linkedin.com/in/horacechan",
+            "headline": "Using AI building the chips that power the AI."
+          },
+          "is_author_reply": true,
+          "posted_at": "2026-11-29T04:50:00+00:00",
+          "posted_at_hint": "10h",
+          "posted_at_approx": true,
+          "text": "Brandon Allen surprisingly that Plato has the answer for this problem.",
+          "likes": 0,
+          "replies": []
+        },
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Debra G. Jaffe MSW",
+            "profile_url": "https://www.linkedin.com/in/debra-g-jaffe-msw-4b756034b/",
+            "headline": "Author / Speaker"
+          },
+          "is_author_reply": false,
+          "posted_at": "2026-11-29T14:16:00+00:00",
+          "posted_at_hint": "34m",
+          "posted_at_approx": true,
+          "text": "Brandon Allen AI is an extension of us. Created and modified by man. Its Flaws are ours. Why is anyone surprised?",
+          "likes": 0,
+          "replies": []
+        }
+      ]
+    }
+  ],
+  "scraped_at": "2026-11-29T14:50:00Z"
+}

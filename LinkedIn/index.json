@@ -3,11 +3,38 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-11-28T15:00:16.398466+00:00",
-  "total_posts": 943,
-  "total_comments": 506,
-  "total_replies": 375,
+  "generated_at": "2026-11-29T14:55:03.115399+00:00",
+  "total_posts": 946,
+  "total_comments": 507,
+  "total_replies": 377,
   "posts": [
+    {
+      "activity_id": "7532639567808671744",
+      "file": "posts/post_7532639567808671744.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532639567808671744/",
+      "posted_at": "2026-11-29T03:50:00+00:00",
+      "title": "With AI, I have lost patience doing any thing that doesn't add value to myself.…",
+      "likes": 7,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7532498282577698816",
+      "file": "posts/post_7532498282577698816.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532498282577698816/",
+      "posted_at": "2026-11-28T17:50:00+00:00",
+      "title": "We can throw away most of the pre-AI tutorials, they spend way too much time on…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7532484878282424320",
+      "file": "posts/post_7532484878282424320.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532484878282424320/",
+      "posted_at": "2026-11-28T16:50:00+00:00",
+      "title": "The sweet spot in using AI is actually one generation behind the absolute cuttin…",
+      "likes": 0,
+      "comment_count": 0
+    },
     {
       "activity_id": "7532293336062341120",
       "file": "posts/post_7532293336062341120.json",
