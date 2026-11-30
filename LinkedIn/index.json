@@ -3,11 +3,38 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-11-29T14:55:03.115399+00:00",
-  "total_posts": 946,
-  "total_comments": 507,
+  "generated_at": "2026-11-30T14:55:10.920884+00:00",
+  "total_posts": 949,
+  "total_comments": 509,
   "total_replies": 377,
   "posts": [
+    {
+      "activity_id": "7532970869761921025",
+      "file": "posts/post_7532970869761921025.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532970869761921025/",
+      "posted_at": "2026-11-30T01:55:04+00:00",
+      "title": "This is my latest universal prompt for Opus/Astra Read github issue #N, then wri…",
+      "likes": 6,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7532913439812243456",
+      "file": "posts/post_7532913439812243456.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532913439812243456/",
+      "posted_at": "2026-11-29T21:55:04+00:00",
+      "title": "With AI, executive is no longer the bottle neck The next bottleneck is communica…",
+      "likes": 2,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7532881976303812608",
+      "file": "posts/post_7532881976303812608.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532881976303812608/",
+      "posted_at": "2026-11-29T19:55:04+00:00",
+      "title": "How to make the AI lab lose money and benefit form it 1. Only join the cheapest…",
+      "likes": 1,
+      "comment_count": 0
+    },
     {
       "activity_id": "7532639567808671744",
       "file": "posts/post_7532639567808671744.json",

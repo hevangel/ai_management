@@ -1,0 +1,37 @@
+{
+  "activity_id": "7532913439812243456",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532913439812243456/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-11-29T21:55:04+00:00",
+  "posted_at_hint": "17h",
+  "posted_at_approx": true,
+  "text": "With AI, executive is no longer the bottle neck\n\nThe next bottleneck is communication.\n\nAgent to agent communication\nHuman to agent communication\nHuman to human communication\n\nEven with the help of AI, there is a limit of how much stuff you can hold in your brain.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Alexander N. Cutler, M.S.",
+        "profile_url": "https://www.linkedin.com/in/cutleralexander/",
+        "headline": "Deep Tech Operator | Regulatory Affairs | Synthetic Semantics"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-11-30T00:55:04+00:00",
+      "posted_at_hint": "14h",
+      "posted_at_approx": true,
+      "text": "Communication also including grace, \"soft skills\", humor, charm, appearance, too.\n\nThe law of the jungle.",
+      "likes": 1,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-11-30T14:55:04Z"
+}
