@@ -1,0 +1,21 @@
+{
+  "activity_id": "7533628389497405441",
+  "url": "https://www.linkedin.com/posts/horacechan_when-execution-is-free-thanks-the-ai-the-share-7533628389497405441-tO77/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-01T21:15:48+00:00",
+  "posted_at_hint": "18h",
+  "posted_at_approx": true,
+  "text": "When execution is free, thanks the AI, the bottleneck is shifted to computation resource, like CPU, RAM, disk space, and of course, the tokens consumption.\n\nTo a certain extent, tokens, CPU cycles, RAM and disk space are tradable, it is the good old computational space-time trade-offs in real life",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 6,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-02T15:15:48Z"
+}

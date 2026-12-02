@@ -1,0 +1,24 @@
+{
+  "activity_id": "7533802621598601217",
+  "url": "https://www.linkedin.com/posts/horacechan_i-am-starting-a-new-github-org-to-reverse-share-7533802621598601217-Qgw_/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-02T09:15:48+00:00",
+  "posted_at_hint": "6h",
+  "posted_at_approx": true,
+  "text": "I am starting a new github org to reverse distill all the computer textbooks from GPT and Claude using the table of content of those textbooks.\n\nI am pretty sure the LLM has read and remember all those computer textbooks in the pre-training data.\n\nA clean room rewrite of those textbook from the LLM doesn't violate any copyright law and I have something probably better and easier to read that the original textbook.\n\nWhat computer textbooks you would like to see? Please leave in the comments, I will add it to my to-do list\n\nhttps://lnkd.in/dp5J2gYy",
+  "post_type": "original",
+  "shared_article": {
+    "title": "reverse-distill-computer-textbooks",
+    "url": "https://lnkd.in/dp5J2gYy"
+  },
+  "reshared_post": null,
+  "likes": 7,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-02T15:15:48Z"
+}
