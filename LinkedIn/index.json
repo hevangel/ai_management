@@ -3,11 +3,38 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-02T15:16:04.408110+00:00",
-  "total_posts": 958,
-  "total_comments": 516,
+  "generated_at": "2026-12-03T14:57:22.051289+00:00",
+  "total_posts": 961,
+  "total_comments": 517,
   "total_replies": 377,
   "posts": [
+    {
+      "activity_id": "7534157862311448576",
+      "file": "posts/post_7534157862311448576.json",
+      "url": "https://www.linkedin.com/posts/horacechan_pretty-much-all-models-before-opus-45-cant-share-7534157862311448576-Qzs8/",
+      "posted_at": "2026-12-03T07:53:00+00:00",
+      "title": "Pretty much all models before Opus 4.5 can't code a 8080 in SystemVerilog When I…",
+      "likes": 7,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7534160201608900608",
+      "file": "posts/post_7534160201608900608.json",
+      "url": "https://www.linkedin.com/posts/horacechan_how-i-turn-myself-into-h-bot-i-am-giving-share-7534160201608900608-JEfk/",
+      "posted_at": "2026-12-03T07:53:00+00:00",
+      "title": "How I turn myself into H-bot - I am giving this presentation in the company to s…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534160633638961152",
+      "file": "posts/post_7534160633638961152.json",
+      "url": "https://www.linkedin.com/posts/horacechan_how-i-turn-myself-into-h-bot-slide-2-introduction-share-7534160633638961152-9HQ6/",
+      "posted_at": "2026-12-03T07:53:00+00:00",
+      "title": "How I turn myself into h-bot slide 2 - introduction of myself. The rest of the s…",
+      "likes": 3,
+      "comment_count": 0
+    },
     {
       "activity_id": "7533802621598601217",
       "file": "posts/post_7533802621598601217.json",

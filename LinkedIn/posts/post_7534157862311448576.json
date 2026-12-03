@@ -1,0 +1,37 @@
+{
+  "activity_id": "7534157862311448576",
+  "url": "https://www.linkedin.com/posts/horacechan_pretty-much-all-models-before-opus-45-cant-share-7534157862311448576-Qzs8/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-03T07:53:00+00:00",
+  "posted_at_hint": "7h •",
+  "posted_at_approx": true,
+  "text": "Pretty much all models before Opus 4.5 can't code a 8080 in SystemVerilog\n\nWhen I ask the LLM to code my 8080, I have made subtle changes to the spec I gave them. I try to catch who just memorize the code on the internet and who follow my instructions properly.\n\nLuna/Haiku are recalling, not a surprise, those are dumb models anyways.\n\nTerra/Sonnet above may not implement all the features correctly, but they don't recall\n\nThe surprise ones are Kimi, GLM and Deepseek, who claim themselves are Opus class, but all 3 of them are recalling.\n\nNo wonder people said those open source are not good in real workload. They just copy internet's code for you without thinking.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 7,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Parshuram Deshpande",
+        "profile_url": "https://www.linkedin.com/in/parshuram-deshpande-4455932b4/",
+        "headline": "VLSI EDA | Developing AI-Powered VLSI Flows"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-03T07:53:00+00:00",
+      "posted_at_hint": "7h",
+      "posted_at_approx": true,
+      "text": "Would love to see how Amazon Ergo performs on this too.",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-03T14:53:00Z"
+}
