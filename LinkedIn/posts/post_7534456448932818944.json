@@ -1,0 +1,33 @@
+{
+  "activity_id": "7534456448932818944",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534456448932818944/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-04T04:01:14+00:00",
+  "posted_at_hint": "11h",
+  "posted_at_approx": true,
+  "text": "Now your can ask your AI to make itself runs faster on AMD GPUs. #amd_brand_ambasaador",
+  "post_type": "reshare",
+  "shared_article": null,
+  "reshared_post": {
+    "author_headline": "GPU expert/ AMD Brand Ambassador",
+    "author_name": "Sergey Solovyev",
+    "author_profile_url": "https://www.linkedin.com/in/sergeysolovyev/",
+    "posted_at_hint": "20h",
+    "reshared_activity_id": "7534322007656579072",
+    "reshared_article": {
+      "title": "GitHub - ROCm/SuperAssembler: Macro Assembly Language for Python targeting the LLVM AMDGPU backend.",
+      "url": "https://github.com/ROCm/SuperAssembler"
+    },
+    "reshared_text": "Today we have released ROCm Super Assembler. if you thought that AMD GPUs lack a nice way to write ISA for it directly you were right.\n\nNot anymore. Now ROCm is giving you a python based Macro Assembler which is easy to integrate into a build flow and that allows to easily generate optimized kernels using full control of every hardware instruction.\n\nWe do support CDNA3 and CDNA4 for now, but there is more to come\n\nCongratulations to Fabian Wahlster and AMD Silo Assembler team for delivering this 🔥\n\nTell your agent about it!\nhttps://lnkd.in/eek_Dmw5",
+    "reshared_url": "https://www.linkedin.com/feed/update/urn:li:share:7534322007656579072/"
+  },
+  "likes": 9,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-04T15:01:14Z"
+}

@@ -3,11 +3,56 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-03T14:57:22.051289+00:00",
-  "total_posts": 961,
+  "generated_at": "2026-12-04T15:01:31.197829+00:00",
+  "total_posts": 966,
   "total_comments": 517,
   "total_replies": 377,
   "posts": [
+    {
+      "activity_id": "7534510701613101056",
+      "file": "posts/post_7534510701613101056.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534510701613101056/",
+      "posted_at": "2026-12-04T08:01:14+00:00",
+      "title": "What if Saul Goodman has a grand daughter and she studied philosophy Generating…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534513634635431936",
+      "file": "posts/post_7534513634635431936.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7534513634635431936/",
+      "posted_at": "2026-12-04T08:01:14+00:00",
+      "title": "ChatGPT dot is useless. It keep ask me for more directions after 2-3 rounds. It…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534515958107906048",
+      "file": "posts/post_7534515958107906048.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7534515958107906048/",
+      "posted_at": "2026-12-04T08:01:14+00:00",
+      "title": "AI Image Generation Tutorial Part 3 - The Storytelling Course Part 1 changed the…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534450537405108224",
+      "file": "posts/post_7534450537405108224.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7534450537405108224/",
+      "posted_at": "2026-12-04T04:01:14+00:00",
+      "title": "I thought I don't need to read code in this AI era And I just come across a scen…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534456448932818944",
+      "file": "posts/post_7534456448932818944.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7534456448932818944/",
+      "posted_at": "2026-12-04T04:01:14+00:00",
+      "title": "Now your can ask your AI to make itself runs faster on AMD GPUs. #amd_brand_amba…",
+      "likes": 9,
+      "comment_count": 0
+    },
     {
       "activity_id": "7534157862311448576",
       "file": "posts/post_7534157862311448576.json",

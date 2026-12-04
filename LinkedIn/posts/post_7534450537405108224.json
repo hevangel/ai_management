@@ -1,0 +1,21 @@
+{
+  "activity_id": "7534450537405108224",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534450537405108224/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-04T04:01:14+00:00",
+  "posted_at_hint": "11h",
+  "posted_at_approx": true,
+  "text": "I thought I don't need to read code in this AI era\n\nAnd I just come across a scenario that I have to read the AI generated code to debug\n\nNot reading it in the old fashion way, but read the code as evident, ask AI to highlight and anotate the suspicious part, and ask the AI to explain why they are there.\n\nIt turns out the dumb AI wrote the combination logic twice. I suspect AI thinks inline function runs faster (or takes less area?)\n\nWe can easily time share the piece of combination logic if we route the flops correctly, but AI just does not think the way we did.\n\nI haven't run any agentic PPA flow yet, maybe the dumb AI can eventually recover those area if I give it the right tools",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 3,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-04T15:01:14Z"
+}
