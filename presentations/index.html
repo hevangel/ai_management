@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentations — AI Management</title>
+<meta name="description" content="Talks and presentations by Horace Chan, with video, subtitles and transcripts.">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('aimgmt-theme');
+    if (t !== 'dark' && t !== 'light') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --line: #d8d8d8;
+    --btn-bg: #f4f4f4;
+    --btn-hover: #e7e7e7;
+    --link: #0b5394;
+    --panel: #fafafa;
+  }
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #16181d;
+    --text: #e8e6e1;
+    --muted: #9a958c;
+    --line: #3a3d44;
+    --btn-bg: #22252b;
+    --btn-hover: #2c3038;
+    --link: #7db3e8;
+    --panel: #1d2026;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 18px 16px 60px; }
+  .topbar { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; margin-bottom: 6px; }
+  .topbar a { color: var(--link); text-decoration: none; }
+  .topbar a:hover { text-decoration: underline; }
+  h1.site { font-size: 30px; margin: 10px 0 2px; letter-spacing: .5px; text-align: center; }
+  .sub { text-align: center; color: var(--muted); font-size: 14px; margin: 0 0 8px; }
+  h1.talk { font-size: 26px; margin: 14px 0 4px; line-height: 1.25; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+  video { width: 100%; height: auto; background: #000; border: 1px solid var(--line); border-radius: 6px; }
+  .ainote { font-size: 13px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; margin: 12px 0 4px; }
+  h2 { font-size: 20px; margin: 30px 0 10px; }
+  ul.highlights { margin: 0; padding-left: 22px; font-size: 15px; line-height: 1.65; }
+  ul.highlights li { margin-bottom: 7px; }
+  .dl { display: inline-block; padding: 6px 14px; border: 1.5px solid var(--text); border-radius: 3px; background: var(--btn-bg); color: var(--text); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .dl:hover { background: var(--btn-hover); }
+  .transcript h3 { font-size: 16px; margin: 20px 0 6px; }
+  .transcript p { font-size: 15px; line-height: 1.7; margin: 0 0 10px; }
+  .card { display: flex; gap: 16px; border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin: 16px 0; background: var(--panel); text-decoration: none; color: var(--text); }
+  .card:hover { border-color: var(--muted); }
+  .card img { width: 260px; max-width: 42%; height: auto; border-radius: 4px; align-self: flex-start; }
+  .card h3 { margin: 2px 0 6px; font-size: 19px; }
+  .card .meta { margin: 0 0 8px; }
+  .card p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--text); }
+  @media (max-width: 560px) { .card { flex-direction: column; } .card img { max-width: 100%; width: 100%; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><a href="../">&larr; AI Management</a><span></span></div>
+  <h1 class="site">Presentations</h1>
+  <p class="sub">Talks by Horace Chan — watch the video, read the highlights, or download the full transcript.</p>
+    <a class="card" href="h-bot/">
+      <img src="h-bot/poster.jpg" alt="How I Turn Myself into H-bot">
+      <span>
+        <h3>How I Turn Myself into H-bot</h3>
+        <p class="meta">December 3, 2026 · AMD internal tech talk (S56)</p>
+        <p>How one engineer multiplied himself with AI agents: become AI-native, debug the AI instead of arguing with it, harden what it can do into skills, PIP your agents, climb the model hierarchy, and keep learning — because AI is just a tool, and it will not replace you.</p>
+      </span>
+    </a>
+</div>
+</body>
+</html>
