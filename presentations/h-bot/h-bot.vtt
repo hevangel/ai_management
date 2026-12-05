@@ -1,1057 +1,1613 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:07.447
-If you have been on my team, or you have seen my work, you have probably interacted with my agent.
+00:00:00.000 --> 00:00:03.520
+If you have been on my team, or you have seen my work,
 
 2
-00:00:07.447 --> 00:00:08.047
-I call it H-bot.
+00:00:03.520 --> 00:00:06.000
+you have probably interacted with my agent.
 
 3
-00:00:08.047 --> 00:00:13.380
-It answers email, it files Jira tickets, and it sends team messages on my behalf.
+00:00:06.000 --> 00:00:07.720
+I call it H-bot.
 
 4
-00:00:13.380 --> 00:00:17.288
-I call it an agent, but I am still the puppet master.
+00:00:07.720 --> 00:00:13.600
+It answers email, it files Jira tickets, and it sends team messages on my behalf.
 
 5
-00:00:17.288 --> 00:00:21.111
-I do not quite trust it to run entirely on its own yet.
+00:00:13.600 --> 00:00:17.460
+I call it an agent, but I am still the puppet master.
 
 6
-00:00:21.111 --> 00:00:25.520
-But slowly, I am offloading more and more of my work to it.
+00:00:17.460 --> 00:00:21.280
+I do not quite trust it to run entirely on its own yet.
 
 7
-00:00:25.870 --> 00:00:27.243
-Let me introduce myself.
+00:00:21.280 --> 00:00:25.520
+But slowly, I am offloading more and more of my work to it.
 
 8
-00:00:27.243 --> 00:00:31.280
-I am based in Vancouver, and I work in the PCIe team.
+00:00:25.870 --> 00:00:27.210
+Let me introduce myself.
 
 9
-00:00:31.280 --> 00:00:35.603
-My day job is infrastructure lead for the PCIe IP.
+00:00:27.210 --> 00:00:30.990
+I work at AMD, where I build the chips that power AI,
 
 10
-00:00:35.603 --> 00:00:36.203
-I am old.
+00:00:30.990 --> 00:00:32.810
+with AI.
 
 11
-00:00:36.203 --> 00:00:41.348
-I am old enough that I actually know how to draw schematics and write assembly.
+00:00:32.810 --> 00:00:34.170
+I am old.
 
 12
-00:00:41.348 --> 00:00:49.018
-I have survived the migrations to RTL and synthesis, and to C, Python, and the other high-level languages.
+00:00:34.170 --> 00:00:39.390
+I am old enough that I actually know how to draw schematics and write assembly.
 
 13
-00:00:49.018 --> 00:00:51.843
-Migrating to AI and LLMs is just one more abstraction layer.
+00:00:39.390 --> 00:00:43.450
+I have survived the migrations to RTL and synthesis,
 
 14
-00:00:51.843 --> 00:00:57.569
-It looks different, but the job is still there, so there is nothing to be scared of.
+00:00:43.450 --> 00:00:47.490
+and to C, Python, and the other high-level languages.
 
 15
-00:00:57.569 --> 00:01:04.590
-I took a graduate course in deep learning before it was trendy, and I signed up for ChatGPT on day two.
+00:00:47.490 --> 00:00:51.630
+Migrating to AI and LLMs is just one more abstraction layer.
 
 16
-00:01:04.590 --> 00:01:12.586
-I am the kind of engineer who will happily spend three hours writing a script to save three minutes a week.
+00:00:51.630 --> 00:00:53.850
+It looks different, but the job is still there,
 
 17
-00:01:12.586 --> 00:01:22.110
-So AI is a godsend for me, because I can automate anything I do not want to do, even when the automation takes longer to build than it will ever save.
+00:00:53.850 --> 00:00:56.570
+so there is nothing to be scared of.
 
 18
-00:01:22.460 --> 00:01:24.955
-The whole idea is to multiply yourself.
+00:00:56.570 --> 00:00:59.670
+I took a graduate course in deep learning before it was trendy,
 
 19
-00:01:24.955 --> 00:01:31.257
-If you do everything by hand, every keystroke, every task, you are limited by the hours in your day.
+00:00:59.670 --> 00:01:03.290
+and I signed up for ChatGPT on day two.
 
 20
-00:01:31.257 --> 00:01:37.244
-So automate as much as you can, including the decision-making that is not that important.
+00:01:03.290 --> 00:01:07.990
+I am the kind of engineer who will happily spend three hours writing a script to
 
 21
-00:01:37.244 --> 00:01:41.800
-A surprising number of decisions are actually low-effort decisions.
+00:01:07.990 --> 00:01:09.790
+save three minutes a week.
 
 22
-00:01:41.800 --> 00:01:45.647
-To do this, you first have to make yourself AI-native.
+00:01:09.790 --> 00:01:15.230
+So AI is a godsend for me, because I can automate anything I do not want to do,
 
 23
-00:01:45.647 --> 00:01:55.888
-That means your agent, whether it is Gemini, Codex, or Claude Code, has to be able to read everything you can read, and do everything you can do.
+00:01:15.230 --> 00:01:19.430
+even when the automation takes longer to build than it will ever save.
 
 24
-00:01:55.888 --> 00:01:58.086
-I mean, literally everything.
+00:01:19.780 --> 00:01:22.460
+The whole idea is to multiply yourself.
 
 25
-00:01:58.086 --> 00:02:06.326
-If you take a look at the plugin marketplace, or the skill marketplace at AMD, I am currently the number one skill creator.
+00:01:22.460 --> 00:01:25.280
+If you do everything by hand, every keystroke,
 
 26
-00:02:06.326 --> 00:02:13.660
-I have built skills that let Gemini or Codex do absolutely everything I need to do as a human engineer.
+00:01:25.280 --> 00:01:28.840
+every task, you are limited by the hours in your day.
 
 27
-00:02:13.660 --> 00:02:20.682
-If you do not have a skill you need, take the time to build it properly, so it can do the job reliably.
+00:01:28.840 --> 00:01:33.680
+So automate as much as you can, including the decision-making that is not that
 
 28
-00:02:20.682 --> 00:02:24.680
-For everything a hardware engineer does, the skills are out there.
+00:01:33.680 --> 00:01:34.840
+important.
 
 29
-00:02:24.680 --> 00:02:29.651
-You just have to install them and use them.
+00:01:34.840 --> 00:01:39.300
+A surprising number of decisions are actually low-effort decisions.
 
 30
-00:02:29.651 --> 00:02:30.251
-The second part is the hard part.
+00:01:39.300 --> 00:01:43.080
+To do this, you first have to make yourself AI-native.
 
 31
-00:02:30.251 --> 00:02:34.598
-You have to force yourself to use AI to do absolutely everything.
+00:01:43.080 --> 00:01:46.060
+That means your agent, whether it is Gemini,
 
 32
-00:02:34.598 --> 00:02:37.237
-In the beginning, it is slow.
+00:01:46.060 --> 00:01:50.800
+Codex, or Claude Code, has to be able to read everything you can read,
 
 33
-00:02:37.237 --> 00:02:40.673
-It is a lot slower than doing it yourself by hand.
+00:01:50.800 --> 00:01:53.380
+and do everything you can do.
 
 34
-00:02:40.673 --> 00:02:43.238
-But you have to grind through that slow part first.
+00:01:53.380 --> 00:01:55.640
+I mean, literally everything.
 
 35
-00:02:43.238 --> 00:02:57.168
-Once you get AI to do things one hundred percent for you, even if you are still babysitting the AI, you have built up enough chat history, enough of a trace of what works and what does not.
+00:01:55.640 --> 00:01:57.780
+If you take a look at the plugin marketplace,
 
 36
-00:02:57.168 --> 00:03:07.409
-Then the next step is to fire up Opus, or Fable, or Astra, and say: hey, look at what I have done, look at what you have done in the past two months.
+00:01:57.780 --> 00:02:03.800
+or the skill marketplace at AMD, I am currently the number one skill creator.
 
 37
-00:03:07.409 --> 00:03:11.325
-Now build skills that are tailored to my work.
+00:02:03.800 --> 00:02:09.400
+I have built skills that let Gemini or Codex do absolutely everything I need to do
 
 38
-00:03:11.325 --> 00:03:14.864
-Build agents and sub-agents that are tailored to my work, for me.
+00:02:09.400 --> 00:02:11.200
+as a human engineer.
 
 39
-00:03:14.864 --> 00:03:22.518
-After that, whatever is left that you used to do by hand, you can safely, or at least reasonably, offload to AI.
+00:02:11.200 --> 00:02:15.380
+If you do not have a skill you need, take the time to build it properly,
 
 40
-00:03:22.518 --> 00:03:26.530
-Now, this picture looks like I am relaxing, but I am actually not.
+00:02:15.380 --> 00:02:18.240
+so it can do the job reliably.
 
 41
-00:03:26.530 --> 00:03:31.413
-It is way more demanding, because the easy things are taken up by AI.
+00:02:18.240 --> 00:02:22.120
+For everything a hardware engineer does, the skills are out there.
 
 42
-00:03:31.413 --> 00:03:34.875
-Now, the only things I work on are the hard things.
+00:02:22.120 --> 00:02:24.900
+You just have to install them and use them.
 
 43
-00:03:34.875 --> 00:03:37.497
-My whole day is doing hard work.
+00:02:24.900 --> 00:02:27.200
+The second part is the hard part.
 
 44
-00:03:37.497 --> 00:03:39.780
-It is actually more demanding.
+00:02:27.200 --> 00:02:32.100
+You have to force yourself to use AI to do absolutely everything.
 
 45
-00:03:40.130 --> 00:03:46.083
-So now, to start using AI, you have to stop thinking of AI as a fake human.
+00:02:32.100 --> 00:02:34.160
+In the beginning, it is slow.
 
 46
-00:03:46.083 --> 00:03:51.162
-A lot of people talk to AI as if it were just another fake human.
+00:02:34.160 --> 00:02:37.240
+It is a lot slower than doing it yourself by hand.
 
 47
-00:03:51.162 --> 00:03:51.762
-It is not.
+00:02:37.240 --> 00:02:40.640
+But you have to grind through that slow part first.
 
 48
-00:03:51.762 --> 00:03:53.147
-You do not talk to AI.
+00:02:40.640 --> 00:02:44.160
+Once you get AI to do things one hundred percent for you,
 
 49
-00:03:53.147 --> 00:03:54.759
-You debug it.
+00:02:44.160 --> 00:02:49.480
+even if you are still babysitting the AI, you have built up enough chat history,
 
 50
-00:03:54.759 --> 00:03:55.359
-AI is just a program.
+00:02:49.480 --> 00:02:52.720
+enough of a trace of what works and what does not.
 
 51
-00:03:55.359 --> 00:04:05.377
-It is a very complicated program, running on lots of GPUs, but it is still just a giant computer running a giant software.
+00:02:52.720 --> 00:02:56.220
+Then the next step is to fire up Opus, or Fable,
 
 52
-00:04:05.377 --> 00:04:10.212
-If something comes out of the AI that you do not like, or that is wrong, you debug it.
+00:02:56.220 --> 00:02:59.880
+or Astra, and say: hey, look at what I have done,
 
 53
-00:04:10.212 --> 00:04:13.154
-You do not argue with it.
+00:02:59.880 --> 00:03:02.900
+look at what you have done in the past two months.
 
 54
-00:04:13.154 --> 00:04:16.714
-Input, process, output, loop, and debug.
+00:03:02.900 --> 00:03:06.340
+Now build skills that are tailored to my work.
 
 55
-00:04:16.714 --> 00:04:18.744
-You have to have that mindset.
+00:03:06.340 --> 00:03:10.140
+Build agents and sub-agents that are tailored to my work,
 
 56
-00:04:18.744 --> 00:04:20.642
-Use AI like a tool.
+00:03:10.140 --> 00:03:11.360
+for me.
 
 57
-00:04:20.642 --> 00:04:25.425
-It is not a human, it is not a competitor, it is not another employee.
+00:03:11.360 --> 00:03:15.060
+After that, whatever is left that you used to do by hand,
 
 58
-00:04:25.425 --> 00:04:27.040
-It is just a tool.
+00:03:15.060 --> 00:03:19.480
+you can safely, or at least reasonably, offload to AI.
 
 59
-00:04:27.040 --> 00:04:29.170
-There is nothing scary about it.
+00:03:19.480 --> 00:03:22.120
+Now, this picture looks like I am relaxing,
 
 60
-00:04:29.520 --> 00:04:31.603
-Another thing comes from philosophy.
+00:03:22.120 --> 00:03:23.980
+but I am actually not.
 
 61
-00:04:31.603 --> 00:04:35.273
-It is a concept called the infinite monkey theory.
+00:03:23.980 --> 00:03:28.880
+It is way more demanding, because the easy things are taken up by AI.
 
 62
-00:04:35.273 --> 00:04:44.927
-If you are given enough monkeys, and enough typewriters, and you give them infinite time, eventually a monkey will type out a book of Shakespeare.
+00:03:28.880 --> 00:03:32.320
+Now, the only things I work on are the hard things.
 
 63
-00:04:44.927 --> 00:04:49.979
-When we use AI, it is kind of similar, because AI is probabilistic.
+00:03:32.320 --> 00:03:34.920
+My whole day is doing hard work.
 
 64
-00:04:49.979 --> 00:04:54.672
-It may just keep trying to guess what you think is right or wrong.
+00:03:34.920 --> 00:03:37.100
+It is actually more demanding.
 
 65
-00:04:54.672 --> 00:05:11.580
-But if you have criteria that are a deterministic function, if you can plug whatever the AI generates into something that gives you a right or wrong answer, deterministically, as a script, as an EDA tool, whatever, then you can just crank up a loop.
+00:03:37.450 --> 00:03:43.630
+So now, to start using AI, you have to stop thinking of AI as a fake human.
 
 66
-00:05:11.580 --> 00:05:17.283
-The AI will bring infinite tokens, and eventually, it will get you the answer you want.
+00:03:43.630 --> 00:03:47.470
+A lot of people talk to AI as if it were just another fake human.
 
 67
-00:05:17.283 --> 00:05:20.607
-Now, of course, we do not have infinite tokens.
+00:03:47.470 --> 00:03:48.730
+It is not.
 
 68
-00:05:20.607 --> 00:05:24.309
-Tokens are actually getting more and more expensive nowadays.
+00:03:48.730 --> 00:03:50.810
+You do not talk to AI.
 
 69
-00:05:24.309 --> 00:05:36.330
-But once you have that idea click for you, the next step is simply: how can we get AI to achieve my acceptance criteria sooner, and faster, and more cost-effectively?
+00:03:50.810 --> 00:03:52.390
+You debug it.
 
 70
-00:05:36.330 --> 00:05:41.640
-That becomes an engineering problem, one that requires an engineering solution.
+00:03:52.390 --> 00:03:54.290
+AI is just a program.
 
 71
-00:05:41.990 --> 00:05:45.677
-So the next step is: you do not teach an LLM.
+00:03:54.290 --> 00:03:58.310
+It is a very complicated program, running on lots of GPUs,
 
 72
-00:05:45.677 --> 00:05:50.920
-Whatever an LLM has learned is in its pre-training and its RL learning.
+00:03:58.310 --> 00:04:02.850
+but it is still just a giant computer running a giant software.
 
 73
-00:05:50.920 --> 00:05:53.161
-You cannot teach it anything new.
+00:04:02.850 --> 00:04:05.890
+If something comes out of the AI that you do not like,
 
 74
-00:05:53.161 --> 00:06:05.934
-You can give it more context, but what you are doing is asking it to use, to nudge it, or prompt it, or give it extra information that it can process, to do what it already knows how to do.
+00:04:05.890 --> 00:04:08.950
+or that is wrong, you debug it.
 
 75
-00:06:05.934 --> 00:06:11.880
-So when you get an LLM, the first thing you do is figure out what it can and cannot do.
+00:04:08.950 --> 00:04:10.630
+You do not argue with it.
 
 76
-00:06:11.880 --> 00:06:13.545
-You just play around with it.
+00:04:10.630 --> 00:04:14.210
+Input, process, output, loop, and debug.
 
 77
-00:06:13.545 --> 00:06:23.605
-Now, the good thing is: if the AI can do it once, that means there is a pathway within the AI that you can use to make it do the same task reliably, every time.
+00:04:14.210 --> 00:04:16.230
+You have to have that mindset.
 
 78
-00:06:23.605 --> 00:06:26.311
-So first, you discover what it can and cannot do.
+00:04:16.230 --> 00:04:18.170
+Use AI like a tool.
 
 79
-00:06:26.311 --> 00:06:32.009
-You find out the absolute boundary of the ability of this generation of AI.
+00:04:18.170 --> 00:04:20.910
+It is not a human, it is not a competitor,
 
 80
-00:06:32.009 --> 00:06:40.020
-And then you use a skill, a sub-agent, a script, a boundary check, a harness, whatever they call it, to harden what it can do.
+00:04:20.910 --> 00:04:22.850
+it is not another employee.
 
 81
-00:06:40.020 --> 00:06:48.461
-You kind of move what it could do, and the scope expands with every generation, and you harden it.
+00:04:22.850 --> 00:04:24.550
+It is just a tool.
 
 82
-00:06:48.461 --> 00:06:49.897
-And every generation of new AI comes in like this.
+00:04:24.550 --> 00:04:26.490
+There is nothing scary about it.
 
 83
-00:06:49.897 --> 00:07:01.628
-The scope expands, and what used to need a skill or a harness to fence it in, the AI may just be able to do out of the box, so you can throw away those old skills.
+00:04:26.840 --> 00:04:29.080
+Another thing comes from philosophy.
 
 84
-00:07:01.628 --> 00:07:05.356
-So, with every new model generation, you test it again.
+00:04:29.080 --> 00:04:32.760
+It is a concept called the infinite monkey theory.
 
 85
-00:07:05.356 --> 00:07:10.999
-And after you have all the skills, all the pieces, you just chain them up.
+00:04:32.760 --> 00:04:36.180
+If you are given enough monkeys, and enough typewriters,
 
 86
-00:07:10.999 --> 00:07:12.366
-You can go as far as you can.
+00:04:36.180 --> 00:04:41.260
+and you give them infinite time, eventually a monkey will type out a book of
 
 87
-00:07:12.366 --> 00:07:19.406
-If every step is solid, you can just keep stacking them up, really high, really long.
+00:04:41.260 --> 00:04:42.460
+Shakespeare.
 
 88
-00:07:19.406 --> 00:07:24.601
-And because you know that each step is valid, you know the end result will be valid.
+00:04:42.460 --> 00:04:47.880
+When we use AI, it is kind of similar, because AI is probabilistic.
 
 89
-00:07:24.601 --> 00:07:28.917
-It is just a simple engineering principle, like proof by induction.
+00:04:47.880 --> 00:04:52.060
+It may just keep trying to guess what you think is right or wrong.
 
 90
-00:07:28.917 --> 00:07:32.670
-And with enough pieces, you can really build the whole thing up.
+00:04:52.060 --> 00:04:55.420
+But if you have criteria that are a deterministic function,
 
 91
-00:07:33.020 --> 00:07:35.873
-Now let us talk about something more like engineering.
+00:04:55.420 --> 00:05:01.080
+if you can plug whatever the AI generates into something that gives you a right or
 
 92
-00:07:35.873 --> 00:07:42.317
-When you ask AI to build a skill, or build a harness, what exactly does that mean?
+00:05:01.080 --> 00:05:04.600
+wrong answer, deterministically, as a script,
 
 93
-00:07:42.317 --> 00:07:45.504
-Remember the good old days: you did things by hand.
+00:05:04.600 --> 00:05:08.980
+as an EDA tool, whatever, then you can just crank up a loop.
 
 94
-00:07:45.504 --> 00:07:52.787
-And before AI, you might want to automate things, write a batch script, write a small Python program to do the same thing.
+00:05:08.980 --> 00:05:12.480
+The AI will bring infinite tokens, and eventually,
 
 95
-00:07:52.787 --> 00:08:02.789
-And then when AI came in, in the early days, like GPT-4, those ones, the AI could find the code, the script or the Python program that you used to write.
+00:05:12.480 --> 00:05:14.820
+it will get you the answer you want.
 
 96
-00:08:02.789 --> 00:08:07.546
-And then the one that actually broke it open is Opus 4.5.
+00:05:14.820 --> 00:05:18.040
+Now, of course, we do not have infinite tokens.
 
 97
-00:08:07.546 --> 00:08:08.146
-That is Level 3.
+00:05:18.040 --> 00:05:21.640
+Tokens are actually getting more and more expensive nowadays.
 
 98
-00:08:08.146 --> 00:08:14.625
-You do not have to sit and debug the little script or program that the AI writes anymore.
+00:05:21.640 --> 00:05:24.220
+But once you have that idea click for you,
 
 99
-00:08:14.625 --> 00:08:17.567
-You can just turn the whole thing into a skill.
+00:05:24.220 --> 00:05:30.260
+the next step is simply: how can we get AI to achieve my acceptance criteria sooner,
 
 100
-00:08:17.567 --> 00:08:24.131
-And then any frontier model after Opus 4.5 can generate that little program for you on the fly, reliably.
+00:05:30.260 --> 00:05:33.840
+and faster, and more cost-effectively?
 
 101
-00:08:24.131 --> 00:08:28.741
-But still, you have to do all those initial conversations with the AI.
+00:05:33.840 --> 00:05:38.960
+That becomes an engineering problem, one that requires an engineering solution.
 
 102
-00:08:28.741 --> 00:08:33.430
-And then, with the current generation of models, you can actually close the loop.
+00:05:39.310 --> 00:05:43.270
+So the next step is: you do not teach an LLM.
 
 103
-00:08:33.430 --> 00:08:39.970
-You can tell the LLM: hey, this is what you wrote, this is the output, that is what I do not like.
+00:05:43.270 --> 00:05:48.390
+Whatever an LLM has learned is in its pre-training and its RL learning.
 
 104
-00:08:39.970 --> 00:08:42.047
-You fix your skill and the coding.
+00:05:48.390 --> 00:05:50.610
+You cannot teach it anything new.
 
 105
-00:08:42.047 --> 00:08:48.040
-You generally just crank it up, and then you can continuously improve the skill.
+00:05:50.610 --> 00:05:55.190
+You can give it more context, but what you are doing is asking it to use,
 
 106
-00:08:48.040 --> 00:08:52.404
-You can make it run faster, make it run more efficiently.
+00:05:55.190 --> 00:06:00.250
+to nudge it, or prompt it, or give it extra information that it can process,
 
 107
-00:08:52.404 --> 00:08:57.348
-If it does not hit all the features you want or need, you just add in more features.
+00:06:00.250 --> 00:06:03.470
+to do what it already knows how to do.
 
 108
-00:08:57.348 --> 00:08:59.500
-You just talk, and describe them.
+00:06:03.470 --> 00:06:08.590
+So when you get an LLM, the first thing you do is figure out what it can and cannot
 
 109
-00:08:59.850 --> 00:09:10.219
-Now, to be exact, when we say we do the eval and improve the skill, or improve the agent, we can learn from what HR does: the Performance Improvement Plan.
+00:06:08.590 --> 00:06:09.330
+do.
 
 110
-00:09:10.219 --> 00:09:18.024
-Surprisingly, I actually have a skill to just do the HR PIP, the full package, and then just use it on my AI.
+00:06:09.330 --> 00:06:11.130
+You just play around with it.
 
 111
-00:09:18.024 --> 00:09:23.030
-Because the PIP is something very rigid, and AI loves being rigid.
+00:06:11.130 --> 00:06:14.810
+Now, the good thing is: if the AI can do it once,
 
 112
-00:09:23.030 --> 00:09:31.279
-You have to define the goal, the objective, and you have to check, at every single milestone, whether the AI met the objective.
+00:06:14.810 --> 00:06:19.930
+that means there is a pathway within the AI that you can use to make it do the same
 
 113
-00:09:31.279 --> 00:09:34.943
-And the objective has a very clear acceptance criteria.
+00:06:19.930 --> 00:06:22.770
+task reliably, every time.
 
 114
-00:09:34.943 --> 00:09:41.540
-So you just crank it up, and then ask the AI to update its own skill file, or its agents file.
+00:06:22.770 --> 00:06:26.290
+So first, you discover what it can and cannot do.
 
 115
-00:09:41.540 --> 00:09:48.257
-You just run it for a week, or two weeks, and you will have your agent, or your skill, improve a lot.
+00:06:26.290 --> 00:06:31.450
+You find out the absolute boundary of the ability of this generation of AI.
 
 116
-00:09:48.257 --> 00:09:54.250
-Because it forces you, as the manager of your AI, to write down what you expect from it.
+00:06:31.450 --> 00:06:35.070
+And then you use a skill, a sub-agent, a script,
 
 117
-00:09:54.600 --> 00:10:04.624
-Now, after you get one skill working, a lot of people are still kind of struggling with how to get AI to get something done, and how do you pick your model for AI?
+00:06:35.070 --> 00:06:38.550
+a boundary check, a harness, whatever they call it,
 
 118
-00:10:04.624 --> 00:10:08.473
-Some people love using GPT, some people use Opus.
+00:06:38.550 --> 00:06:40.930
+to harden what it can do.
 
 119
-00:10:08.473 --> 00:10:12.082
-You have to kind of slowly move up the hierarchy.
+00:06:40.930 --> 00:06:45.430
+You kind of move what it could do, and the scope expands with every generation,
 
 120
-00:10:12.082 --> 00:10:25.727
-Because a skill that is built to work with one model may break on a different model, even though they are both frontier class, even if they get the same score on a benchmark that we see on the internet.
+00:06:45.430 --> 00:06:47.470
+and you harden it.
 
 121
-00:10:25.727 --> 00:10:34.548
-You actually have to slowly tune your skills and your agents to make sure they can run on any frontier model, reliably, first.
+00:06:47.470 --> 00:06:50.930
+And every generation of new AI comes in like this.
 
 122
-00:10:34.548 --> 00:10:40.396
-After you crack the frontier models, you may want to start thinking about cost optimization.
+00:06:50.930 --> 00:06:56.410
+The scope expands, and what used to need a skill or a harness to fence it in,
 
 123
-00:10:40.396 --> 00:10:40.996
-Opus is expensive.
+00:06:56.410 --> 00:06:59.210
+the AI may just be able to do out of the box,
 
 124
-00:10:40.996 --> 00:10:44.066
-Astra is expensive.
+00:06:59.210 --> 00:07:01.430
+so you can throw away those old skills.
 
 125
-00:10:44.066 --> 00:10:47.610
-We have some cheaper models, like open source models.
+00:07:01.430 --> 00:07:05.310
+So, with every new model generation, you test it again.
 
 126
-00:10:47.610 --> 00:10:54.864
-But the good thing is, once you have the ground truth, once you know the judge, you can use the frontier model as a judge.
+00:07:05.310 --> 00:07:08.390
+And after you have all the skills, all the pieces,
 
 127
-00:10:54.864 --> 00:11:01.767
-Then you can kind of start trading off the cost, and the quality, or the speed, those kinds of things.
+00:07:08.390 --> 00:07:09.970
+you just chain them up.
 
 128
-00:11:01.767 --> 00:11:08.771
-Then it becomes more like resource trading: how to balance exactly what I want, or exactly what they want.
+00:07:09.970 --> 00:07:11.750
+You can go as far as you can.
 
 129
-00:11:08.771 --> 00:11:14.299
-Now, when you use it yourself, you definitely want absolute best quality, right?
+00:07:11.750 --> 00:07:14.990
+If every step is solid, you can just keep stacking them up,
 
 130
-00:11:14.299 --> 00:11:20.923
-But sometimes you serve it to other people, especially external customers or other teams.
+00:07:14.990 --> 00:07:16.930
+really high, really long.
 
 131
-00:11:20.923 --> 00:11:23.158
-They do not need the best quality.
+00:07:16.930 --> 00:07:19.950
+And because you know that each step is valid,
 
 132
-00:11:23.158 --> 00:11:25.912
-We can use a cheaper model to cut costs.
+00:07:19.950 --> 00:07:21.970
+you know the end result will be valid.
 
 133
-00:11:25.912 --> 00:11:34.242
-After a while, you may actually want to train your own model, or fine-tune some open source model, to even further cut down the cost.
+00:07:21.970 --> 00:07:24.270
+It is just a simple engineering principle,
 
 134
-00:11:34.242 --> 00:11:36.453
-Level 5 is the hardest part.
+00:07:24.270 --> 00:07:26.330
+like proof by induction.
 
 135
-00:11:36.453 --> 00:11:40.972
-After you have done all of it, you may actually forget how to do it as a human.
+00:07:26.330 --> 00:07:29.990
+And with enough pieces, you can really build the whole thing up.
 
 136
-00:11:40.972 --> 00:11:43.221
-And you have to retain that ability.
+00:07:30.340 --> 00:07:33.380
+Now let us talk about something more like engineering.
 
 137
-00:11:43.221 --> 00:12:01.702
-Even though you let AI do everything, under the hood, if someday, one day, the AIs die, or the gateway is dead, the last resort is that you still have to be able to do it again by hand, just in case you have to rebuild everything from Level 0 to Level 4, from scratch.
+00:07:33.380 --> 00:07:37.640
+When you ask AI to build a skill, or build a harness,
 
 138
-00:12:01.702 --> 00:12:06.600
-If you lose that ability, then you rely on the mercy of the AI labs.
+00:07:37.640 --> 00:07:39.900
+what exactly does that mean?
 
 139
-00:12:06.950 --> 00:12:16.433
-After you have pretty much become AI-native yourself, as an AI-native engineer, an AI-native leader, you want to build your whole team to be AI-native.
+00:07:39.900 --> 00:07:42.540
+Remember the good old days: you did things by hand.
 
 140
-00:12:16.433 --> 00:12:19.389
-You have some senior engineers, some junior engineers.
+00:07:42.540 --> 00:07:46.000
+And before AI, you might want to automate things,
 
 141
-00:12:19.389 --> 00:12:26.392
-Now, the question a lot of people ask is: okay, if AI can do everything, what can the engineers do?
+00:07:46.000 --> 00:07:50.260
+write a batch script, write a small Python program to do the same thing.
 
 142
-00:12:26.392 --> 00:12:29.601
-We do not need to hire them, right?
+00:07:50.260 --> 00:07:53.020
+And then when AI came in, in the early days,
 
 143
-00:12:29.601 --> 00:12:30.635
-Wrong.
+00:07:53.020 --> 00:07:57.160
+like GPT-4, those ones, the AI could find the code,
 
 144
-00:12:30.635 --> 00:12:35.811
-The thing is, your human attention is the most scarce resource you have: your time.
+00:07:57.160 --> 00:08:00.340
+the script or the Python program that you used to write.
 
 145
-00:12:35.811 --> 00:12:43.371
-And even if you have the help of AI, you still do not want to waste your time babysitting the AI to do something.
+00:08:00.340 --> 00:08:05.020
+And then the one that actually broke it open is Opus 4.5.
 
 146
-00:12:43.371 --> 00:12:46.877
-You can let the juniors babysit the AI for you.
+00:08:05.020 --> 00:08:06.680
+That is Level 3.
 
 147
-00:12:46.877 --> 00:12:48.629
-So, define it like this.
+00:08:06.680 --> 00:08:11.220
+You do not have to sit and debug the little script or program that the AI writes
 
 148
-00:12:48.629 --> 00:12:52.303
-If you know how to do it, and the AI knows how to do it, it is easy.
+00:08:11.220 --> 00:08:12.040
+anymore.
 
 149
-00:12:52.303 --> 00:12:58.214
-You just fire and forget, and then come back and look at the green check mark.
+00:08:12.040 --> 00:08:15.080
+You can just turn the whole thing into a skill.
 
 150
-00:12:58.214 --> 00:13:04.780
-But sometimes, you have something that you do not know exactly how to do, but you know what you need.
+00:08:15.080 --> 00:08:20.960
+And then any frontier model after Opus 4.5 can generate that little program for you
 
 151
-00:13:04.780 --> 00:13:14.436
-That is the time you can give it to the junior, and the junior can babysit the AI, to debug the skill or debug the agent itself.
+00:08:20.960 --> 00:08:23.160
+on the fly, reliably.
 
 152
-00:13:14.436 --> 00:13:21.641
-And they put their human common sense into the workflow, so that it hardens the agent, or the skills, for the next use.
+00:08:23.160 --> 00:08:27.820
+But still, you have to do all those initial conversations with the AI.
 
 153
-00:13:21.641 --> 00:13:24.385
-Some other times, you know something is good when you see it.
+00:08:27.820 --> 00:08:30.900
+And then, with the current generation of models,
 
 154
-00:13:24.385 --> 00:13:28.350
-You cannot really have a binary pass or fail.
+00:08:30.900 --> 00:08:32.860
+you can actually close the loop.
 
 155
-00:13:28.350 --> 00:13:30.037
-You cannot script it.
+00:08:32.860 --> 00:08:36.100
+You can tell the LLM: hey, this is what you wrote,
 
 156
-00:13:30.037 --> 00:13:35.604
-Those ones, you really have to just sit with the AI, talk to it, chat with it, iterate.
+00:08:36.100 --> 00:08:39.480
+this is the output, that is what I do not like.
 
 157
-00:13:35.604 --> 00:13:43.932
-Have multiple AIs give you, like, three different proposals, and you look at them: can you try this hypothesis, and test it?
+00:08:39.480 --> 00:08:41.620
+You fix your skill and the coding.
 
 158
-00:13:43.932 --> 00:13:45.535
-And there is no easy way.
+00:08:41.620 --> 00:08:46.320
+You generally just crank it up, and then you can continuously improve the skill.
 
 159
-00:13:45.535 --> 00:13:57.849
-That part really feels like the good old days, when you were writing code, and you could get into the same mental flow state that you got into when you were doing that kind of design.
+00:08:46.320 --> 00:08:49.860
+You can make it run faster, make it run more efficiently.
 
 160
-00:13:57.849 --> 00:14:03.916
-Now, if you learn enough, you may be able to move those into the known-known quadrant as well.
+00:08:49.860 --> 00:08:52.820
+If it does not hit all the features you want or need,
 
 161
-00:14:03.916 --> 00:14:06.562
-Then the output can become automated.
+00:08:52.820 --> 00:08:54.260
+you just add in more features.
 
 162
-00:14:06.562 --> 00:14:09.656
-The last one is the unknown-unknown.
+00:08:54.260 --> 00:08:56.820
+You just talk, and describe them.
 
 163
-00:14:09.656 --> 00:14:19.247
-If you do not know something, and you never know how to tell if something is good or not, you can roll the dice and ask AI to generate something for you.
+00:08:57.170 --> 00:09:01.410
+Now, to be exact, when we say we do the eval and improve the skill,
 
 164
-00:14:19.247 --> 00:14:24.001
-But then you are not engineering, you are just really rolling the dice.
+00:09:01.410 --> 00:09:05.350
+or improve the agent, we can learn from what HR does:
 
 165
-00:14:24.001 --> 00:14:28.990
-You do not know whether the AI just gave you slop, or something good.
+00:09:05.350 --> 00:09:07.850
+the Performance Improvement Plan.
 
 166
-00:14:28.990 --> 00:14:36.990
-For those ones, you really have to learn it first, as a human, so that you know, you can understand what the AI gives you.
+00:09:07.850 --> 00:09:12.310
+Surprisingly, I actually have a skill to just do the HR PIP,
 
 167
-00:14:37.340 --> 00:14:43.375
-After your whole team, and your whole self, are fully AI-native, then the next thing is this.
+00:09:12.310 --> 00:09:15.450
+the full package, and then just use it on my AI.
 
 168
-00:14:43.375 --> 00:14:47.798
-This is just my protocol for when I use AI, and when I use human.
+00:09:15.450 --> 00:09:20.550
+Because the PIP is something very rigid, and AI loves being rigid.
 
 169
-00:14:47.798 --> 00:14:52.131
-My rule is: when I use AI, I will always mark it.
+00:09:20.550 --> 00:09:23.270
+You have to define the goal, the objective,
 
 170
-00:14:52.131 --> 00:14:52.731
-This is from my AI.
+00:09:23.270 --> 00:09:26.110
+and you have to check, at every single milestone,
 
 171
-00:14:52.731 --> 00:14:59.442
-So people know that that thing is from AI, and what communication comes from me as a human.
+00:09:26.110 --> 00:09:28.930
+whether the AI met the objective.
 
 172
-00:14:59.442 --> 00:15:03.525
-Now, when my boss, or my boss's boss, talks to me, I have to give the best I have to them.
+00:09:28.930 --> 00:09:32.430
+And the objective has a very clear acceptance criteria.
 
 173
-00:15:03.525 --> 00:15:06.193
-So that is always human.
+00:09:32.430 --> 00:09:37.090
+So you just crank it up, and then ask the AI to update its own skill file,
 
 174
-00:15:06.193 --> 00:15:13.441
-When my teammates ask me something, because it is my responsibility to support them, I will just fire the AI first.
+00:09:37.090 --> 00:09:39.070
+or its agents file.
 
 175
-00:15:13.441 --> 00:15:22.554
-But I am held accountable for the quality of the work of my AI, so I will spend the time to review it, test run it a few times.
+00:09:39.070 --> 00:09:42.690
+You just run it for a week, or two weeks, and you will have your agent,
 
 176
-00:15:22.554 --> 00:15:30.439
-Sometimes I have to test run it before I send it to my teammates, because I do not want to waste their time.
+00:09:42.690 --> 00:09:45.290
+or your skill, improve a lot.
 
 177
-00:15:30.439 --> 00:15:36.482
-Now, sometimes you have some free riders from other teams who ask you to do random stuff.
+00:09:45.290 --> 00:09:49.210
+Because it forces you, as the manager of your AI,
 
 178
-00:15:36.482 --> 00:15:38.790
-Usually, you do not want to do it.
+00:09:49.210 --> 00:09:51.570
+to write down what you expect from it.
 
 179
-00:15:38.790 --> 00:15:42.045
-But now, with AI, sure, I can support you.
+00:09:51.920 --> 00:09:56.340
+Now, after you get one skill working, a lot of people are still kind of struggling
 
 180
-00:15:42.045 --> 00:15:45.439
-But it is really not my job to support you, so I will just AI all of them.
+00:09:56.340 --> 00:10:02.100
+with how to get AI to get something done, and how do you pick your model for AI?
 
 181
-00:15:45.439 --> 00:15:51.951
-In this case, sometimes it addresses the issue, and everyone is happy.
+00:10:02.100 --> 00:10:06.040
+Some people love using GPT, some people use Opus.
 
 182
-00:15:51.951 --> 00:15:55.103
-It does not take me any time to get that problem solved.
+00:10:06.040 --> 00:10:09.060
+You have to kind of slowly move up the hierarchy.
 
 183
-00:15:55.103 --> 00:15:55.703
-But sometimes the AI is dumb.
+00:10:09.060 --> 00:10:14.740
+Because a skill that is built to work with one model may break on a different model,
 
 184
-00:15:55.703 --> 00:15:57.638
-It makes mistakes.
+00:10:14.740 --> 00:10:19.860
+even though they are both frontier class, even if they get the same score on a
 
 185
-00:15:57.638 --> 00:16:02.965
-In this case, you treat your AI agent, or your skill, as a piece of software.
+00:10:19.860 --> 00:10:21.960
+benchmark that we see on the internet.
 
 186
-00:16:02.965 --> 00:16:03.565
-It is buggy.
+00:10:21.960 --> 00:10:27.620
+You actually have to slowly tune your skills and your agents to make sure they can
 
 187
-00:16:03.565 --> 00:16:08.946
-You then go back and file a Jira ticket against your own skill, your own agent.
+00:10:27.620 --> 00:10:32.000
+run on any frontier model, reliably, first.
 
 188
-00:16:08.946 --> 00:16:16.253
-And then you apologize to the other person, or you say to them: oh yeah, thank you for finding a bug.
+00:10:32.000 --> 00:10:36.600
+After you crack the frontier models, you may want to start thinking about cost
 
 189
-00:16:16.253 --> 00:16:19.212
-They become your beta testers, put it this way.
+00:10:36.600 --> 00:10:37.900
+optimization.
 
 190
-00:16:19.212 --> 00:16:21.363
-And then you improve your AI.
+00:10:37.900 --> 00:10:39.860
+Opus is expensive.
 
 191
-00:16:21.363 --> 00:16:30.470
-And the more problems you see, the better your AI agent will become, and then the fewer issues or bugs that people will complain about.
+00:10:39.860 --> 00:10:41.560
+Astra is expensive.
 
 192
-00:16:30.470 --> 00:16:35.880
-And last, I am not sure we still have those people around nowadays within this company.
+00:10:41.560 --> 00:10:44.680
+We have some cheaper models, like open source models.
 
 193
-00:16:35.880 --> 00:16:36.480
-I hope not.
+00:10:44.680 --> 00:10:48.480
+But the good thing is, once you have the ground truth,
 
 194
-00:16:36.480 --> 00:16:39.328
-But I know some people who absolutely hate AI.
+00:10:48.480 --> 00:10:53.700
+once you know the judge, you can use the frontier model as a judge.
 
 195
-00:16:39.328 --> 00:16:42.729
-They refuse to read anything generated by AI.
+00:10:53.700 --> 00:10:56.560
+Then you can kind of start trading off the cost,
 
 196
-00:16:42.729 --> 00:16:46.772
-To those people, I always say: I am not going to deal with you.
+00:10:56.560 --> 00:11:00.300
+and the quality, or the speed, those kinds of things.
 
 197
-00:16:46.772 --> 00:16:51.194
-If you ask me to write to you as a human, that is a waste of my time.
+00:11:00.300 --> 00:11:03.200
+Then it becomes more like resource trading:
 
 198
-00:16:51.194 --> 00:16:57.842
-You had better set up your AI, so that your AI can talk to my AI, to tell you what you need to know.
+00:11:03.200 --> 00:11:07.900
+how to balance exactly what I want, or exactly what they want.
 
 199
-00:16:57.842 --> 00:17:02.815
-But as I said, I do not think AI haters do exist in this company.
+00:11:07.900 --> 00:11:12.840
+Now, when you use it yourself, you definitely want absolute best quality,
 
 200
-00:17:02.815 --> 00:17:05.456
-We are pretty AI-native nowadays.
+00:11:12.840 --> 00:11:13.020
+right?
 
 201
-00:17:05.456 --> 00:17:08.580
-But you do come into contact with one, once in a while.
+00:11:13.020 --> 00:11:15.100
+But sometimes you serve it to other people,
 
 202
-00:17:08.930 --> 00:17:14.224
-Even though AI can do a lot of things for you, AI cannot learn for you.
+00:11:15.100 --> 00:11:18.400
+especially external customers or other teams.
 
 203
-00:17:14.224 --> 00:17:19.673
-You still have to do the learning yourself, which is the most important thing in the age of AI.
+00:11:18.400 --> 00:11:20.560
+They do not need the best quality.
 
 204
-00:17:19.673 --> 00:17:21.328
-AI can do your work.
+00:11:20.560 --> 00:11:23.280
+We can use a cheaper model to cut costs.
 
 205
-00:17:21.328 --> 00:17:23.686
-You cannot talk faster than AI.
+00:11:23.280 --> 00:11:26.400
+After a while, you may actually want to train your own model,
 
 206
-00:17:23.686 --> 00:17:26.480
-But AI is very slow at learning.
+00:11:26.400 --> 00:11:31.740
+or fine-tune some open source model, to even further cut down the cost.
 
 207
-00:17:26.480 --> 00:17:32.139
-You have to spend a few billion dollars to update the weights, for it to learn something new.
+00:11:31.740 --> 00:11:33.880
+Level 5 is the hardest part.
 
 208
-00:17:32.139 --> 00:17:38.726
-So learning is, at least in this moment, before the cracking, the ultimate advantage of humans versus AI.
+00:11:33.880 --> 00:11:38.000
+After you have done all of it, you may actually forget how to do it as a human.
 
 209
-00:17:38.726 --> 00:17:52.137
-In the past, when you learned something, you picked a topic, you had to go to class, and you just sat through, like, forty hours of lectures, or watched YouTube, or watched online learning.
+00:11:38.000 --> 00:11:40.620
+And you have to retain that ability.
 
 210
-00:17:52.137 --> 00:17:57.179
-You had to write down notes, and then you had to read the textbook to understand more.
+00:11:40.620 --> 00:11:44.360
+Even though you let AI do everything, under the hood,
 
 211
-00:17:57.179 --> 00:18:03.723
-And then you knew enough that you could start building, and experimenting with what you learned.
+00:11:44.360 --> 00:11:48.880
+if someday, one day, the AIs die, or the gateway is dead,
 
 212
-00:18:03.723 --> 00:18:05.646
-With AI, the whole order flips around.
+00:11:48.880 --> 00:11:53.520
+the last resort is that you still have to be able to do it again by hand,
 
 213
-00:18:05.646 --> 00:18:07.596
-You can just pick a topic you like.
+00:11:53.520 --> 00:11:57.720
+just in case you have to rebuild everything from Level 0 to Level 4,
 
 214
-00:18:07.596 --> 00:18:12.495
-You just ask Claude, or GPT: build me that thing, one shot.
+00:11:57.720 --> 00:11:59.200
+from scratch.
 
 215
-00:18:12.495 --> 00:18:15.187
-You have something that is solid, that works.
+00:11:59.200 --> 00:12:03.920
+If you lose that ability, then you rely on the mercy of the AI labs.
 
 216
-00:18:15.187 --> 00:18:21.311
-And then, at the same time, you ask AI: read the textbook, summarize the notes for me.
+00:12:04.270 --> 00:12:07.170
+After you have pretty much become AI-native yourself,
 
 217
-00:18:21.311 --> 00:18:25.166
-And then you start asking AI to teach you what it has built.
+00:12:07.170 --> 00:12:10.510
+as an AI-native engineer, an AI-native leader,
 
 218
-00:18:25.166 --> 00:18:25.766
-Say I am learning Rust.
+00:12:10.510 --> 00:12:13.830
+you want to build your whole team to be AI-native.
 
 219
-00:18:25.766 --> 00:18:27.920
-I never learned Rust.
+00:12:13.830 --> 00:12:16.890
+You have some senior engineers, some junior engineers.
 
 220
-00:18:27.920 --> 00:18:30.052
-I never knew Rust.
+00:12:16.890 --> 00:12:20.090
+Now, the question a lot of people ask is: okay,
 
 221
-00:18:30.052 --> 00:18:35.921
-I just ask AI to teach me about Rust, on the fly, with the thing that it just built for me.
+00:12:20.090 --> 00:12:23.850
+if AI can do everything, what can the engineers do?
 
 222
-00:18:35.921 --> 00:18:38.499
-Show me what the memory borrowing thing is.
+00:12:23.850 --> 00:12:26.190
+We do not need to hire them, right?
 
 223
-00:18:38.499 --> 00:18:41.134
-And then you start learning, with the help of AI.
+00:12:26.190 --> 00:12:27.170
+Wrong.
 
 224
-00:18:41.134 --> 00:18:43.869
-After you learn enough, the road flips.
+00:12:27.170 --> 00:12:32.190
+The thing is, your human attention is the most scarce resource you have:
 
 225
-00:18:43.869 --> 00:18:46.625
-You become, you know more than the AI.
+00:12:32.190 --> 00:12:33.230
+your time.
 
 226
-00:18:46.625 --> 00:18:50.423
-Then you can direct the AI to do exactly what you want to do.
+00:12:33.230 --> 00:12:38.250
+And even if you have the help of AI, you still do not want to waste your time
 
 227
-00:18:50.423 --> 00:18:55.838
-Okay, now let us build a second version of that thing, with exactly this, and that.
+00:12:38.250 --> 00:12:40.830
+babysitting the AI to do something.
 
 228
-00:18:55.838 --> 00:18:59.292
-Then you internalize all the new knowledge into your brain.
+00:12:40.830 --> 00:12:44.410
+You can let the juniors babysit the AI for you.
 
 229
-00:18:59.292 --> 00:19:07.311
-Now, when we do the old-fashioned learning, the old learning materials, a lot of them talk about syntax, command lines.
+00:12:44.410 --> 00:12:46.050
+So, define it like this.
 
 230
-00:19:07.311 --> 00:19:16.501
-Those things are kind of like, in the good old days, before we had Google, people had to learn how to do research, go to the library.
+00:12:46.050 --> 00:12:49.710
+If you know how to do it, and the AI knows how to do it,
 
 231
-00:19:16.501 --> 00:19:18.427
-Those skills are gone.
+00:12:49.710 --> 00:12:50.990
+it is easy.
 
 232
-00:19:18.427 --> 00:19:21.746
-You never have to use them again.
+00:12:50.990 --> 00:12:55.610
+You just fire and forget, and then come back and look at the green check mark.
 
 233
-00:19:21.746 --> 00:19:23.446
-Do not waste your time memorizing the syntax.
+00:12:55.610 --> 00:13:00.270
+But sometimes, you have something that you do not know exactly how to do,
 
 234
-00:19:23.446 --> 00:19:30.402
-Do not waste your time memorizing exactly which option you have to use to do a Git command.
+00:13:00.270 --> 00:13:02.320
+but you know what you need.
 
 235
-00:19:30.402 --> 00:19:31.451
-Just ask AI to pick it up on the fly.
+00:13:02.320 --> 00:13:04.690
+That is the time you can give it to the junior,
 
 236
-00:19:31.451 --> 00:19:44.710
-Instead, you have to understand the concept: why you have to use it, what problem that tool, or that thing, is trying to solve, and when to use it, and how it compares to the other solutions.
+00:13:04.690 --> 00:13:11.670
+and the junior can babysit the AI, to debug the skill or debug the agent itself.
 
 237
-00:19:44.710 --> 00:19:46.567
-Let AI do the typing.
+00:13:11.670 --> 00:13:15.190
+And they put their human common sense into the workflow,
 
 238
-00:19:46.567 --> 00:19:47.167
-You do the thinking.
+00:13:15.190 --> 00:13:18.630
+so that it hardens the agent, or the skills,
 
 239
-00:19:47.167 --> 00:19:49.995
-You still have to do the thinking.
+00:13:18.630 --> 00:13:20.570
+for the next use.
 
 240
-00:19:49.995 --> 00:19:50.595
-AI cannot think.
+00:13:20.570 --> 00:13:24.370
+Some other times, you know something is good when you see it.
 
 241
-00:19:50.595 --> 00:19:53.177
-It can pretend to think, but it really cannot.
+00:13:24.370 --> 00:13:27.430
+You cannot really have a binary pass or fail.
 
 242
-00:19:53.177 --> 00:20:00.908
-You make the decisions, because at the end of the day, you are held accountable for what your AI delivers.
+00:13:27.430 --> 00:13:28.550
+You cannot script it.
 
 243
-00:20:00.908 --> 00:20:10.156
-If something is in a code, if something is wrong, and the compiler creates a binary that is buggy, we do not blame the compiler.
+00:13:28.550 --> 00:13:32.190
+Those ones, you really have to just sit with the AI,
 
 244
-00:20:10.156 --> 00:20:11.840
-We blame the one who wrote the code.
+00:13:32.190 --> 00:13:34.710
+talk to it, chat with it, iterate.
 
 245
-00:20:11.840 --> 00:20:16.732
-Nowadays, if AI produces something that does not work, we do not blame the AI.
+00:13:34.710 --> 00:13:38.090
+Have multiple AIs give you, like, three different proposals,
 
 246
-00:20:16.732 --> 00:20:18.697
-We blame you, who built the AI agents.
+00:13:38.090 --> 00:13:41.570
+and you look at them: can you try this hypothesis,
 
 247
-00:20:18.697 --> 00:20:20.575
-So you just keep learning.
+00:13:41.570 --> 00:13:43.030
+and test it?
 
 248
-00:20:20.575 --> 00:20:23.546
-And you can learn anything, with the help of AI.
+00:13:43.030 --> 00:13:45.190
+And there is no easy way.
 
 249
-00:20:23.546 --> 00:20:30.195
-And the more you learn, the faster you learn, the more scope you have, the better you can command your AI.
+00:13:45.190 --> 00:13:47.450
+That part really feels like the good old days,
 
 250
-00:20:30.195 --> 00:20:33.037
-And AI is pretty dumb.
+00:13:47.450 --> 00:13:52.290
+when you were writing code, and you could get into the same mental flow state that
 
 251
-00:20:33.037 --> 00:20:36.770
-It has absolutely no common sense, even Astra, or Fable.
+00:13:52.290 --> 00:13:55.300
+you got into when you were doing that kind of design.
 
 252
-00:20:37.120 --> 00:20:38.702
-That is the last slide.
+00:13:55.300 --> 00:13:59.910
+Now, if you learn enough, you may be able to move those into the known-known
 
 253
-00:20:38.702 --> 00:20:41.522
-It is the hierarchy of AI needs.
+00:13:59.910 --> 00:14:01.290
+quadrant as well.
 
 254
-00:20:41.522 --> 00:20:45.526
-For a while, we had the Wi-Fi and the battery in the lowest layer.
+00:14:01.290 --> 00:14:04.010
+Then the output can become automated.
 
 255
-00:20:45.526 --> 00:20:48.304
-Now we have something more: the tokens.
+00:14:04.010 --> 00:14:07.110
+The last one is the unknown-unknown.
 
 256
-00:20:48.304 --> 00:20:51.857
-Without tokens, you cannot have self-actualization.
+00:14:07.110 --> 00:14:11.770
+If you do not know something, and you never know how to tell if something is good or
 
 257
-00:20:51.857 --> 00:20:53.488
-So try to burn more tokens.
+00:14:11.770 --> 00:14:16.610
+not, you can roll the dice and ask AI to generate something for you.
 
 258
-00:20:53.488 --> 00:20:55.421
-Learn more about using AI.
+00:14:16.610 --> 00:14:20.930
+But then you are not engineering, you are just really rolling the dice.
 
 259
-00:20:55.421 --> 00:21:00.729
-And ultimately, you are what you learned, and how you command the AI agents.
+00:14:20.930 --> 00:14:24.370
+You do not know whether the AI just gave you slop,
 
 260
-00:21:00.729 --> 00:21:01.329
-AI is just a tool.
+00:14:24.370 --> 00:14:26.510
+or something good.
 
 261
-00:21:01.329 --> 00:21:04.151
-It will not replace you.
+00:14:26.510 --> 00:14:29.510
+For those ones, you really have to learn it first,
 
 262
-00:21:04.151 --> 00:21:04.751
-Okay, that is pretty much it.
+00:14:29.510 --> 00:14:34.310
+as a human, so that you know, you can understand what the AI gives you.
 
 263
-00:21:04.751 --> 00:21:07.880
-That is the end of my presentation.
+00:14:34.660 --> 00:14:36.840
+After your whole team, and your whole self,
 
 264
-00:21:07.880 --> 00:21:08.480
+00:14:36.840 --> 00:14:40.840
+are fully AI-native, then the next thing is this.
+
+265
+00:14:40.840 --> 00:14:43.320
+This is just my protocol for when I use AI,
+
+266
+00:14:43.320 --> 00:14:45.360
+and when I use human.
+
+267
+00:14:45.360 --> 00:14:49.580
+My rule is: when I use AI, I will always mark it.
+
+268
+00:14:49.580 --> 00:14:51.340
+This is from my AI.
+
+269
+00:14:51.340 --> 00:14:53.660
+So people know that that thing is from AI,
+
+270
+00:14:53.660 --> 00:14:57.140
+and what communication comes from me as a human.
+
+271
+00:14:57.140 --> 00:15:00.920
+Now, when my boss, or my boss's boss, talks to me,
+
+272
+00:15:00.920 --> 00:15:03.280
+I have to give the best I have to them.
+
+273
+00:15:03.280 --> 00:15:05.820
+So that is always human.
+
+274
+00:15:05.820 --> 00:15:10.920
+When my teammates ask me something, because it is my responsibility to support them,
+
+275
+00:15:10.920 --> 00:15:13.420
+I will just fire the AI first.
+
+276
+00:15:13.420 --> 00:15:17.580
+But I am held accountable for the quality of the work of my AI,
+
+277
+00:15:17.580 --> 00:15:21.880
+so I will spend the time to review it, test run it a few times.
+
+278
+00:15:21.880 --> 00:15:25.160
+Sometimes I have to test run it before I send it to my teammates,
+
+279
+00:15:25.160 --> 00:15:27.980
+because I do not want to waste their time.
+
+280
+00:15:27.980 --> 00:15:33.000
+Now, sometimes you have some free riders from other teams who ask you to do random
+
+281
+00:15:33.000 --> 00:15:33.960
+stuff.
+
+282
+00:15:33.960 --> 00:15:36.260
+Usually, you do not want to do it.
+
+283
+00:15:36.260 --> 00:15:39.460
+But now, with AI, sure, I can support you.
+
+284
+00:15:39.460 --> 00:15:42.280
+But it is really not my job to support you,
+
+285
+00:15:42.280 --> 00:15:45.140
+so I will just AI all of them.
+
+286
+00:15:45.140 --> 00:15:47.640
+In this case, sometimes it addresses the issue,
+
+287
+00:15:47.640 --> 00:15:49.420
+and everyone is happy.
+
+288
+00:15:49.420 --> 00:15:52.500
+It does not take me any time to get that problem solved.
+
+289
+00:15:52.500 --> 00:15:55.520
+But sometimes the AI is dumb.
+
+290
+00:15:55.520 --> 00:15:56.940
+It makes mistakes.
+
+291
+00:15:56.940 --> 00:15:59.940
+In this case, you treat your AI agent, or your skill,
+
+292
+00:15:59.940 --> 00:16:01.920
+as a piece of software.
+
+293
+00:16:01.920 --> 00:16:03.100
+It is buggy.
+
+294
+00:16:03.100 --> 00:16:06.620
+You then go back and file a Jira ticket against your own skill,
+
+295
+00:16:06.620 --> 00:16:07.820
+your own agent.
+
+296
+00:16:07.820 --> 00:16:09.880
+And then you apologize to the other person,
+
+297
+00:16:09.880 --> 00:16:13.740
+or you say to them: oh yeah, thank you for finding a bug.
+
+298
+00:16:13.740 --> 00:16:16.660
+They become your beta testers, put it this way.
+
+299
+00:16:16.660 --> 00:16:18.760
+And then you improve your AI.
+
+300
+00:16:18.760 --> 00:16:22.420
+And the more problems you see, the better your AI agent will become,
+
+301
+00:16:22.420 --> 00:16:26.940
+and then the fewer issues or bugs that people will complain about.
+
+302
+00:16:26.940 --> 00:16:31.400
+And last, I am not sure we still have those people around nowadays within this
+
+303
+00:16:31.400 --> 00:16:32.180
+company.
+
+304
+00:16:32.180 --> 00:16:33.280
+I hope not.
+
+305
+00:16:33.280 --> 00:16:36.800
+But I know some people who absolutely hate AI.
+
+306
+00:16:36.800 --> 00:16:40.300
+They refuse to read anything generated by AI.
+
+307
+00:16:40.300 --> 00:16:44.220
+To those people, I always say: I am not going to deal with you.
+
+308
+00:16:44.220 --> 00:16:48.680
+If you ask me to write to you as a human, that is a waste of my time.
+
+309
+00:16:48.680 --> 00:16:53.060
+You had better set up your AI, so that your AI can talk to my AI,
+
+310
+00:16:53.060 --> 00:16:55.220
+to tell you what you need to know.
+
+311
+00:16:55.220 --> 00:17:00.300
+But as I said, I do not think AI haters do exist in this company.
+
+312
+00:17:00.300 --> 00:17:02.060
+We are pretty AI-native nowadays.
+
+313
+00:17:02.060 --> 00:17:05.900
+But you do come into contact with one, once in a while.
+
+314
+00:17:06.250 --> 00:17:09.450
+Even though AI can do a lot of things for you,
+
+315
+00:17:09.450 --> 00:17:11.670
+AI cannot learn for you.
+
+316
+00:17:11.670 --> 00:17:13.550
+You still have to do the learning yourself,
+
+317
+00:17:13.550 --> 00:17:17.190
+which is the most important thing in the age of AI.
+
+318
+00:17:17.190 --> 00:17:18.710
+AI can do your work.
+
+319
+00:17:18.710 --> 00:17:21.170
+You cannot talk faster than AI.
+
+320
+00:17:21.170 --> 00:17:23.910
+But AI is very slow at learning.
+
+321
+00:17:23.910 --> 00:17:27.470
+You have to spend a few billion dollars to update the weights,
+
+322
+00:17:27.470 --> 00:17:29.610
+for it to learn something new.
+
+323
+00:17:29.610 --> 00:17:34.110
+So learning is, at least in this moment, before the cracking,
+
+324
+00:17:34.110 --> 00:17:37.810
+the ultimate advantage of humans versus AI.
+
+325
+00:17:37.810 --> 00:17:41.410
+In the past, when you learned something, you picked a topic,
+
+326
+00:17:41.410 --> 00:17:44.030
+you had to go to class, and you just sat through,
+
+327
+00:17:44.030 --> 00:17:47.470
+like, forty hours of lectures, or watched YouTube,
+
+328
+00:17:47.470 --> 00:17:49.490
+or watched online learning.
+
+329
+00:17:49.490 --> 00:17:53.730
+You had to write down notes, and then you had to read the textbook to understand
+
+330
+00:17:53.730 --> 00:17:54.510
+more.
+
+331
+00:17:54.510 --> 00:17:57.410
+And then you knew enough that you could start building,
+
+332
+00:17:57.410 --> 00:17:59.510
+and experimenting with what you learned.
+
+333
+00:17:59.510 --> 00:18:02.630
+With AI, the whole order flips around.
+
+334
+00:18:02.630 --> 00:18:05.150
+You can just pick a topic you like.
+
+335
+00:18:05.150 --> 00:18:08.710
+You just ask Claude, or GPT: build me that thing,
+
+336
+00:18:08.710 --> 00:18:09.930
+one shot.
+
+337
+00:18:09.930 --> 00:18:12.590
+You have something that is solid, that works.
+
+338
+00:18:12.590 --> 00:18:17.070
+And then, at the same time, you ask AI: read the textbook,
+
+339
+00:18:17.070 --> 00:18:18.750
+summarize the notes for me.
+
+340
+00:18:18.750 --> 00:18:22.670
+And then you start asking AI to teach you what it has built.
+
+341
+00:18:22.670 --> 00:18:24.630
+Say I am learning Rust.
+
+342
+00:18:24.630 --> 00:18:26.090
+I never learned Rust.
+
+343
+00:18:26.090 --> 00:18:27.470
+I never knew Rust.
+
+344
+00:18:27.470 --> 00:18:30.890
+I just ask AI to teach me about Rust, on the fly,
+
+345
+00:18:30.890 --> 00:18:33.450
+with the thing that it just built for me.
+
+346
+00:18:33.450 --> 00:18:35.910
+Show me what the memory borrowing thing is.
+
+347
+00:18:35.910 --> 00:18:38.670
+And then you start learning, with the help of AI.
+
+348
+00:18:38.670 --> 00:18:41.330
+After you learn enough, the road flips.
+
+349
+00:18:41.330 --> 00:18:44.090
+You become, you know more than the AI.
+
+350
+00:18:44.090 --> 00:18:48.010
+Then you can direct the AI to do exactly what you want to do.
+
+351
+00:18:48.010 --> 00:18:50.870
+Okay, now let us build a second version of that thing,
+
+352
+00:18:50.870 --> 00:18:52.990
+with exactly this, and that.
+
+353
+00:18:52.990 --> 00:18:56.770
+Then you internalize all the new knowledge into your brain.
+
+354
+00:18:56.770 --> 00:18:59.670
+Now, when we do the old-fashioned learning,
+
+355
+00:18:59.670 --> 00:19:03.490
+the old learning materials, a lot of them talk about syntax,
+
+356
+00:19:03.490 --> 00:19:04.850
+command lines.
+
+357
+00:19:04.850 --> 00:19:07.330
+Those things are kind of like, in the good old days,
+
+358
+00:19:07.330 --> 00:19:11.170
+before we had Google, people had to learn how to do research,
+
+359
+00:19:11.170 --> 00:19:12.550
+go to the library.
+
+360
+00:19:12.550 --> 00:19:13.930
+Those skills are gone.
+
+361
+00:19:13.930 --> 00:19:16.070
+You never have to use them again.
+
+362
+00:19:16.070 --> 00:19:19.150
+Do not waste your time memorizing the syntax.
+
+363
+00:19:19.150 --> 00:19:24.170
+Do not waste your time memorizing exactly which option you have to use to do a Git
+
+364
+00:19:24.170 --> 00:19:25.130
+command.
+
+365
+00:19:25.130 --> 00:19:27.910
+Just ask AI to pick it up on the fly.
+
+366
+00:19:27.910 --> 00:19:30.570
+Instead, you have to understand the concept:
+
+367
+00:19:30.570 --> 00:19:33.930
+why you have to use it, what problem that tool,
+
+368
+00:19:33.930 --> 00:19:37.690
+or that thing, is trying to solve, and when to use it,
+
+369
+00:19:37.690 --> 00:19:40.730
+and how it compares to the other solutions.
+
+370
+00:19:40.730 --> 00:19:42.630
+Let AI do the typing.
+
+371
+00:19:42.630 --> 00:19:44.050
+You do the thinking.
+
+372
+00:19:44.050 --> 00:19:45.870
+You still have to do the thinking.
+
+373
+00:19:45.870 --> 00:19:47.430
+AI cannot think.
+
+374
+00:19:47.430 --> 00:19:50.670
+It can pretend to think, but it really cannot.
+
+375
+00:19:50.670 --> 00:19:53.450
+You make the decisions, because at the end of the day,
+
+376
+00:19:53.450 --> 00:19:56.810
+you are held accountable for what your AI delivers.
+
+377
+00:19:56.810 --> 00:19:59.450
+If something is in a code, if something is wrong,
+
+378
+00:19:59.450 --> 00:20:03.090
+and the compiler creates a binary that is buggy,
+
+379
+00:20:03.090 --> 00:20:05.270
+we do not blame the compiler.
+
+380
+00:20:05.270 --> 00:20:07.710
+We blame the one who wrote the code.
+
+381
+00:20:07.710 --> 00:20:11.090
+Nowadays, if AI produces something that does not work,
+
+382
+00:20:11.090 --> 00:20:12.950
+we do not blame the AI.
+
+383
+00:20:12.950 --> 00:20:16.090
+We blame you, who built the AI agents.
+
+384
+00:20:16.090 --> 00:20:17.630
+So you just keep learning.
+
+385
+00:20:17.630 --> 00:20:21.010
+And you can learn anything, with the help of AI.
+
+386
+00:20:21.010 --> 00:20:23.610
+And the more you learn, the faster you learn,
+
+387
+00:20:23.610 --> 00:20:27.670
+the more scope you have, the better you can command your AI.
+
+388
+00:20:27.670 --> 00:20:29.730
+And AI is pretty dumb.
+
+389
+00:20:29.730 --> 00:20:33.090
+It has absolutely no common sense, even Astra,
+
+390
+00:20:33.090 --> 00:20:34.090
+or Fable.
+
+391
+00:20:34.440 --> 00:20:36.380
+That is the last slide.
+
+392
+00:20:36.380 --> 00:20:38.980
+It is the hierarchy of AI needs.
+
+393
+00:20:38.980 --> 00:20:43.120
+For a while, we had the Wi-Fi and the battery in the lowest layer.
+
+394
+00:20:43.120 --> 00:20:45.740
+Now we have something more: the tokens.
+
+395
+00:20:45.740 --> 00:20:48.880
+Without tokens, you cannot have self-actualization.
+
+396
+00:20:48.880 --> 00:20:50.980
+So try to burn more tokens.
+
+397
+00:20:50.980 --> 00:20:52.780
+Learn more about using AI.
+
+398
+00:20:52.780 --> 00:20:58.140
+And ultimately, you are what you learned, and how you command the AI agents.
+
+399
+00:20:58.140 --> 00:20:59.860
+AI is just a tool.
+
+400
+00:20:59.860 --> 00:21:01.680
+It will not replace you.
+
+401
+00:21:01.680 --> 00:21:03.200
+Okay, that is pretty much it.
+
+402
+00:21:03.200 --> 00:21:05.240
+That is the end of my presentation.
+
+403
+00:21:05.240 --> 00:21:05.800
 Thank you.

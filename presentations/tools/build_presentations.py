@@ -73,6 +73,11 @@ CSS = """
   h1.talk { font-size: 26px; margin: 14px 0 4px; line-height: 1.25; }
   .meta { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
   video { width: 100%; height: auto; background: #000; border: 1px solid var(--line); border-radius: 6px; }
+  video::cue { background: transparent; background-color: rgba(0, 0, 0, 0); color: #ffffff; font-weight: 600;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 6px rgba(0, 0, 0, 0.9); }
+  .ccbar { margin: 10px 0 0; }
+  .ccbtn { padding: 5px 12px; border: 1.5px solid var(--text); border-radius: 3px; background: var(--btn-bg); color: var(--text); font-size: 13px; font-weight: 600; cursor: pointer; }
+  .ccbtn:hover { background: var(--btn-hover); }
   .ainote { font-size: 13px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; margin: 12px 0 4px; }
   h2 { font-size: 20px; margin: 30px 0 10px; }
   ul.highlights { margin: 0; padding-left: 22px; font-size: 15px; line-height: 1.65; }
@@ -183,6 +188,7 @@ def detail_page(p):
     <track kind="subtitles" src="{esc(p['vtt'])}" srclang="en" label="English" default>
     Your browser does not support the video tag.
   </video>
+  <div class="ccbar"><button class="ccbtn" id="ccbtn" type="button">Subtitles: On</button></div>
   <p class="ainote">{esc(p.get('ai_note', ''))}</p>
   <h2>Summary highlights</h2>
   <ul class="highlights">
@@ -194,6 +200,22 @@ def detail_page(p):
       {transcript}
   </div>
 </div>
+<script>
+(function () {{
+  var v = document.querySelector('video');
+  var b = document.getElementById('ccbtn');
+  if (!v || !b) return;
+  var on = true;
+  function apply() {{
+    if (v.textTracks && v.textTracks.length) {{
+      v.textTracks[0].mode = on ? 'showing' : 'hidden';
+    }}
+    b.textContent = 'Subtitles: ' + (on ? 'On' : 'Off');
+  }}
+  b.addEventListener('click', function () {{ on = !on; apply(); }});
+  apply();
+}})();
+</script>
 </body>
 </html>
 """
