@@ -213,6 +213,16 @@
       "description_zh": "有關 AI 策略、組織設計與價值創造的管理文章。",
       "items": [
         {
+          "slug": "dont-automate-your-allies",
+          "title": "Don’t Automate Your Allies: The Political Economy of Corporate AI Adoption",
+          "title_zh": "不要自動化你的盟友：企業 AI 採用的政治經濟學",
+          "summary": "The strategic question in corporate AI is not how much work can be automated, but in which direction the disruption is aimed — at employees, at supplier rents, at competitors, or at value that did not previously exist. Each direction builds a different political coalition inside the firm, and the coalition decides whether the project compounds or stalls.",
+          "summary_zh": "企業 AI 策略的關鍵，不在於能自動化多少工作，而在於把顛覆指向哪個方向——員工、供應商的租金、競爭對手，還是前所未有的新價值。每個方向都會在企業內部形成不同的政治聯盟，而聯盟的向背，決定了項目是越做越大，還是中途夭折。",
+          "path": "articles/dont-automate-your-allies/index.md",
+          "cover": "articles/dont-automate-your-allies/cover.png",
+          "date": "2026-12-05"
+        },
+        {
           "slug": "companies-that-stop-learning",
           "title": "Companies That Stop Learning Will Be Eaten Alive by AI",
           "title_zh": "停止學習的公司，將被 AI 淘汰",
