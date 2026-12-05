@@ -30,3 +30,13 @@ not be extracted (LinkedIn signs each size separately). The local
 file is a 4x Lanczos upscale of the verified 160x106 thumbnail, so
 it looks softer than the other comics. If a full-resolution copy is
 ever obtained, just replace `images/13.jpg`.
+
+## Note on comic #32
+
+Comic #32 ("We can throw away most of the pre-AI tutorials…",
+2026-11-28) has the same limitation as #13: only the 160x106
+feed thumbnail's signed URL could be extracted (LinkedIn signs each
+size separately, and the high-res token would not validate for any
+other size path). The local file is a 4x Lanczos upscale of that
+thumbnail. If a full-resolution copy is ever obtained, just replace
+`images/32.jpg`.
