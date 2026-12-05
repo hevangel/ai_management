@@ -1,0 +1,21 @@
+{
+  "activity_id": "7534859713109401600",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534859713109401600/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-05T07:00:00+00:00",
+  "posted_at_hint": "8h",
+  "posted_at_approx": true,
+  "text": "How to test whether a LLM is just recalling what it memorized from the Internet vs it thinks over the problem before giving you the answer.\n\nPick a well-known oversaturated design from the internet, in my case 8086, create a golden reference with some subtle modifications, like change some interrupt behaves without breaking normal runs, so it won't affect the normal checks. It only fails in a different way than the real chip.\n\nThen catch any LLM write me code that mimic the original behavior. It is like catching dumb engineer copy and paste from stack-overflow without thinking.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-05T15:00:00Z"
+}

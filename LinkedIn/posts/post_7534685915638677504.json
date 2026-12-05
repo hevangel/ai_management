@@ -1,0 +1,37 @@
+{
+  "activity_id": "7534685915638677504",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534685915638677504/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-04T19:00:00+00:00",
+  "posted_at_hint": "20h",
+  "posted_at_approx": true,
+  "text": "Always ask your Codex and Claude Code to write down whatever hidden notes they store in the .claude or .codex folders. Export them, turn them into skills or knowledge base.\n\nThere is no big difference in the raw intelligent of frontier models these days, whichever harness gets to know your work pattern better feels smarter to the user.\n\nThose hidden folder are OpenAI and Anthropic's evil scheme try to vendor lock in their customers. The AI feels dumber when you try to switch and evaluate models from a different AI lab, so you just stay with your old one.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Mark Gantlett",
+        "profile_url": "https://www.linkedin.com/in/mark-gantlett-0617942/",
+        "headline": "Principal Systems Architect & Founder, Gantlett Systems Inc. | Deterministic Control Systems Beneath Enterprise AI Coding Tools (Nomos Open-Core)"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-04T20:00:00+00:00",
+      "posted_at_hint": "19h",
+      "posted_at_approx": true,
+      "text": "Moving repo memory out of vendor-specific .claude or .codex folders into a harness-agnostic store is the only way to keep models swappable. Otherwise switching labs feels like onboarding a junior who forgot every codebase convention overnight. The second trap right behind lock-in is unverified self-notes. If an agent writes down a workaround mid-session before tests and static checks pass, that stale shortcut ends up poisoning every future run across all your models. Gating memory writes behind verified commits, and flagging old notes whenever the files they reference change, keeps the knowledge portable without letting bad habits compound.",
+      "likes": 1,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-05T15:00:00Z"
+}

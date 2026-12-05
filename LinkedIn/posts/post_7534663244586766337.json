@@ -1,0 +1,37 @@
+{
+  "activity_id": "7534663244586766337",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534663244586766337/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-04T18:00:00+00:00",
+  "posted_at_hint": "21h",
+  "posted_at_approx": true,
+  "text": "The job of middle manager is to pass information around the employees\n\nThe job of AI native manager is to pass information around the agents harness from different AI labs.\n\nThe AI labs will optimize to get their own agents/models work well with themselves. If you only use one AI lab, you are vender locked in, they will jack up the price when they have the chance.\n\nTo prevent vendor lock-in, it is your job to get the agents/models from different AI labs work well with each other.\n\nTheir excess profit margin (potential) is our opportunities, where we can still bring value to our companies and clients.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Neeraj Khandelwal",
+        "profile_url": "https://www.linkedin.com/in/neerajkhandelwal/",
+        "headline": "Vice President Strategy at IRIS8"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-05T13:00:00+00:00",
+      "posted_at_hint": "2h",
+      "posted_at_approx": true,
+      "text": "Mixing agents from several labs only works if you can tell when one of them regresses. A shared eval set that every model must pass before it takes a task gives the manager a fair way to rotate them. Do you keep one today, or do you judge each lab on its own benchmarks?",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-05T15:00:00Z"
+}

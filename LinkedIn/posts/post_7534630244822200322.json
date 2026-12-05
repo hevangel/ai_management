@@ -1,0 +1,52 @@
+{
+  "activity_id": "7534630244822200322",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534630244822200322/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-04T16:00:00+00:00",
+  "posted_at_hint": "23h",
+  "posted_at_approx": true,
+  "text": "I have seen two junior engineers, build two different projects that enhance our team's productivity so much that if those tools existed in pre-AI era, they could turn them into startup ideas and get decent VC funding.\n\nThe senior engineers learnt to solve those problem the hard way, so we won't able to come up with those solutions, since we don't see them as a problem.\n\nGive you an analogy, if you are already very good at using vim/emacs, you won't bother to build VSCode. VSCode is built for people who don't know vim/emacs. Yet, VSCode was the biggest productivity gain I had in pre-AI era when I switched from vim to VSCode. Yes, I still use Vim mode in VSCode.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 16,
+  "reposts": 0,
+  "comment_count": 2,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Ömer Bartu Özgen",
+        "profile_url": "https://www.linkedin.com/in/bartuozgen/",
+        "headline": "Cascode şirketinde Co-Founder"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-04T22:00:00+00:00",
+      "posted_at_hint": "17h",
+      "posted_at_approx": true,
+      "text": "We also have to accept that young engineers can make decisions and take action much faster than older, more experienced ones. In the post-AI era, the work is clearly going to shift toward the younger generation, \"in my opinion.\"",
+      "likes": 1,
+      "replies": []
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Santosh Ahuja",
+        "profile_url": "https://www.linkedin.com/in/santoshnahuja/",
+        "headline": "Engineering Executive | AI Infrastructure · GPU/Accelerator Systems · Distributed Systems · Silicon & Hardware-to-Cloud"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-04T18:00:00+00:00",
+      "posted_at_hint": "21h",
+      "posted_at_approx": true,
+      "text": "Claude/Codex - \"All your editors are belong to me.\"",
+      "likes": 1,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-05T15:00:00Z"
+}

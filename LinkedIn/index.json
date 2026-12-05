@@ -3,11 +3,155 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-04T15:01:31.197829+00:00",
-  "total_posts": 966,
-  "total_comments": 517,
+  "generated_at": "2026-12-05T15:27:39.457958+00:00",
+  "total_posts": 982,
+  "total_comments": 522,
   "total_replies": 377,
   "posts": [
+    {
+      "activity_id": "7534890076452036608",
+      "file": "posts/post_7534890076452036608.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534890076452036608/",
+      "posted_at": "2026-12-05T09:00:00+00:00",
+      "title": "Grok image generation is very bad at following my prompt. It is completely usele…",
+      "likes": 0,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7534882726823251968",
+      "file": "posts/post_7534882726823251968.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534882726823251968/",
+      "posted_at": "2026-12-05T08:00:00+00:00",
+      "title": "Elegato rejected my herdr plugin for Stream Deck Reason, duplication. But the tw…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534859713109401600",
+      "file": "posts/post_7534859713109401600.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534859713109401600/",
+      "posted_at": "2026-12-05T07:00:00+00:00",
+      "title": "How to test whether a LLM is just recalling what it memorized from the Internet…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534815687018467328",
+      "file": "posts/post_7534815687018467328.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534815687018467328/",
+      "posted_at": "2026-12-05T04:00:00+00:00",
+      "title": "Google bait and switch Gemini Pro plan Family can no longer share antigravity to…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534796436257902592",
+      "file": "posts/post_7534796436257902592.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534796436257902592/",
+      "posted_at": "2026-12-05T03:00:00+00:00",
+      "title": "As long as there are more than 3 frontier AI labs, they have no choice but keep…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534787436866973696",
+      "file": "posts/post_7534787436866973696.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534787436866973696/",
+      "posted_at": "2026-12-05T02:00:00+00:00",
+      "title": "No harness is the best harness - latest research from Microsoft https://lnkd.in/…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534788952067682305",
+      "file": "posts/post_7534788952067682305.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534788952067682305/",
+      "posted_at": "2026-12-05T02:00:00+00:00",
+      "title": "Lisa x TSMC - the groundbreaking of the new Arizona fab, that builds the most ad…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534757046274064384",
+      "file": "posts/post_7534757046274064384.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534757046274064384/",
+      "posted_at": "2026-12-05T00:00:00+00:00",
+      "title": "I talked to ChatGPT too much about the stock market. Now whenever I ask it some…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534759845758115840",
+      "file": "posts/post_7534759845758115840.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534759845758115840/",
+      "posted_at": "2026-12-05T00:00:00+00:00",
+      "title": "The industrial revolution commoditized physical labor The computer revolution co…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534715576951255040",
+      "file": "posts/post_7534715576951255040.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534715576951255040/",
+      "posted_at": "2026-12-04T21:00:00+00:00",
+      "title": "Use AI wisely at work. Same prompt on three AI, which one you like better? 1. Ge…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534690847410462720",
+      "file": "posts/post_7534690847410462720.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534690847410462720/",
+      "posted_at": "2026-12-04T20:00:00+00:00",
+      "title": "I was running so many agents that they crashed my 128G machine When you are usin…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534691397145198592",
+      "file": "posts/post_7534691397145198592.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534691397145198592/",
+      "posted_at": "2026-12-04T20:00:00+00:00",
+      "title": "Using AI to go after your coworkers' jobs, everyone hates you Using AI to go aft…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534685915638677504",
+      "file": "posts/post_7534685915638677504.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534685915638677504/",
+      "posted_at": "2026-12-04T19:00:00+00:00",
+      "title": "Always ask your Codex and Claude Code to write down whatever hidden notes they s…",
+      "likes": 2,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7534663244586766337",
+      "file": "posts/post_7534663244586766337.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534663244586766337/",
+      "posted_at": "2026-12-04T18:00:00+00:00",
+      "title": "The job of middle manager is to pass information around the employees The job of…",
+      "likes": 4,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7534649672695676929",
+      "file": "posts/post_7534649672695676929.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534649672695676929/",
+      "posted_at": "2026-12-04T17:00:00+00:00",
+      "title": "You should keep burning tokens at long as there is margin utilities of that toke…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7534630244822200322",
+      "file": "posts/post_7534630244822200322.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534630244822200322/",
+      "posted_at": "2026-12-04T16:00:00+00:00",
+      "title": "I have seen two junior engineers, build two different projects that enhance our…",
+      "likes": 16,
+      "comment_count": 2
+    },
     {
       "activity_id": "7534510701613101056",
       "file": "posts/post_7534510701613101056.json",

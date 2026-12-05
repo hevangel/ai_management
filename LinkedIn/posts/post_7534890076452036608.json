@@ -1,0 +1,37 @@
+{
+  "activity_id": "7534890076452036608",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534890076452036608/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-05T09:00:00+00:00",
+  "posted_at_hint": "6h",
+  "posted_at_approx": true,
+  "text": "Grok image generation is very bad at following my prompt. It is completely useless.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 0,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Christopher Fortin",
+        "profile_url": "https://www.linkedin.com/in/crfortin/",
+        "headline": "Founder, SVP Strategic Development at 5Seams, Inc."
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-05T14:25:00+00:00",
+      "posted_at_hint": "35m",
+      "posted_at_approx": true,
+      "text": "Well I'd prefer to say, not there yet. But yes.",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-05T15:00:00Z"
+}

@@ -1,0 +1,24 @@
+{
+  "activity_id": "7534787436866973696",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534787436866973696/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-05T02:00:00+00:00",
+  "posted_at_hint": "13h",
+  "posted_at_approx": true,
+  "text": "No harness is the best harness - latest research from Microsoft\n\nhttps://lnkd.in/g32bkBxT",
+  "post_type": "article_share",
+  "shared_article": {
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://microsoft.github.io/FreeHand/"
+  },
+  "reshared_post": null,
+  "likes": 1,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-05T15:00:00Z"
+}
