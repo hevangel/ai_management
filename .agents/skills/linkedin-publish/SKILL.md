@@ -51,9 +51,13 @@ link to the site instead.
    `py -3 -m pip install --user markdown`, then
    `markdown.markdown(body, extensions=['extra'])`. The Pulse paste keeps
    `<p>/<strong>/<em>/<h2>` rich formatting; `<hr>` section breaks may or may
-   not survive — text is what must survive. Tables and code blocks may be
-   flattened; check them after pasting.
-4. Check for leftovers before pasting: no `\[a-zA-Z]+` and no `\(`, `\[`, `\)`
+   not survive — text is what must survive.
+4. **Tables always flatten** (confirmed 2026-12-06): the Pulse editor is a Quill
+   editor with no table format, so pasted `<table>` markup collapses into one
+   run-on paragraph no matter what HTML trickery is used. The fix that works is
+   **table as image** — see "Tables as images" below. `<pre>`/code blocks are
+   likewise flattened; render them as images too if alignment matters.
+5. Check for leftovers before pasting: no `\[a-zA-Z]+` and no `\(`, `\[`, `\)`
    remain in the LinkedIn copy.
 
 ## Browser mechanics (learned 2026-10-25, all confirmed live)
@@ -95,6 +99,32 @@ link to the site instead.
   2. Dispatch one paste event carrying the full HTML + plain-text twin.
   3. Verify: `innerText` length ≈ 36 k for a 5 k-word essay, head matches the
      first sentence, tail matches the last line.
+- **Tables as images** (confirmed 2026-12-06, the only proper-looking fix):
+  1. Render each table to a PNG locally — PIL script, booktabs style (bold
+     header row between two full-width rules, hairline row separators, label
+     column left-aligned / value columns right-aligned, Georgia, 2x scale,
+     ~1400 logical px wide). Saves to `scratchpad/`.
+  2. Transport the PNGs' base64 into the page via chunked `evaluate` args.
+     Note `evaluate(fn, arg)` forwards exactly ONE extra argument — pass
+     `{i, d}` objects — and ~50 KB per chunk is safe. Stash on `window.__x`.
+  3. Paste the body with `<p>[[TABLE: label]]</p>` placeholder paragraphs at
+     the table positions. (Don't rely on deleting the placeholder line with
+     Home/Shift+End — key behavior is unreliable; anchor on real paragraphs.)
+  4. Place the caret: `scrollIntoView` the anchor paragraph (the text line
+     that precedes the table), CUA-click its right end, CUA `End`, CUA
+     `Enter` to open a fresh paragraph.
+  5. CUA-click the toolbar's image icon (last toolbar button, ≈x 887 y 88 at
+     1366x900). The "Add image or video" dialog mounts `input[type=file]`
+     under an overlay that blocks the "Upload from computer" click — skip the
+     button, deep-search shadow DOM for the input and inject the File
+     directly (same DataTransfer dance as the cover).
+  6. The dialog offers **Alternative text** — write a real data summary
+     there (accessibility), "Add", then "Next". The image inserts at the
+     caret. Repeat per table; verify `editor.querySelectorAll('img').length`.
+- **Data transport gotcha**: string-form `evaluate("...")` with regex
+  literals gets backslashes halved in transport (`/\[\[TABLE:/g` breaks).
+  Use function-form `evaluate(() => ...)` for anything containing regex or
+  backslashes.
 - **Draft autosave is a trap**: the editor saves continuously ("Draft - saved").
   A reload does NOT give a blank editor — it restores the last save. Escape a
   bad state inside the editor (click into the text, `Control+a`, `Backspace`,
@@ -156,12 +186,23 @@ screenshot and update this section with what actually works.
 
 ## Editing an already-published article
 
-Open `https://www.linkedin.com/article/edit/<id>/` (the id is in the edit URL
-shown while drafting, and under Manage on the live article). The page shows an
-**Update** button instead of Next/Publish. Clear the body, paste the corrected
-HTML, verify, then click **Update** — it re-publishes in place, keeps the same
-`/pulse/...` URL and does **not** create a new share post. Confirm on the live
-page by searching `document.body.innerText` for expected strings.
+Open `https://www.linkedin.com/article/edit/<id>/` (confirmed 2026-12-06).
+Finding the id: `linkedin.com/article/manage/published/` lists articles with
+their `/pulse/<slug>/` links; the numeric id is NOT in the slug — open the
+pulse page and regex the page source for `article/edit/(\d+)` (also matches
+`"articleId"` / `urn:li:article:`). The page shows an **Update** button
+instead of Next/Publish. Clear the body, paste the corrected HTML (tables →
+placeholder paragraphs → inline images, same as the publish flow — cover and
+title survive the body clear), verify, then click **Update** — it
+re-publishes in place, keeps the same `/pulse/...` URL and does **not**
+create a new share post. Confirm on the live page by searching
+`document.body.innerText` for expected strings plus the inserted table
+images' alt text, and check the original share post still exists under
+`/in/horacechan/recent-activity/all/`. The draft autosave trap applies here
+too; also, tabs released between turns orphan a `/article/new/` draft
+entirely (it never appears under Manage → Drafts) — for unpublished drafts
+nothing is recoverable, so redo the flow; for published articles always edit
+via the edit URL.
 
 ## Feed composer — plain posts, DMs, comments (the hard way)
 

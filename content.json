@@ -213,6 +213,16 @@
       "description_zh": "有關 AI 策略、組織設計與價值創造的管理文章。",
       "items": [
         {
+          "slug": "capture-value-for-your-company",
+          "title": "Your Job Is to Capture Value for Your Company",
+          "title_zh": "你的工作，是為公司奪取價值",
+          "summary": "The economic purpose of a job is not to perform tasks but to help the company capture value. Drawing on Brandenburger, Teece, Coase, and fifty years of semiconductor history, a case for why competition among AI suppliers makes employees who defend their employer’s economic surplus more valuable, not less.",
+          "summary_zh": "一份工作在經濟上的目的，不是執行任務，而是幫公司奪取價值。結合 Brandenburger、Teece、Coase 與半導體業半世紀的歷史，解釋為何 AI 供應商之間的競爭，反而令能守住公司經濟剩餘的員工更有價值。",
+          "path": "articles/capture-value-for-your-company/index.md",
+          "cover": "articles/capture-value-for-your-company/cover.png",
+          "date": "2026-12-06"
+        },
+        {
           "slug": "dont-automate-your-allies",
           "title": "Don’t Automate Your Allies: The Political Economy of Corporate AI Adoption",
           "title_zh": "不要自動化你的盟友：企業 AI 採用的政治經濟學",
