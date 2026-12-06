@@ -1,0 +1,21 @@
+{
+  "activity_id": "7535090982329929729",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535090982329929729/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-05T21:50:00+00:00",
+  "posted_at_hint": "17h",
+  "posted_at_approx": true,
+  "text": "While everyone is busy rewriting every software to Rust.\nThere is actually a programming language safer than Rust, we should rewrite everything in ADA instead.\nEven better, ADA already had a native CPU, Intel iAPX 432, the chip that supposed to end the 8-bit era. 8086 was an accident, it just a stop-gap solution that refuse to leave.\nWhat if 432 was not delayed, how would the CPU tech tree had developed in the past 40 years?\nFable, please speed run the 432 tech tree to TSMC 2nm, build the ADA version of Windows, Linux, etc, make no mistake.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-06T14:50:00Z"
+}

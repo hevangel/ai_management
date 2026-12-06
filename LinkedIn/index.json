@@ -3,11 +3,47 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-05T15:27:39.457958+00:00",
-  "total_posts": 982,
-  "total_comments": 522,
+  "generated_at": "2026-12-06T14:50:49.456894+00:00",
+  "total_posts": 986,
+  "total_comments": 523,
   "total_replies": 377,
   "posts": [
+    {
+      "activity_id": "7535134847858642945",
+      "file": "posts/post_7535134847858642945.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535134847858642945/",
+      "posted_at": "2026-12-06T00:50:00+00:00",
+      "title": "If you use AI to merely cut cost, layoff your employees, you are doing it WRONG.…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7535082504618262528",
+      "file": "posts/post_7535082504618262528.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535082504618262528/",
+      "posted_at": "2026-12-05T21:50:00+00:00",
+      "title": "As promised, here is my talk on my journey to become an AI naive engineer and tu…",
+      "likes": 1,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7535090982329929729",
+      "file": "posts/post_7535090982329929729.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535090982329929729/",
+      "posted_at": "2026-12-05T21:50:00+00:00",
+      "title": "While everyone is busy rewriting every software to Rust. There is actually a pro…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7535046781147992064",
+      "file": "posts/post_7535046781147992064.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535046781147992064/",
+      "posted_at": "2026-12-05T18:50:00+00:00",
+      "title": "Gemini is dumb. The Gemini app can't see my GitHub issues. ChatGPT, Claude, Muse…",
+      "likes": 0,
+      "comment_count": 0
+    },
     {
       "activity_id": "7534890076452036608",
       "file": "posts/post_7534890076452036608.json",

@@ -1,0 +1,37 @@
+{
+  "activity_id": "7535082504618262528",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535082504618262528/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-05T21:50:00+00:00",
+  "posted_at_hint": "17h",
+  "posted_at_approx": true,
+  "text": "As promised, here is my talk on my journey to become an AI naive engineer and turn my little team into an AI naive team.\nhttps://lnkd.in/gXZRBc9s",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 1,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Job K Joseph",
+        "profile_url": "https://www.linkedin.com/in/jobkjoseph/",
+        "headline": "Director - Hi-tech | Global Presales Leader | Enterprise Strategy | CXO Advisor | Thought Leader | Insight-Led Digital Transformation /Growth Partner"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-06T07:50:00+00:00",
+      "posted_at_hint": "7h",
+      "posted_at_approx": true,
+      "text": "You mean native and not naive right",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-06T14:50:00Z"
+}
