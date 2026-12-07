@@ -1,0 +1,52 @@
+{
+  "activity_id": "7535475342464147456",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535475342464147456/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-06T23:54:00+00:00",
+  "posted_at_hint": "15h",
+  "posted_at_approx": true,
+  "text": "People said 486 is just 386 + 387, I guess it is true.\nI already have a working 386 and 387 RTL.\nGPT 6.2 Sol got Windows boot up in my scratch build 486 SystemVerilog RTL in less than 24 hours.\nThe next challenge is Pentium, see how far AI can rebuild classic chips. I have a feeling if AI can build a Zen1 on its own, it is time for me to retire as a silicon engineer. Until that happens, AI still need human engineers around to build chips.\nhttps://lnkd.in/gWcsUizy",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 7,
+  "reposts": 0,
+  "comment_count": 2,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Ahmed Hassan",
+        "profile_url": "https://www.linkedin.com/in/ahassann/",
+        "headline": "Senior Verification Consultant at Siemens EDA"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-07T10:54:00+00:00",
+      "posted_at_hint": "4h",
+      "posted_at_approx": true,
+      "text": "Did you boot windows using a sv simulator? How much time did it take?",
+      "likes": 0,
+      "replies": []
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Lilit Muradyan",
+        "profile_url": "https://www.linkedin.com/in/muradyanlilit/",
+        "headline": "Operations & Business Coordinator | Program Management & Partnerships | AMD Brand Ambassador at AMD"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-07T09:54:00+00:00",
+      "posted_at_hint": "5h",
+      "posted_at_approx": true,
+      "text": "Perhaps the future isn't about AI replacing silicon engineers, but empowering them to achieve in days what once took months. The real breakthrough will be when AI moves beyond recreating the past to inventing something entirely new",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-07T14:54:00Z"
+}

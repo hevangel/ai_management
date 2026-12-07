@@ -1,0 +1,37 @@
+{
+  "activity_id": "7535577494926704640",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535577494926704640/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-07T05:54:00+00:00",
+  "posted_at_hint": "9h",
+  "posted_at_approx": true,
+  "text": "Writing code with AI now is like how the programmers back in the 60s write code with COBOL for the first time\nYou don't have to remember syntax/machine code anymore, you write program in this weird language that looks like English but it is not exactly English.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Lilit Muradyan",
+        "profile_url": "https://www.linkedin.com/in/muradyanlilit/",
+        "headline": "Operations & Business Coordinator | Program Management & Partnerships | AMD Brand Ambassador at AMD"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-07T09:54:00+00:00",
+      "posted_at_hint": "5h",
+      "posted_at_approx": true,
+      "text": "An interesting parallel! Perhaps the next generation of programmers won't be defined by how well they write code, but by how effectively they translate ideas into solutions.",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-07T14:54:00Z"
+}

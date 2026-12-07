@@ -1,0 +1,52 @@
+{
+  "activity_id": "7535599231806418944",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535599231806418944/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-07T07:54:00+00:00",
+  "posted_at_hint": "7h",
+  "posted_at_approx": true,
+  "text": "Instead of banning open source LLM, the government to make a law that all AI lab has to public their pre training dataset to allow independent audit.\n\nJust fix the problem at the root cause. If bio weapon or nuclear bomb blue print never show up in the pre training data, the LLM won't able to answer those questions\n\nIf the LLM still able to figure out how to build a nuclear bomb with just physics textbook, well at least we get an true AGI.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 5,
+  "reposts": 0,
+  "comment_count": 2,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Craig Gagnon BSc",
+        "profile_url": "https://www.linkedin.com/in/craig-gagnon-chemist/",
+        "headline": "De-Risking Critical Infrastructure at Speed (Telcarion) | Chemist | Vendor to BHP, TetraTech | $100M+/40b litres water treated Client Impact"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-07T11:54:00+00:00",
+      "posted_at_hint": "(edited) 3h",
+      "posted_at_approx": true,
+      "text": "The same phenomena that causes hallucinations also causes genuine \"inspiration\" and innovation in an LLM. So an LLM can genuinely invent things by accident. The question isnt if you feed a very large LLM physics data can it build a bomb. It can. The problem for the builder is testing if a certain design works. The training data set wont tell you everything if there is a real, physical/emperical data collection step inbetween that you can use to slap LoRA adapters/context/RAG to an already capable model. So for breakthroughs that can happen through incremental emperical feedback, a publicly displayed training corpus wont catch the danger. Or said another way, LLM's innovate by hallucination. So if there is an emperical confirmation mechanism and feedback loop possible then an LLM's training data wont reveal the dangers.b",
+      "likes": 0,
+      "replies": []
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Lilit Muradyan",
+        "profile_url": "https://www.linkedin.com/in/muradyanlilit/",
+        "headline": "Operations & Business Coordinator | Program Management & Partnerships | AMD Brand Ambassador at AMD"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-07T09:54:00+00:00",
+      "posted_at_hint": "5h",
+      "posted_at_approx": true,
+      "text": "Interesting perspective! Transparency in AI training data could be a meaningful step toward accountability. However, AI safety isn't just about what models are trained on, but also what they can infer and generate. Addressing both is essential for responsible innovation",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-07T14:54:00Z"
+}

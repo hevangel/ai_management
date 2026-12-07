@@ -1,0 +1,68 @@
+{
+  "activity_id": "7535416246083829761",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535416246083829761/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-06T19:54:00+00:00",
+  "posted_at_hint": "19h",
+  "posted_at_approx": true,
+  "text": "I managed to get dot work on a super long computation intensive task 24x7 and only reports its progress to me at each milestone\nThe report, evidence, code, testcases are all pushed into GitHub, I can take my time reviewing its work at my own pace\nThat's how you should use AI, slave drive it on taking care of the mental labor chores 24x7. If tokens are subsidized, burn as much as you can. If VM is subsidized, keep the CPU spinning and the RAM utilized close to full as much as you care. It feels like the era when Uber rides were cheap,  it won't last forever, enjoy and abuse it while you still can",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 3,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Thejas Koneripalli Govindarajulu",
+        "profile_url": "https://www.linkedin.com/in/thejas-koneripalli-govindarajulu-1a2980b3/",
+        "headline": "Senior Design Verification Engineer at VIK TECH"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-07T06:54:00+00:00",
+      "posted_at_hint": "8h",
+      "posted_at_approx": true,
+      "text": "feel really scary ,What kind code is written ,no accountablity  .That danger",
+      "likes": 0,
+      "replies": [
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Horace Chan",
+            "profile_url": "https://www.linkedin.com/in/horacechan",
+            "headline": "Using AI building the chips that power the AI."
+          },
+          "is_author_reply": true,
+          "posted_at": "2026-12-07T06:54:00+00:00",
+          "posted_at_hint": "(edited) 8h",
+          "posted_at_approx": true,
+          "text": "Thejas Koneripalli Govindarajulu examples code of every single computer textbook port to Rust and Python.\n\nthe original C or whatever programming language is the orcale. It is a simple pass/fail check that the new code is 100% the same as the old code.",
+          "likes": 0,
+          "replies": []
+        },
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Thejas Koneripalli Govindarajulu",
+            "profile_url": "https://www.linkedin.com/in/thejas-koneripalli-govindarajulu-1a2980b3/",
+            "headline": "Senior Design Verification Engineer at VIK TECH"
+          },
+          "is_author_reply": false,
+          "posted_at": "2026-12-07T06:54:00+00:00",
+          "posted_at_hint": "8h",
+          "posted_at_approx": true,
+          "text": "Horace Chan AI is recongise the pattern the way of working and make free more time for yourself and dive into more techinal that ever and explore more to do",
+          "likes": 0,
+          "replies": []
+        }
+      ]
+    }
+  ],
+  "scraped_at": "2026-12-07T14:54:00Z"
+}

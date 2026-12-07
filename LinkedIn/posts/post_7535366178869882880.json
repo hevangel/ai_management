@@ -1,0 +1,37 @@
+{
+  "activity_id": "7535366178869882880",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535366178869882880/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-06T15:54:00+00:00",
+  "posted_at_hint": "23h",
+  "posted_at_approx": true,
+  "text": "OpenAI and Anthropic should automatically save my KV cache when my job is stopped hitting 5 hours limit, then load the KV cache back and auto resume in the next 5 hours. The first run after the 5 hours limit is reset burns lots of tokens, since they have to rebuild the KV cache.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 3,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Sai Kalyan G",
+        "profile_url": "https://www.linkedin.com/in/sai-kalyan-g-1861659b/",
+        "headline": "R&D DV Engineer"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-06T16:54:00+00:00",
+      "posted_at_hint": "22h",
+      "posted_at_approx": true,
+      "text": "Not in their interest to optimize this 🤣",
+      "likes": 1,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-07T14:54:00Z"
+}

@@ -1,0 +1,52 @@
+{
+  "activity_id": "7535483041599696896",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535483041599696896/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-06T23:54:00+00:00",
+  "posted_at_hint": "15h",
+  "posted_at_approx": true,
+  "text": "I don't think AI can think out of the box. I asked both GPT and Claude, (Sol and Opus, high effort, haven't try Fable or Astra, I am too cheap, I only got the $20 plan) on Warren Buffet's famous quote about 'If you don't find a way to make money while you sleep, you will work until you die', keep nudging them to find the obvious error in this quote, they simply can't. Both of them just give me random slop they copy from the Internet. The AI can't reason out one simply fact that contradict with Buffet's famous 'mis-quote', Warren Buffet have been working until he died. Even after he retired, his Thanksgiving letter is still work. The AI did clarify Buffet never said this quote though.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 6,
+  "reposts": 0,
+  "comment_count": 2,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Lilit Muradyan",
+        "profile_url": "https://www.linkedin.com/in/muradyanlilit/",
+        "headline": "Operations & Business Coordinator | Program Management & Partnerships | AMD Brand Ambassador at AMD"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-07T09:54:00+00:00",
+      "posted_at_hint": "5h",
+      "posted_at_approx": true,
+      "text": "Perhaps the real test of intelligence isn't how much information AI can provide, but whether it can question the assumptions everyone else takes for granted",
+      "likes": 0,
+      "replies": []
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Alexander N. Cutler, M.S.",
+        "profile_url": "https://www.linkedin.com/in/cutleralexander/",
+        "headline": "Deep Tech Operator | Regulatory | Synthetic Semantics | AI@UW Advisory Council"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-06T23:54:00+00:00",
+      "posted_at_hint": "15h",
+      "posted_at_approx": true,
+      "text": "It can't think at all.",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-07T14:54:00Z"
+}

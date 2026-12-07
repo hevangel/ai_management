@@ -3,11 +3,128 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-06T14:50:49.456894+00:00",
-  "total_posts": 986,
-  "total_comments": 523,
-  "total_replies": 377,
+  "generated_at": "2026-12-07T14:57:24.226050+00:00",
+  "total_posts": 999,
+  "total_comments": 535,
+  "total_replies": 379,
   "posts": [
+    {
+      "activity_id": "7535599231806418944",
+      "file": "posts/post_7535599231806418944.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535599231806418944/",
+      "posted_at": "2026-12-07T07:54:00+00:00",
+      "title": "Instead of banning open source LLM, the government to make a law that all AI lab…",
+      "likes": 5,
+      "comment_count": 2
+    },
+    {
+      "activity_id": "7535577494926704640",
+      "file": "posts/post_7535577494926704640.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535577494926704640/",
+      "posted_at": "2026-12-07T05:54:00+00:00",
+      "title": "Writing code with AI now is like how the programmers back in the 60s write code…",
+      "likes": 2,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7535554539366567937",
+      "file": "posts/post_7535554539366567937.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535554539366567937/",
+      "posted_at": "2026-12-07T04:54:00+00:00",
+      "title": "Until Claude answer this question honestly, DON'T trust any answer coming from C…",
+      "likes": 2,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7535535197501669376",
+      "file": "posts/post_7535535197501669376.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535535197501669376/",
+      "posted_at": "2026-12-07T03:54:00+00:00",
+      "title": "Fable is as dumb as Opus, they can't think out side of the box. I asked them the…",
+      "likes": 1,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7535474760831606784",
+      "file": "posts/post_7535474760831606784.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535474760831606784/",
+      "posted_at": "2026-12-06T23:54:00+00:00",
+      "title": "Don't worry about AI will take your job way. If you worry, you don't understand…",
+      "likes": 1,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7535475342464147456",
+      "file": "posts/post_7535475342464147456.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535475342464147456/",
+      "posted_at": "2026-12-06T23:54:00+00:00",
+      "title": "People said 486 is just 386 + 387, I guess it is true. I already have a working…",
+      "likes": 7,
+      "comment_count": 2
+    },
+    {
+      "activity_id": "7535483041599696896",
+      "file": "posts/post_7535483041599696896.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535483041599696896/",
+      "posted_at": "2026-12-06T23:54:00+00:00",
+      "title": "I don't think AI can think out of the box. I asked both GPT and Claude, (Sol and…",
+      "likes": 6,
+      "comment_count": 2
+    },
+    {
+      "activity_id": "7535416246083829761",
+      "file": "posts/post_7535416246083829761.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535416246083829761/",
+      "posted_at": "2026-12-06T19:54:00+00:00",
+      "title": "I managed to get dot work on a super long computation intensive task 24x7 and on…",
+      "likes": 2,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7535401390777720833",
+      "file": "posts/post_7535401390777720833.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535401390777720833/",
+      "posted_at": "2026-12-06T18:54:00+00:00",
+      "title": "AI labs dumping millions pages of mathematical proofs no human can read is their…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7535410794570792960",
+      "file": "posts/post_7535410794570792960.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535410794570792960/",
+      "posted_at": "2026-12-06T18:54:00+00:00",
+      "title": "Slackware 3.0 Linux 1.2.13 (1995) boots up in my 80386 scratch rebuild in System…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7535393601388789760",
+      "file": "posts/post_7535393601388789760.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535393601388789760/",
+      "posted_at": "2026-12-06T17:54:00+00:00",
+      "title": "There are two types of people in the world who can get wealthy : people who can…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7535372626324598784",
+      "file": "posts/post_7535372626324598784.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535372626324598784/",
+      "posted_at": "2026-12-06T16:54:00+00:00",
+      "title": "If you can description the required external behavior of you module to AI and ca…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7535366178869882880",
+      "file": "posts/post_7535366178869882880.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535366178869882880/",
+      "posted_at": "2026-12-06T15:54:00+00:00",
+      "title": "OpenAI and Anthropic should automatically save my KV cache when my job is stoppe…",
+      "likes": 3,
+      "comment_count": 1
+    },
     {
       "activity_id": "7535134847858642945",
       "file": "posts/post_7535134847858642945.json",

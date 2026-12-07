@@ -1,0 +1,40 @@
+{
+  "activity_id": "7535474760831606784",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535474760831606784/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-06T23:54:00+00:00",
+  "posted_at_hint": "15h",
+  "posted_at_approx": true,
+  "text": "Don't worry about AI will take your job way.  If you worry, you don't understand the true nature of your job.",
+  "post_type": "article_share",
+  "shared_article": {
+    "title": "Your Job Is to Capture Value for Your Company",
+    "url": "https://www.linkedin.com/pulse/your-job-capture-value-company-horace-chan-tkunc/"
+  },
+  "reshared_post": null,
+  "likes": 1,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Lilit Muradyan",
+        "profile_url": "https://www.linkedin.com/in/muradyanlilit/",
+        "headline": "Operations & Business Coordinator | Program Management & Partnerships | AMD Brand Ambassador at AMD"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-07T09:54:00+00:00",
+      "posted_at_hint": "5h",
+      "posted_at_approx": true,
+      "text": "AI can replace tasks, but understanding the purpose behind those tasks is what makes human expertise truly valuable.",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-07T14:54:00Z"
+}
