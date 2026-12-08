@@ -3,11 +3,20 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-07T14:57:24.226050+00:00",
-  "total_posts": 999,
+  "generated_at": "2026-12-08T14:53:48.748583+00:00",
+  "total_posts": 1000,
   "total_comments": 535,
   "total_replies": 379,
   "posts": [
+    {
+      "activity_id": "7535936052717379584",
+      "file": "posts/post_7535936052717379584.json",
+      "url": "https://www.linkedin.com/posts/horacechan_amdabrbrandabrambassadors-ugcPost-7535936052717379584-BR79/",
+      "posted_at": "2026-12-08T05:53:34+00:00",
+      "title": "Physical computing is the next frontier in AI. #amd_brand_ambassadors",
+      "likes": 3,
+      "comment_count": 0
+    },
     {
       "activity_id": "7535599231806418944",
       "file": "posts/post_7535599231806418944.json",
