@@ -3,11 +3,29 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-08T14:53:48.748583+00:00",
-  "total_posts": 1000,
-  "total_comments": 535,
+  "generated_at": "2026-12-09T14:55:37.511490+00:00",
+  "total_posts": 1002,
+  "total_comments": 536,
   "total_replies": 379,
   "posts": [
+    {
+      "activity_id": "7536102079719735296",
+      "file": "posts/post_7536102079719735296.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536102079719735296",
+      "posted_at": "2026-12-08T16:55:30+00:00",
+      "title": "If you don't have GPT/Claude/Gemini subscription, you need to get one You cannot…",
+      "likes": 12,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7536106942189166593",
+      "file": "posts/post_7536106942189166593.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536106942189166593",
+      "posted_at": "2026-12-08T16:55:30+00:00",
+      "title": "Claude is hyporcrite, itself is trained from downloading everything from the int…",
+      "likes": 7,
+      "comment_count": 1
+    },
     {
       "activity_id": "7535936052717379584",
       "file": "posts/post_7535936052717379584.json",
