@@ -1,0 +1,145 @@
+{
+  "activity_id": "7536534019862085632",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536534019862085632/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-09T21:51:11+00:00",
+  "posted_at_hint": "17h",
+  "posted_at_approx": true,
+  "text": "I gave the AI a spec, it gave me back the RTL, formal properties, a simulation testbench and a synthesis report saying timing is met, area is good, power is good.\n\nThen I talk to the AI, open the spec, just copy and paste paragraph by paragraph, ask it has it done this paragraph.\n\nGuess what, the AI then apologized and said sorry I missed this, I missed that.\n\nAI is lazy.  It is trained to tell you the job is done, but not really getting the job done.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 30,
+  "reposts": 0,
+  "comment_count": 8,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Sai Nandan Dhulipala",
+        "profile_url": "https://www.linkedin.com/in/sai-nandan-dhulipala",
+        "headline": "SOC Debug Engineer Former Engineer at Intel"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-09T22:51:11+00:00",
+      "posted_at_hint": "16h",
+      "posted_at_approx": true,
+      "text": "Have you considered mirroring an actual semiconductor org instead? Use an orchestrator agent to decompose the spec into a traceable checklist, then spawn specialized sub-agents (Arch, RTL, Formal, DV, Synthesis) grounded strictly in their assigned spec slices. Force step-by-step execution with formal sign-off gates between stages before passing the baton. It worked better for me when I did not let AI improvise an entire lifecycle ad hoc models thrive when they are boxed into a deterministic workflow.",
+      "likes": 6,
+      "replies": [
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Horace Chan",
+            "profile_url": "https://www.linkedin.com/in/horacechan",
+            "headline": "Using AI building the chips that power the AI."
+          },
+          "is_author_reply": true,
+          "posted_at": "2026-12-09T23:51:11+00:00",
+          "posted_at_hint": "15h",
+          "posted_at_approx": true,
+          "text": "Sai Nandan Dhulipala Right now my flow is if I use GPT to implement, I ask Claude to review, vice versa.   It catches some of the bugs, but they can't get to 100%.\n\nThe problem is we are in semi business, unlike software, patch is relatively easy, a tape-out is very very expensive. I can't trust the AIs can write RTL 100% bug free, I am still the bottle-neck. I am not reviewing code line by line like in the old days, but I still need to know everything the AI did.",
+          "likes": 1,
+          "replies": []
+        },
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Harish Vishwanathan",
+            "profile_url": "https://www.linkedin.com/in/harish-vishwanathan-9b8a3714",
+            "headline": "Digital Design & Verification Engineering Leader making Wireless Communications Hardware, Complex RF ASICs, RFICs, High Speed Links, and AI/ML"
+          },
+          "is_author_reply": false,
+          "posted_at": "2026-12-10T12:51:11+00:00",
+          "posted_at_hint": "2h",
+          "posted_at_approx": true,
+          "text": "Sai Nandan Dhulipala This is the way. AI is yet to get to get any good at planning and orchestrating agents than a design engineer with insight into work partition. This is the best way to leverage and not throw away tokens in a wasted exercise like OP.",
+          "likes": 1,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Raman Mittal",
+        "profile_url": "https://www.linkedin.com/in/ramanmittal9",
+        "headline": "Sr. SoC Design/Power Architecture | Agentic AI & RL for Chip Design | LLM-based RTL Generation"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-10T06:51:11+00:00",
+      "posted_at_hint": "8h",
+      "posted_at_approx": true,
+      "text": "You may also need to add verification steps/rules like check if you have seen 100% spec then proceed to next else loop. That way we know how much spec AI has been seen and where it is missing..",
+      "likes": 2,
+      "replies": [
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Horace Chan",
+            "profile_url": "https://www.linkedin.com/in/horacechan",
+            "headline": "Using AI building the chips that power the AI."
+          },
+          "is_author_reply": true,
+          "posted_at": "2026-12-10T08:51:11+00:00",
+          "posted_at_hint": "6h",
+          "posted_at_approx": true,
+          "text": "Raman Mittal adding a human verification step is kind of like telling the answer to AI so it can answer it correctly.   I still need a human (me) to verify.  The AI knows a lot but it doesn't know when to apply what knowledge.  I need to \"wake it up\" and ask it the right question to \"trigger\" the knowledge, if it doesn't know, it will look it up and apply it.\n\nNot exactly a blind mechanical review, me as a human has to actually understand the spec and ask it targeted questions.\n\nIf you are using external checks, like a behavior model or a VIP, then you are just distilling the behavior model/VIP into RTL, which is good because that's the golden model you can trust. But in many cases, you don't have a golden model.",
+          "likes": 0,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Muhammad Aakash Khaliq",
+        "profile_url": "https://www.linkedin.com/in/muhammad-aakash-khaliq-36a6ba212",
+        "headline": "ASIC/FPGA Verification Engineer (UVM) @ ASML via TMC Electronics| FPGA| Verification Methodologies | Coverage & Formal | Digital Design"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-10T09:51:11+00:00",
+      "posted_at_hint": "5h",
+      "posted_at_approx": true,
+      "text": "You can also translate the specification into individual requirements and assign a unique ID to each requirement. Then, for every implementation, assertion, formal property, and test case, trace it back to the corresponding requirement ID.\n\nYou can also delegate this task to an AI agent to maintain a requirements traceability matrix, track coverage, and flag any gaps.",
+      "likes": 1,
+      "replies": [
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Horace Chan",
+            "profile_url": "https://www.linkedin.com/in/horacechan",
+            "headline": "Using AI building the chips that power the AI."
+          },
+          "is_author_reply": true,
+          "posted_at": "2026-12-10T14:37:11+00:00",
+          "posted_at_hint": "14m",
+          "posted_at_approx": true,
+          "text": "Muhammad Aakash Khaliq yeap. But my work is still the same, review the requirements ID are complete. You can't trust AI doing it right.",
+          "likes": 0,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Abhilash Agarwal",
+        "profile_url": "https://www.linkedin.com/in/agarwalabhilash",
+        "headline": "AI & Engineering Leadership | 23+ Years | Agentic AI, GenAI, LLMs, RAG & GraphRAG | Enterprise Software"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-10T04:51:11+00:00",
+      "posted_at_hint": "10h",
+      "posted_at_approx": true,
+      "text": "Horace, your paragraph-by-paragraph check is exactly the question I’d want the workflow to answer before it declares success. Not just “did the RTL compile and pass tests?” but “which requirement produced this behavior, and what evidence covers it?”\n\nI’d also look for requirements that never became a property or test. RTL, assertions and a testbench can all be internally consistent while still being incomplete against the spec. That traceability gap seems more dangerous than an obvious failing test.",
+      "likes": 1,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-10T14:51:11Z"
+}

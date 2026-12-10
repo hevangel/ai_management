@@ -3,11 +3,56 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-09T14:55:37.511490+00:00",
-  "total_posts": 1002,
-  "total_comments": 536,
-  "total_replies": 379,
+  "generated_at": "2026-12-10T14:51:11.969144+00:00",
+  "total_posts": 1007,
+  "total_comments": 540,
+  "total_replies": 383,
   "posts": [
+    {
+      "activity_id": "7536697093508472832",
+      "file": "posts/post_7536697093508472832.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536697093508472832/",
+      "posted_at": "2026-12-10T07:51:11+00:00",
+      "title": "In the post-AI era, people no longer have to work for money, people still have t…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7536664411705536513",
+      "file": "posts/post_7536664411705536513.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536664411705536513/",
+      "posted_at": "2026-12-10T05:51:11+00:00",
+      "title": "I got Doom running in my scratch build 486 SystemVerilog RTL. This is a screensh…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7536534019862085632",
+      "file": "posts/post_7536534019862085632.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536534019862085632/",
+      "posted_at": "2026-12-09T21:51:11+00:00",
+      "title": "I gave the AI a spec, it gave me back the RTL, formal properties, a simulation t…",
+      "likes": 30,
+      "comment_count": 4
+    },
+    {
+      "activity_id": "7536500439895375873",
+      "file": "posts/post_7536500439895375873.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536500439895375873/",
+      "posted_at": "2026-12-09T18:51:11+00:00",
+      "title": "You need to know what your AI knows Your AI needs to know what you know You real…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7536483932008128512",
+      "file": "posts/post_7536483932008128512.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536483932008128512/",
+      "posted_at": "2026-12-09T17:51:11+00:00",
+      "title": "When I use M365 Copilot to generate AI images, it puts a Windows logo on all the…",
+      "likes": 3,
+      "comment_count": 0
+    },
     {
       "activity_id": "7536102079719735296",
       "file": "posts/post_7536102079719735296.json",
