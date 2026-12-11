@@ -1,0 +1,21 @@
+{
+  "activity_id": "7536902990906146817",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536902990906146817/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-10T21:51:03+00:00",
+  "posted_at_hint": "17h",
+  "posted_at_approx": true,
+  "text": "My work is stuck in the GPT VM, I ran out of weekly limits, without tokens, I can't ask it to commit and push.\n\nGPT, Claude should have a tokens free commit and push option in their VM.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-11T14:51:03Z"
+}

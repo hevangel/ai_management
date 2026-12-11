@@ -1,0 +1,68 @@
+{
+  "activity_id": "7536826056469581825",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536826056469581825/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-10T16:51:03+00:00",
+  "posted_at_hint": "22h • Edited",
+  "posted_at_approx": true,
+  "text": "This is the next AI revolution - Large Lean Model (LLM)\n\nIf Lean can proof all the maths, the US law, the Bible, software code, chip design, we should simply do the next pre-training on Lean instead of English/Chinese/French/etc\n\nThen the whole LLM is self provable and cannot hallucinate.\n\nInstead of ChatGPT, it will be LeanGPT\n\nLet me pitch this idea to Lisa",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 8,
+  "reposts": 0,
+  "comment_count": 3,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Anand Antony",
+        "profile_url": "https://www.linkedin.com/in/anand123antony",
+        "headline": "Senior Staff Engineer at Samsung Semiconductor India Research"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-11T02:51:03+00:00",
+      "posted_at_hint": "12h",
+      "posted_at_approx": true,
+      "text": "The reason we dont do formal Verification in Large System on Chips will be the same limiting factor of training in lean, longer time , multiplicative compute as if training with english is cheap for LLMs",
+      "likes": 1,
+      "replies": [
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Horace Chan",
+            "profile_url": "https://www.linkedin.com/in/horacechan",
+            "headline": "Using AI building the chips that power the AI."
+          },
+          "is_author_reply": true,
+          "posted_at": "2026-12-11T04:51:03+00:00",
+          "posted_at_hint": "10h",
+          "posted_at_approx": true,
+          "text": "Anand Antony don't worry, OpenAI and Anthropic just need to buy a few more GW of chips",
+          "likes": 1,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Anand Antony",
+        "profile_url": "https://www.linkedin.com/in/anand123antony",
+        "headline": "Senior Staff Engineer at Samsung Semiconductor India Research"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-11T02:51:03+00:00",
+      "posted_at_hint": "12h",
+      "posted_at_approx": true,
+      "text": "But training a subset of LLM in Mixture of Experts in lean is a fantastic idea..",
+      "likes": 1,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-11T14:51:03Z"
+}

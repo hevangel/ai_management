@@ -1,0 +1,37 @@
+{
+  "activity_id": "7537020550796427265",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537020550796427265/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-11T05:51:03+00:00",
+  "posted_at_hint": "9h",
+  "posted_at_approx": true,
+  "text": "The credit amount in Anthropic Duet is fake $.  I am pretty sure it is priced at a rate a lot higher than public API fee.\n\nA similar tasks that cost $2-3 in API call consume $15 in my Duet credit.\n\nAnthropic is dishonest, use them, but never trust  them.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 5,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Mojtaba Bagheri, PhD",
+        "profile_url": "https://www.linkedin.com/in/mojtaba-bagheri-phd-85923a57",
+        "headline": "Daytime engineer, nighttime innovator"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-11T14:37:03+00:00",
+      "posted_at_hint": "14m",
+      "posted_at_approx": true,
+      "text": "This is still ok. What we should not trust them AT ALL is the \"not used for training\" option. I'm sure they use everything. Without our consent",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-11T14:51:03Z"
+}

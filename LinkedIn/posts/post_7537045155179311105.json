@@ -1,0 +1,21 @@
+{
+  "activity_id": "7537045155179311105",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537045155179311105/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-11T07:51:03+00:00",
+  "posted_at_hint": "7h",
+  "posted_at_approx": true,
+  "text": "That's the only way to debug some to make my 286 SystemVerilog RTL 100% compatible with the real chip.\n\nLegacy software use undocumented behavior in 80286.\n\nI wish someone could Lean all the old software to prove them only use documented features in the x86 ISA and formally identify the bad ones.  I don't have enough tokens to take on this task.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-11T14:51:03Z"
+}

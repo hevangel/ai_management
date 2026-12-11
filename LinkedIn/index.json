@@ -3,11 +3,92 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-10T14:51:11.969144+00:00",
-  "total_posts": 1007,
-  "total_comments": 540,
-  "total_replies": 383,
+  "generated_at": "2026-12-11T14:51:08.388700+00:00",
+  "total_posts": 1016,
+  "total_comments": 543,
+  "total_replies": 384,
   "posts": [
+    {
+      "activity_id": "7537064340059774976",
+      "file": "posts/post_7537064340059774976.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537064340059774976/",
+      "posted_at": "2026-12-11T08:51:03+00:00",
+      "title": "Is a moat still relevant in the AI-era? A moat is comfortable, but it also walls…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537045155179311105",
+      "file": "posts/post_7537045155179311105.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537045155179311105/",
+      "posted_at": "2026-12-11T07:51:03+00:00",
+      "title": "That's the only way to debug some to make my 286 SystemVerilog RTL 100% compatib…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537045751911231490",
+      "file": "posts/post_7537045751911231490.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537045751911231490/",
+      "posted_at": "2026-12-11T07:51:03+00:00",
+      "title": "OpenAI and Anthropic should stop Leaning Mathematics proofs that no one understa…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537020550796427265",
+      "file": "posts/post_7537020550796427265.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537020550796427265/",
+      "posted_at": "2026-12-11T05:51:03+00:00",
+      "title": "The credit amount in Anthropic Duet is fake $. I am pretty sure it is priced at…",
+      "likes": 5,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7537010851241807872",
+      "file": "posts/post_7537010851241807872.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537010851241807872/",
+      "posted_at": "2026-12-11T04:51:03+00:00",
+      "title": "Claude Duet is dumb. I have to manually add each website to the allowed list I w…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7536902990906146817",
+      "file": "posts/post_7536902990906146817.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536902990906146817/",
+      "posted_at": "2026-12-10T21:51:03+00:00",
+      "title": "My work is stuck in the GPT VM, I ran out of weekly limits, without tokens, I ca…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7536866017394966528",
+      "file": "posts/post_7536866017394966528.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536866017394966528/",
+      "posted_at": "2026-12-10T19:51:03+00:00",
+      "title": "Listen to what ex-Anthropic employee says about Anthropic Recently, evil Claude…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7536826056469581825",
+      "file": "posts/post_7536826056469581825.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536826056469581825/",
+      "posted_at": "2026-12-10T16:51:03+00:00",
+      "title": "This is the next AI revolution - Large Lean Model (LLM) If Lean can proof all th…",
+      "likes": 8,
+      "comment_count": 2
+    },
+    {
+      "activity_id": "7536812692884615168",
+      "file": "posts/post_7536812692884615168.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536812692884615168/",
+      "posted_at": "2026-12-10T15:51:03+00:00",
+      "title": "Comics version of Computer Architecture A Quantitative Approach New feature of G…",
+      "likes": 5,
+      "comment_count": 0
+    },
     {
       "activity_id": "7536697093508472832",
       "file": "posts/post_7536697093508472832.json",
