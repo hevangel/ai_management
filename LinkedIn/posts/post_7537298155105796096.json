@@ -1,0 +1,24 @@
+{
+  "activity_id": "7537298155105796096",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537298155105796096/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-11T23:44:00+00:00",
+  "posted_at_hint": "15h",
+  "posted_at_approx": true,
+  "text": "Since I am vibe coding my own 8086 emulator, I might as well vibe read about 8086 instructions.\n\nhttps://lnkd.in/gXpdMNNA",
+  "post_type": "article_share",
+  "shared_article": {
+    "title": "The 8086 Primer",
+    "url": "https://stevemorse.org/8086/"
+  },
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-12T14:44:00Z"
+}

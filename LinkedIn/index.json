@@ -3,11 +3,119 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-11T14:51:08.388700+00:00",
-  "total_posts": 1016,
-  "total_comments": 543,
+  "generated_at": "2026-12-12T14:49:56.856215+00:00",
+  "total_posts": 1028,
+  "total_comments": 544,
   "total_replies": 384,
   "posts": [
+    {
+      "activity_id": "7537377459063697408",
+      "file": "posts/post_7537377459063697408.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537377459063697408/",
+      "posted_at": "2026-12-12T05:44:00+00:00",
+      "title": "AI is very good at translation, English to French, C++ to Rust, CUDA to ROCm, pi…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537388634329628672",
+      "file": "posts/post_7537388634329628672.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537388634329628672/",
+      "posted_at": "2026-12-12T05:44:00+00:00",
+      "title": "The same argument keeps repeating throughout history Oral tradition → Writing Wr…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537306764392742912",
+      "file": "posts/post_7537306764392742912.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537306764392742912/",
+      "posted_at": "2026-12-12T00:44:00+00:00",
+      "title": "Programming language is just a tool, don't make it into a religion. If AI makes…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537298155105796096",
+      "file": "posts/post_7537298155105796096.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537298155105796096/",
+      "posted_at": "2026-12-11T23:44:00+00:00",
+      "title": "Since I am vibe coding my own 8086 emulator, I might as well vibe read about 808…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537299826854699009",
+      "file": "posts/post_7537299826854699009.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537299826854699009/",
+      "posted_at": "2026-12-11T23:44:00+00:00",
+      "title": "ROM = Read Only Memory RAM = Random Access Memory A ROM is actually a RAM.",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537272814144233473",
+      "file": "posts/post_7537272814144233473.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537272814144233473/",
+      "posted_at": "2026-12-11T22:44:00+00:00",
+      "title": "Muse vs Dot vs Duet Muse credits seem very generous. Muse is an unlimited subscr…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537280663021002752",
+      "file": "posts/post_7537280663021002752.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537280663021002752/",
+      "posted_at": "2026-12-11T22:44:00+00:00",
+      "title": "Dario said Jessen and Zuck don't understand the nature of AI, so stop investing…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537256498691858432",
+      "file": "posts/post_7537256498691858432.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537256498691858432/",
+      "posted_at": "2026-12-11T21:44:00+00:00",
+      "title": "AMD is going to open source the AMD GPU driver kernel module (ROCk) and firmware…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537270782972997632",
+      "file": "posts/post_7537270782972997632.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537270782972997632/",
+      "posted_at": "2026-12-11T21:44:00+00:00",
+      "title": "Claude Duet is totally useless without paying for credits.",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537242399165743104",
+      "file": "posts/post_7537242399165743104.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537242399165743104/",
+      "posted_at": "2026-12-11T20:44:00+00:00",
+      "title": "Has someone rewrite Lean in Rust yet?",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537242649812967425",
+      "file": "posts/post_7537242649812967425.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537242649812967425/",
+      "posted_at": "2026-12-11T20:44:00+00:00",
+      "title": "In theory, we can replace Lean with a more efficient proof checker that can do t…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537211438332014592",
+      "file": "posts/post_7537211438332014592.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537211438332014592/",
+      "posted_at": "2026-12-11T18:44:00+00:00",
+      "title": "There is the real physical world There is the knowledge of the real physical wor…",
+      "likes": 3,
+      "comment_count": 1
+    },
     {
       "activity_id": "7537064340059774976",
       "file": "posts/post_7537064340059774976.json",

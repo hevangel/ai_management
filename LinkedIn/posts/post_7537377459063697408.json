@@ -1,0 +1,30 @@
+{
+  "activity_id": "7537377459063697408",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537377459063697408/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-12T05:44:00+00:00",
+  "posted_at_hint": "9h",
+  "posted_at_approx": true,
+  "text": "AI is very good at translation, English to French, C++ to Rust, CUDA to ROCm, piece of cake.\n\n#amd_brand_ambassador",
+  "post_type": "reshare",
+  "shared_article": {
+    "title": "MOAT: Porting 100+ CUDA Projects to ROCm with AI Agents",
+    "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+  },
+  "reshared_post": {
+    "author_headline": "Fellow, Machine Learning Frameworks at AMD",
+    "author_name": "Jeffrey Daily",
+    "author_profile_url": "https://www.linkedin.com/in/jeffdaily",
+    "posted_at_hint": "21h",
+    "reshared_text": "At the end of May I started an experiment: could AI coding agents port open-source CUDA projects to AMD GPUs well enough that the maintainers would actually want the result? The write-up on how it's gone is on the ROCm blog today.\n\nhttps://lnkd.in/geinDRe9\n\nThe short version: MOAT has finished 127 ports. Agents screen a project, plan the port, write it, review it, and verify it on real hardware, with humans reviewing and pushing the last mile. About 100 of those have been merged upstream so far.\n\nThe numbers aren't my favorite part, though. What maintainers did next is. The k2 team built their own ROCm CI runner from my port. The Pionex team made ROCm a first-class citizen in their own CI. And when we ported the Python framework torchao, AMD's own PyTorch team picked the work up and took it further upstream. The ports held up well enough that people started building on them.\n\nI've had a great time building this, and there's plenty more to port. If there's a CUDA project you'd like to see running on ROCm, file a port request: https://lnkd.in/gQBrAQsA"
+  },
+  "likes": 0,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-12T14:44:00Z"
+}
