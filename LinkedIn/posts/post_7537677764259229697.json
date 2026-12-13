@@ -1,0 +1,21 @@
+{
+  "activity_id": "7537677764259229697",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537677764259229697/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-13T00:48:00+00:00",
+  "posted_at_hint": "14h",
+  "posted_at_approx": true,
+  "text": "Amazon ergo is pretty good.  It is working hard grinding my Slopman-e, rewrite Specman in Rust.\n\nIf what you need is just let the AI grind, distill the correct behavior from an existing oracle, Muse or Ergo is more cost effective than Sol/Opus.\n\nI still ask Astra/Fable to review the code, but I am running out of ideas what I should use Astra/Fable for in traditional coding task.\n\nMaybe that's why Astra/Fable are shifting gear working on video/3d lately.  The frontier model are more capable than an average software/hardware engineer actually need.\n\nI got Opus one-shot a IBM 360 over 3 weeks, I haven't fire it up and play with it, so I can't tell is it slop. IBM 360 costed $5 billion to build back in the 60s, I rebuild the whole thing in less than $20.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 3,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-13T14:48:00Z"
+}

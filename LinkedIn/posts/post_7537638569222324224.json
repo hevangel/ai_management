@@ -1,0 +1,21 @@
+{
+  "activity_id": "7537638569222324224",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537638569222324224/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-12T22:48:00+00:00",
+  "posted_at_hint": "16h",
+  "posted_at_approx": true,
+  "text": "This is a counter intuitive opinion\n\nWhen I am using VSCode interactively, I found Muse-Ember-1.1 free on Open Router is the best model.\n\nIt seems Opus/Astra/Sol are build to be models for fully agentic workload, tasks that you fire and forget come back the next morning to review the end result.\n\nMuse still has the old Sonnet-4.5 vibe, strictly speaking it is dumber, but it is dumb at the right level that it still obey my instruction without its own mind, without making typos.  I can still feel the work comes my own brain, the AI just help me type a lot faster.\n\nI think we need a class of model that is super fast, but doesn't need to be super smart, we just need it to be good enough as human's assisstant.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 5,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-13T14:48:00Z"
+}

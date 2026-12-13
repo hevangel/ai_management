@@ -3,11 +3,128 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-12T14:49:56.856215+00:00",
-  "total_posts": 1028,
-  "total_comments": 544,
+  "generated_at": "2026-12-13T14:52:31.583567+00:00",
+  "total_posts": 1041,
+  "total_comments": 545,
   "total_replies": 384,
   "posts": [
+    {
+      "activity_id": "7537760505554219008",
+      "file": "posts/post_7537760505554219008.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537760505554219008/",
+      "posted_at": "2026-12-13T06:48:00+00:00",
+      "title": "Gemini-4 migrate my Wordpress blog from shared hosting to GCP VM full auto. The…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537727886552834048",
+      "file": "posts/post_7537727886552834048.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537727886552834048/",
+      "posted_at": "2026-12-13T04:48:00+00:00",
+      "title": "Claude Duet is very dumb. It reads my emails and draft a reply to an email sitti…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537732029610852352",
+      "file": "posts/post_7537732029610852352.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537732029610852352/",
+      "posted_at": "2026-12-13T04:48:00+00:00",
+      "title": "Claude Duet is dumb. I disabled it from all my Claude Code.",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537684183947751424",
+      "file": "posts/post_7537684183947751424.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537684183947751424/",
+      "posted_at": "2026-12-13T01:48:00+00:00",
+      "title": "Bye-bye TensorFlow. NEVER lock your work to Google's framework. You never know w…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537677764259229697",
+      "file": "posts/post_7537677764259229697.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537677764259229697/",
+      "posted_at": "2026-12-13T00:48:00+00:00",
+      "title": "Amazon ergo is pretty good. It is working hard grinding my Slopman-e, rewrite Sp…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537638569222324224",
+      "file": "posts/post_7537638569222324224.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537638569222324224/",
+      "posted_at": "2026-12-12T22:48:00+00:00",
+      "title": "This is a counter intuitive opinion When I am using VSCode interactively, I foun…",
+      "likes": 5,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537640675283202048",
+      "file": "posts/post_7537640675283202048.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537640675283202048/",
+      "posted_at": "2026-12-12T22:48:00+00:00",
+      "title": "Stupid AI, it refuses to change my AGENTS.md Watch out, your AGENTS.md could be…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537621605515116544",
+      "file": "posts/post_7537621605515116544.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537621605515116544/",
+      "posted_at": "2026-12-12T21:48:00+00:00",
+      "title": "Claude Duet is garbage How do I disable Claude Duet in Claude Code? It keeps bur…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537627918374555648",
+      "file": "posts/post_7537627918374555648.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537627918374555648/",
+      "posted_at": "2026-12-12T21:48:00+00:00",
+      "title": "Claude Duet has a hidden $75 daily limit If you use more than $75 a day, it will…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537631827054899200",
+      "file": "posts/post_7537631827054899200.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537631827054899200/",
+      "posted_at": "2026-12-12T21:48:00+00:00",
+      "title": "GPT-6.3 Astra is expensive. The model costs $60 per million input tokens and $36…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537617502269456384",
+      "file": "posts/post_7537617502269456384.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537617502269456384/",
+      "posted_at": "2026-12-12T20:48:00+00:00",
+      "title": "I just kicked off GPT-6.3 Astra to build a Pentium in SystemVerilog. Let's see h…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537560066460168192",
+      "file": "posts/post_7537560066460168192.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537560066460168192/",
+      "posted_at": "2026-12-12T17:48:00+00:00",
+      "title": "Fable, please build me a horse translator, make no mistake. This is my new start…",
+      "likes": 0,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7537548606275346432",
+      "file": "posts/post_7537548606275346432.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537548606275346432/",
+      "posted_at": "2026-12-12T16:48:00+00:00",
+      "title": "Being a frontier AI labs is expensive. Being a customer of a frontier AI lab is…",
+      "likes": 0,
+      "comment_count": 0
+    },
     {
       "activity_id": "7537377459063697408",
       "file": "posts/post_7537377459063697408.json",

@@ -1,0 +1,24 @@
+{
+  "activity_id": "7537684183947751424",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537684183947751424/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-13T01:48:00+00:00",
+  "posted_at_hint": "13h",
+  "posted_at_approx": true,
+  "text": "Bye-bye TensorFlow.\n\nNEVER lock your work to Google's framework.   You never know when Google is killing it.\n\nhttps://lnkd.in/gxAtv7mk",
+  "post_type": "article_share",
+  "shared_article": {
+    "title": "Google ends TensorFlow development after losing out to PyTorch",
+    "url": "https://www.techzine.eu/news/applications/146514/google-ends-tensorflow-development-after-losing-out-to-pytorch/"
+  },
+  "reshared_post": null,
+  "likes": 0,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-13T14:48:00Z"
+}

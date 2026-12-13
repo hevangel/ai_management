@@ -1,0 +1,21 @@
+{
+  "activity_id": "7537640675283202048",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537640675283202048/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-12T22:48:00+00:00",
+  "posted_at_hint": "16h • Edited",
+  "posted_at_approx": true,
+  "text": "Stupid AI, it refuses to change my AGENTS.md\n\nWatch out, your AGENTS.md could be a one way street if you can't edit that file as a human.  Imagine you write some instruction in AGENTS.md and running it on a cloud Codex or Claude Code.  There is no way you can update AGENTS.md if the AI refuse to edit that file for you.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 0,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-13T14:48:00Z"
+}
