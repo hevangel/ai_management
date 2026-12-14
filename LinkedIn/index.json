@@ -3,11 +3,38 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-13T14:52:31.583567+00:00",
-  "total_posts": 1041,
-  "total_comments": 545,
-  "total_replies": 384,
+  "generated_at": "2026-12-14T14:49:01.204275+00:00",
+  "total_posts": 1044,
+  "total_comments": 546,
+  "total_replies": 385,
   "posts": [
+    {
+      "activity_id": "7538246951201411072",
+      "file": "posts/post_7538246951201411072.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538246951201411072/",
+      "posted_at": "2026-12-14T14:24:00+00:00",
+      "title": "The tokens limit of the Gemini $20 plan can generate about 500 anime girls pictu…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7537944034833756160",
+      "file": "posts/post_7537944034833756160.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537944034833756160/",
+      "posted_at": "2026-12-13T18:48:00+00:00",
+      "title": "I have a theory of what AI can do I think eventually AI can solve all the P prob…",
+      "likes": 4,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7537945127793745920",
+      "file": "posts/post_7537945127793745920.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537945127793745920/",
+      "posted_at": "2026-12-13T18:48:00+00:00",
+      "title": "Claude Duet used up all its $500 (fake) weekly credit in less than 24 hours and…",
+      "likes": 5,
+      "comment_count": 0
+    },
     {
       "activity_id": "7537760505554219008",
       "file": "posts/post_7537760505554219008.json",
