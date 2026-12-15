@@ -1,0 +1,21 @@
+{
+  "activity_id": "7538516402442289152",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538516402442289152/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-15T08:48:00+00:00",
+  "posted_at_hint": "6h",
+  "posted_at_approx": true,
+  "text": "x86 has 4 privileged rings, but only ring 0 and 3 is used\n\nWhy don't we run Linux root in ring 2 so the CPU physically prevent the AI agents escape from user space into root space.\n\nIt solves Dario's out of control AI problem.  As long as AI can't root, no harm can be done.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 3,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-15T14:48:00Z"
+}

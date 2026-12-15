@@ -3,11 +3,56 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-14T14:49:01.204275+00:00",
-  "total_posts": 1044,
-  "total_comments": 546,
+  "generated_at": "2026-12-15T14:54:09.719876+00:00",
+  "total_posts": 1049,
+  "total_comments": 547,
   "total_replies": 385,
   "posts": [
+    {
+      "activity_id": "7538615227836387328",
+      "file": "posts/post_7538615227836387328.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538615227836387328/",
+      "posted_at": "2026-12-15T14:48:00+00:00",
+      "title": "There are two types of people 1. Believes AI can think like human 2. Believes AI…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538516402442289152",
+      "file": "posts/post_7538516402442289152.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538516402442289152/",
+      "posted_at": "2026-12-15T08:48:00+00:00",
+      "title": "x86 has 4 privileged rings, but only ring 0 and 3 is used Why don't we run Linux…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538449387545358336",
+      "file": "posts/post_7538449387545358336.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538449387545358336/",
+      "posted_at": "2026-12-15T04:48:00+00:00",
+      "title": "If you don't have a feeling that you are the bottleneck of AI, you are using AI…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538297360270557184",
+      "file": "posts/post_7538297360270557184.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538297360270557184/",
+      "posted_at": "2026-12-14T18:48:00+00:00",
+      "title": "It is only day 2 of the week, Astra 6.3 already burnt all my GPT weekly tokens l…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538295532201467904",
+      "file": "posts/post_7538295532201467904.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538295532201467904/",
+      "posted_at": "2026-12-14T17:48:00+00:00",
+      "title": "Is it just me? I feel Astra 6.3 is regressing on normal boring coding tasks. It…",
+      "likes": 1,
+      "comment_count": 1
+    },
     {
       "activity_id": "7538246951201411072",
       "file": "posts/post_7538246951201411072.json",
