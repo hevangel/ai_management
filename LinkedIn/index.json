@@ -3,11 +3,83 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-15T14:54:09.719876+00:00",
-  "total_posts": 1049,
-  "total_comments": 547,
-  "total_replies": 385,
+  "generated_at": "2026-12-16T14:52:31.534461+00:00",
+  "total_posts": 1057,
+  "total_comments": 555,
+  "total_replies": 386,
   "posts": [
+    {
+      "activity_id": "7538872920394289152",
+      "file": "posts/post_7538872920394289152.json",
+      "url": "https://www.linkedin.com/pulse/video-games-ultimate-art-form-horace-chan-nwpxc",
+      "posted_at": "2026-12-16T06:48:00+00:00",
+      "title": "Video game is the ultimate art form that includes literature, music, acting, mov…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538801531312119808",
+      "file": "posts/post_7538801531312119808.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538801531312119808/",
+      "posted_at": "2026-12-16T03:48:00+00:00",
+      "title": "After seeing how AI improved drug discovery, weather forecasting, material disco…",
+      "likes": 7,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7538753589800787968",
+      "file": "posts/post_7538753589800787968.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538753589800787968/",
+      "posted_at": "2026-12-16T00:48:00+00:00",
+      "title": "Oracle, please kill Java for good too. The Apparent End Of The Road For Oracle V…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538680781167144961",
+      "file": "posts/post_7538680781167144961.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538680781167144961/",
+      "posted_at": "2026-12-15T19:48:00+00:00",
+      "title": "Saleforce wants to replace employees with AI agents, but they can't get rid of e…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538681171367505921",
+      "file": "posts/post_7538681171367505921.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538681171367505921/",
+      "posted_at": "2026-12-15T19:48:00+00:00",
+      "title": "The latest trend is streamers doing coding with AI and have thousands of people…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538681657357139968",
+      "file": "posts/post_7538681657357139968.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538681657357139968/",
+      "posted_at": "2026-12-15T19:48:00+00:00",
+      "title": "Open source AI for the win! #AI",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538682457722871810",
+      "file": "posts/post_7538682457722871810.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538682457722871810/",
+      "posted_at": "2026-12-15T19:48:00+00:00",
+      "title": "We can definitely understand LLM, it's just a bunch of statistics and linear alg…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7538639389573185540",
+      "file": "posts/post_7538639389573185540.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538639389573185540/",
+      "posted_at": "2026-12-15T16:48:00+00:00",
+      "title": "Most of the leaders in OpenAI are from Google. Ilya, Greg, Jakub, Noam, Mark Che…",
+      "likes": 18,
+      "comment_count": 7
+    },
     {
       "activity_id": "7538615227836387328",
       "file": "posts/post_7538615227836387328.json",

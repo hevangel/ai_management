@@ -1,0 +1,27 @@
+{
+  "activity_id": "7538681657357139968",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538681657357139968/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-15T19:48:00+00:00",
+  "posted_at_hint": "19h",
+  "posted_at_approx": true,
+  "text": "Open source AI for the win!\n\n#AI",
+  "post_type": "reshare",
+  "shared_article": null,
+  "reshared_post": {
+    "author_name": "Fei-Fei Li",
+    "author_profile_url": "https://www.linkedin.com/in/fei-fei-li-4541247/",
+    "author_headline": "Professor, Stanford University | Co-Founder & CEO, World Labs",
+    "posted_at_hint": "4d",
+    "reshared_text": "Today is an important milestone for spatial intelligence: we are open-sourcing Marble's underlying model, Marble 1.1, as World Labs' first open source release, with model weights now available on Hugging Face.\n\nMarble 1.1 is a 3D foundation model. From a single image, it generates navigable, persistent 3D worlds in under 60 seconds. We are releasing it because we believe spatial intelligence should be open, inspectable, and buildable by the community.\n\nAs an AI scientist, I know that every major leap in AI has been accelerated by openness. ImageNet, WordNet, BERT, GPT-2, Stable Diffusion, Llama, and countless other open artifacts changed what the field believed was possible, not because they were perfect, but because they gave everyone something real to build on.\n\nSpatial intelligence deserves the same foundation. We are proud to contribute Marble 1.1 to that tradition, and we cannot wait to see what you build with it.\n\nModel: https://lnkd.in/gpA5qGvT\nWeights: https://lnkd.in/gkD8Kj7a\n\n#OpenSource #SpatialIntelligence #WorldLabs #AI"
+  },
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-16T14:48:00Z"
+}
