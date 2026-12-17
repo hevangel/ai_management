@@ -1,0 +1,83 @@
+{
+  "activity_id": "7539034376932614144",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539034376932614144/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-16T18:48:00+00:00",
+  "posted_at_hint": "20h",
+  "posted_at_approx": true,
+  "text": "When you build software/tools for non-AI native users, you cannot rely on AI to test it.\n\nClaude/Codex will happily workaround any minor issues it come across, it is just a few lines in the wall of text that no one reads, no failure, the final check is green.\n\nWhen a human user run it by hand, they see an error message that they have no idea what to do.\n\nThe fix is easy, but it leaves bad user experience.   For the mean time, we just tell the users don't run it by hand, ask Claude/Codex to run it for you.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 5,
+  "reposts": 0,
+  "comment_count": 4,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Kevin Meza",
+        "profile_url": "https://www.linkedin.com/in/kevinmeza/",
+        "headline": "Silicon Design Engineer (RTL, DV, SoC Architecture & Integration, FPGA/Emulation, DFT, Backend, Post Silicon, AI)"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-16T20:48:00+00:00",
+      "posted_at_hint": "18h",
+      "posted_at_approx": true,
+      "text": "I've seen this too with Codex / Claude.  I think it's due to a training issue, as they are not trained on human behavior enough yet.  Perhaps they are trained to be hyper-aggressive about passing unit tests and getting compilation to work, and they never take a step back to see how a user might feel.\n\nI've worked in silicon for decades, we run lots of tools and write scripts. The tools are notoriously bad, have weird switches, undocumented behaviors, are hard to use, etc. but humans learn them.   But AI agents are not trained to know these tools, so they stumble a lot and have to work around them.  Sometimes agents will go through heroic efforts to make the tool work and get to their ultimate goal - this is good, but if they then leave that for a human to use, the human hits the same obstacles.  But if a human wrote the tool or script, they would have naturally made it more human friendly, or at least left a README with the quirks.\n\nSo a lot of this will depend on agent training, but also on the tools they use and humans in the loop.",
+      "likes": 0,
+      "replies": [
+        {
+          "comment_id": null,
+          "author": {
+            "name": "Kevin Meza",
+            "profile_url": "https://www.linkedin.com/in/kevinmeza/",
+            "headline": "Silicon Design Engineer (RTL, DV, SoC Architecture & Integration, FPGA/Emulation, DFT, Backend, Post Silicon, AI)"
+          },
+          "is_author_reply": false,
+          "posted_at": "2026-12-16T21:48:00+00:00",
+          "posted_at_hint": "17h",
+          "posted_at_approx": true,
+          "text": "Kevin Meza the agent has a lot more context than a human user. When Claude/Cursor works on your code, it has the entire repo at its disposal, it can do full text searches, it reads the commit history, it does static analysis, writes and runs unit tests, and can run interactive debuggers.  A human does not have that ability in real time, so the agent has a huge advantage there.\n\nBut if you give an agent a black-box tool, without source, it can reverse engineer it (to some extent), but in a lot of cases the agent is limited.  In silicon, we have a lot of closed source tools and IP, with limited docs, and limited visibility (obfuscated RTL).  If the agent can't see inside the tool or IP, it can't leverage its advantages, and is a lot more like a human.  It is a bit like trying to write software for a processor with an undocumented instruction set, you have to tie one hand behind his back.",
+          "likes": 0,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Matthew Ryan",
+        "profile_url": "https://www.linkedin.com/in/matthew-ryan-1b7b6a7/",
+        "headline": "Founder @ Red Matter Labs | ML Architect @ ROLM, AI at Scale, ex-@Google, @AMD"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-17T01:48:00+00:00",
+      "posted_at_hint": "13h",
+      "posted_at_approx": true,
+      "text": "It's a real problem. It's worse with MCPs if they're not designed well.",
+      "likes": 1,
+      "replies": []
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Matthew Ryan",
+        "profile_url": "https://www.linkedin.com/in/matthew-ryan-1b7b6a7/",
+        "headline": "Founder @ Red Matter Labs | ML Architect @ ROLM, AI at Scale, ex-@Google, @AMD"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-17T01:48:00+00:00",
+      "posted_at_hint": "13h",
+      "posted_at_approx": true,
+      "text": "They are also overly forgiving to bad API design.  And this is fine... until the MCP fails and a human needs to debug.",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-17T14:48:00Z"
+}

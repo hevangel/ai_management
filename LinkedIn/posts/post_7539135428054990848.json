@@ -1,0 +1,21 @@
+{
+  "activity_id": "7539135428054990848",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539135428054990848/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-17T01:48:00+00:00",
+  "posted_at_hint": "13h (edited)",
+  "posted_at_approx": true,
+  "text": "Let Astra orchestrate Sol and Luna within Codex consumes way too many tokens.\n\nI break up the loop, force the Astra Sol/Luna hand off thru PR, it is slower but it seems more token efficient.\n\nAs a side benefit, I force Astra to write down its task assignment to Sol/Luna so I can audit whether the task assignment is sane, whether Sol/Luna execution is sane, whether Astra's final review is sane. I can inject myself to the audit.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-17T14:48:00Z"
+}

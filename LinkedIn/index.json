@@ -3,11 +3,65 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-16T14:52:31.534461+00:00",
-  "total_posts": 1057,
-  "total_comments": 555,
-  "total_replies": 386,
+  "generated_at": "2026-12-17T14:55:53.224037+00:00",
+  "total_posts": 1063,
+  "total_comments": 558,
+  "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7539237755336380416",
+      "file": "posts/post_7539237755336380416.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539237755336380416/",
+      "posted_at": "2026-12-17T08:48:00+00:00",
+      "title": "Helios is very heavy, 7000 lbs. Helios has many cores, 4608 cores. Helios has lo…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539135428054990848",
+      "file": "posts/post_7539135428054990848.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539135428054990848/",
+      "posted_at": "2026-12-17T01:48:00+00:00",
+      "title": "Let Astra orchestrate Sol and Luna within Codex consumes way too many tokens. I…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539109334895677440",
+      "file": "posts/post_7539109334895677440.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539109334895677440/",
+      "posted_at": "2026-12-16T23:48:00+00:00",
+      "title": "I asked Gemini app to book a service appointment for my car, it totally got stuc…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539060283189706753",
+      "file": "posts/post_7539060283189706753.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539060283189706753/",
+      "posted_at": "2026-12-16T20:48:00+00:00",
+      "title": "Why people like to name their AI agents? It is so confusing. Why can't people id…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539034376932614144",
+      "file": "posts/post_7539034376932614144.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539034376932614144/",
+      "posted_at": "2026-12-16T18:48:00+00:00",
+      "title": "When you build software/tools for non-AI native users, you cannot rely on AI to…",
+      "likes": 5,
+      "comment_count": 3
+    },
+    {
+      "activity_id": "7538846256681431040",
+      "file": "posts/post_7538846256681431040.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538846256681431040/",
+      "posted_at": "2026-12-16T14:48:00+00:00",
+      "title": "Video game is the ultimate art, not only in revenue, gaming is bigger than Holly…",
+      "likes": 5,
+      "comment_count": 0
+    },
     {
       "activity_id": "7538872920394289152",
       "file": "posts/post_7538872920394289152.json",

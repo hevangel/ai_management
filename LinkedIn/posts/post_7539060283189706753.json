@@ -1,0 +1,21 @@
+{
+  "activity_id": "7539060283189706753",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539060283189706753/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-16T20:48:00+00:00",
+  "posted_at_hint": "18h (edited)",
+  "posted_at_approx": true,
+  "text": "Why people like to name their AI agents?\n\nIt is so confusing.   Why can't people identify their AI agents by harness + database + tech stack.\n\nFor example, here is my AI agent\n\nCodex+mongo+fastapi+svelte\n\nThe rest are just markdown files.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 3,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-17T14:48:00Z"
+}
