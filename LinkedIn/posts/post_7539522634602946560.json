@@ -1,0 +1,21 @@
+{
+  "activity_id": "7539522634602946560",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539522634602946560/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-18T03:45:00+00:00",
+  "posted_at_hint": "11h",
+  "posted_at_approx": true,
+  "text": "I let AI write the spec, the spec looks more and more like pseudo code.\n\nWe need a human spec for the AI spec that used by the software factory to generate code.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 3,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-18T14:45:00Z"
+}

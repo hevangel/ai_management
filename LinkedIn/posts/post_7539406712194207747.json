@@ -1,0 +1,37 @@
+{
+  "activity_id": "7539406712194207747",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539406712194207747/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-17T19:45:00+00:00",
+  "posted_at_hint": "19h",
+  "posted_at_approx": true,
+  "text": "Total revenue of the creative industry (gaming, movies, tv, music) is around $1T per year.\n\nWith the new class of LLM that can make video, music, 3d models in full agentic way, it unlocks the TAM of AI labs.\n\nThe revenue of software industry is $1.5T\n\nSo the combined TAM of what the frontier LLM can grab is $2.5T\n\nWhat's the next industry the AI will eat next?",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Job K Joseph",
+        "profile_url": "https://www.linkedin.com/in/jobkjoseph/",
+        "headline": "Chief Architect - Agentic AI Platform | AI Strategist | Enterprise Architect | Azure | Databricks | MultiCloud | Product Engineering | Product Management | Product Marketing"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-18T11:45:00+00:00",
+      "posted_at_hint": "3h",
+      "posted_at_approx": true,
+      "text": "The software industry revenue would shrink in the medium term as they pivot and reorient products and portfolios to compete with self-vibe-coding end users like you, while some new product segments would emerge. The total pie is unlikely to grow at the same rate but the share of the pie could change significantly.",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-18T14:45:00Z"
+}

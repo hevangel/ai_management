@@ -3,11 +3,101 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-17T14:55:53.224037+00:00",
-  "total_posts": 1063,
-  "total_comments": 558,
+  "generated_at": "2026-12-18T14:53:31.028846+00:00",
+  "total_posts": 1073,
+  "total_comments": 562,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7539599380681658368",
+      "file": "posts/post_7539599380681658368.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539599380681658368/",
+      "posted_at": "2026-12-18T08:45:00+00:00",
+      "title": "OS/2 is finally up and running in my scratch build 286 SystemVerilog RTL",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539568094101475329",
+      "file": "posts/post_7539568094101475329.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539568094101475329/",
+      "posted_at": "2026-12-18T06:45:00+00:00",
+      "title": "Experience is useful only when it helps you from making mistakes. If AI remove t…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539521769892937728",
+      "file": "posts/post_7539521769892937728.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539521769892937728/",
+      "posted_at": "2026-12-18T03:45:00+00:00",
+      "title": "Must resist the temptation to upgrade. Note to self, I am just vibe coding slops…",
+      "likes": 3,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7539522634602946560",
+      "file": "posts/post_7539522634602946560.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539522634602946560/",
+      "posted_at": "2026-12-18T03:45:00+00:00",
+      "title": "I let AI write the spec, the spec looks more and more like pseudo code. We need…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539474377223032833",
+      "file": "posts/post_7539474377223032833.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539474377223032833/",
+      "posted_at": "2026-12-17T23:45:00+00:00",
+      "title": "Claude Code global hook is DANGEROUS, you can shoot yourself on the foot. I inst…",
+      "likes": 11,
+      "comment_count": 2
+    },
+    {
+      "activity_id": "7539422834943668227",
+      "file": "posts/post_7539422834943668227.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539422834943668227/",
+      "posted_at": "2026-12-17T20:45:00+00:00",
+      "title": "Most people don't read the document Most people don't even ask AI to read the do…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539402098883330048",
+      "file": "posts/post_7539402098883330048.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539402098883330048/",
+      "posted_at": "2026-12-17T19:45:00+00:00",
+      "title": "My highschool in threejs Astra 6.3 finished want Opus 5.5 couldn''t get it right…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539406712194207747",
+      "file": "posts/post_7539406712194207747.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539406712194207747/",
+      "posted_at": "2026-12-17T19:45:00+00:00",
+      "title": "Total revenue of the creative industry (gaming, movies, tv, music) is around $1T…",
+      "likes": 4,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7539373319498924032",
+      "file": "posts/post_7539373319498924032.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539373319498924032/",
+      "posted_at": "2026-12-17T17:45:00+00:00",
+      "title": "Everything is just a optimization problem LLM pre training, RL, tokens cost, bot…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7539383148644782080",
+      "file": "posts/post_7539383148644782080.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539383148644782080/",
+      "posted_at": "2026-12-17T17:45:00+00:00",
+      "title": "MCP is the new SOAP",
+      "likes": 3,
+      "comment_count": 0
+    },
     {
       "activity_id": "7539237755336380416",
       "file": "posts/post_7539237755336380416.json",

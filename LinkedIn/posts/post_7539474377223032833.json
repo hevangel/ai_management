@@ -1,0 +1,52 @@
+{
+  "activity_id": "7539474377223032833",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539474377223032833/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-17T23:45:00+00:00",
+  "posted_at_hint": "15h",
+  "posted_at_approx": true,
+  "text": "Claude Code global hook is DANGEROUS, you can shoot yourself on the foot.\n\nI installed a bash hook that rely on a python script in my HOME directory.\nI totally forgot about that, when I clean up my HOME, I removed that script.\n\nClaude Code totally stop working and without AI, I can't get it fix itself.\nLuckily, I still have Codex, so I ask Codex to remove the dead Claude Code hook for me.\n\nImagine if you only have one AI, and that one AI has some issues, you can't debug it without the help of another AI",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 11,
+  "reposts": 0,
+  "comment_count": 2,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Monir Abdalhk",
+        "profile_url": "https://www.linkedin.com/in/monirabdelhak/",
+        "headline": "Senior Design Verification Methodology Engineer @ AMD | AI Agents | Cloud & Verification Infrastructure"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-18T04:45:00+00:00",
+      "posted_at_hint": "10h",
+      "posted_at_approx": true,
+      "text": "It's funny how our backup plan for AI going down is another AI rather than fixing the issue ourselves 😂 It used to be that an internet outage meant no work. Now AI outages are joining the list.",
+      "likes": 1,
+      "replies": []
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Robert R.",
+        "profile_url": "https://www.linkedin.com/in/robertrichardson/",
+        "headline": "Head of Growth Marketing @ Doodle Labs • Marketing Strategist • Certified Behavioral Specialist • Robot Enthusiast"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-17T23:45:00+00:00",
+      "posted_at_hint": "15h",
+      "posted_at_approx": true,
+      "text": "Having a second tool in the mix is underrated insurance. People talk about picking one AI and going deep, but this is exactly why having a fallback you already know how to use matters. The cost of being fully blocked is way higher than the cost of maintaining a second option.",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-18T14:45:00Z"
+}
