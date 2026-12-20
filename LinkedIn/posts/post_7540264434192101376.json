@@ -1,0 +1,21 @@
+{
+  "activity_id": "7540264434192101376",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540264434192101376/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-20T04:45:00+00:00",
+  "posted_at_hint": "10h",
+  "posted_at_approx": true,
+  "text": "DON'T use Rattle.\n\nAny CPU cycles you spent on testing what works and what's not with Rattle, will be used as training data to vendor lock you in.\n\nAI is good at writing Rust with good old fashion software formal tools.  You don't need Rattle",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-20T14:45:00Z"
+}

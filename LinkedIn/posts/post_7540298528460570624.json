@@ -1,0 +1,21 @@
+{
+  "activity_id": "7540298528460570624",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540298528460570624/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-20T06:45:00+00:00",
+  "posted_at_hint": "8h",
+  "posted_at_approx": true,
+  "text": "Muse video v2 is very tokens hungry\n\nI generated a 30s clip, and it says I have reached my weekly video generation limit.\n\nTo make it worse, I can't use my 10B invitation tokens on video generation.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 1,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-20T14:45:00Z"
+}

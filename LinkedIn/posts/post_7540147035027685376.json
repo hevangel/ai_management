@@ -1,0 +1,37 @@
+{
+  "activity_id": "7540147035027685376",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540147035027685376/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-19T20:45:00+00:00",
+  "posted_at_hint": "18h",
+  "posted_at_approx": true,
+  "text": "What is the point of RSI?\n\nIt just makes AI hit the physical constrian sooner than later.\n\nThe fundamental limit of how smart an AI can be is determined by how much energy the chips can consume, how much coppers and silicon we can mine to build the chips, so that AI can turn physical material and energy into tokens.\n\nIt is unlikely AI can invent a Deus Ex machine",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Daniel Johnson",
+        "profile_url": "https://www.linkedin.com/in/daniel-johnson-3a9b2b2b5/",
+        "headline": "Identity Automation Engineer at GM Financial"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-19T20:45:00+00:00",
+      "posted_at_hint": "18h",
+      "posted_at_approx": true,
+      "text": "I look at AI building like baking. RSI is when you say “fuck it” and just leave your house for a week.",
+      "likes": 1,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-20T14:45:00Z"
+}

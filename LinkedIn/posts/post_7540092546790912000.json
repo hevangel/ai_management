@@ -1,0 +1,21 @@
+{
+  "activity_id": "7540092546790912000",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540092546790912000/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-19T16:45:00+00:00",
+  "posted_at_hint": "(edited) 22h",
+  "posted_at_approx": true,
+  "text": "Rattle is the wrong approach\n\nThey should fix the von Neumann architecture instead\n\nWhen a programming language map to ISA, the allowable behavior has a physical gap.  It is an artifact of how CPU was designed from 1960s and stayed with us since then",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-20T14:45:00Z"
+}

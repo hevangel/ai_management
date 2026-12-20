@@ -3,11 +3,83 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-19T14:49:18.273707+00:00",
-  "total_posts": 1077,
-  "total_comments": 564,
+  "generated_at": "2026-12-20T14:50:34.401066+00:00",
+  "total_posts": 1085,
+  "total_comments": 565,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7540334325674967040",
+      "file": "posts/post_7540334325674967040.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540334325674967040/",
+      "posted_at": "2026-12-20T08:45:00+00:00",
+      "title": "x86 evolution - how the pins and ISA evolve from 8080 to the latest x86 chips ht…",
+      "likes": 6,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540298528460570624",
+      "file": "posts/post_7540298528460570624.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540298528460570624/",
+      "posted_at": "2026-12-20T06:45:00+00:00",
+      "title": "Muse video v2 is very tokens hungry I generated a 30s clip, and it says I have r…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540264434192101376",
+      "file": "posts/post_7540264434192101376.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540264434192101376/",
+      "posted_at": "2026-12-20T04:45:00+00:00",
+      "title": "DON'T use Rattle. Any CPU cycles you spent on testing what works and what's not…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540159807731806208",
+      "file": "posts/post_7540159807731806208.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540159807731806208/",
+      "posted_at": "2026-12-19T21:45:00+00:00",
+      "title": "ChatGPT Skydive is really amazing. I asked it (in voice) to download an doctor r…",
+      "likes": 4,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540162634374098944",
+      "file": "posts/post_7540162634374098944.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540162634374098944/",
+      "posted_at": "2026-12-19T21:45:00+00:00",
+      "title": "No one is talking about the $1B one man startup anymore. If your business rely o…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540147035027685376",
+      "file": "posts/post_7540147035027685376.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540147035027685376/",
+      "posted_at": "2026-12-19T20:45:00+00:00",
+      "title": "What is the point of RSI? It just makes AI hit the physical constrian sooner tha…",
+      "likes": 2,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7540096298306351104",
+      "file": "posts/post_7540096298306351104.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540096298306351104/",
+      "posted_at": "2026-12-19T17:45:00+00:00",
+      "title": "Don't worry about AI taking all the human jobs devoid the meaning of our lives.…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540092546790912000",
+      "file": "posts/post_7540092546790912000.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540092546790912000/",
+      "posted_at": "2026-12-19T16:45:00+00:00",
+      "title": "Rattle is the wrong approach They should fix the von Neumann architecture instea…",
+      "likes": 4,
+      "comment_count": 0
+    },
     {
       "activity_id": "7539914624679288832",
       "file": "posts/post_7539914624679288832.json",
