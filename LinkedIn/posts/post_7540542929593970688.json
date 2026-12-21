@@ -1,0 +1,40 @@
+{
+  "activity_id": "7540542929593970688",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540542929593970688/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-20T22:45:00+00:00",
+  "posted_at_hint": "16h",
+  "posted_at_approx": true,
+  "text": "If it swim like a duck, quack like a duck, taste like a duck, then it is a duck.\nIf someone insist it is not a real duck, that person has the responsibility coming up with a real duck test.\nWe can apply this duck razor theory to AI and intelligent.",
+  "post_type": "article_share",
+  "shared_article": {
+    "title": "Ontological Inflation: How Language Manufactures Problems",
+    "url": "https://www.linkedin.com/pulse/ontological-inflation-how-language-manufactures-problems-horace-chan-aijcc/"
+  },
+  "reshared_post": null,
+  "likes": 1,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "David Hsing",
+        "profile_url": "https://www.linkedin.com/in/david-hsing/",
+        "headline": "AI Researcher | Cognitive Scientist | Data Scientist | Mathematician | Physics Student"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-21T13:45:00+00:00",
+      "posted_at_hint": "1h",
+      "posted_at_approx": true,
+      "text": "No.\n============\nIf it looks like a duck, swims like a duck, quacks like a duck, but you know that the duck is an AI duck, then you have a fancy duck automaton. \"But hold on, what if no one could tell?\" Then it's a fancy duck automaton that no one could distinguish from a real duck. That doesn't make it a real duck. That makes it an indistinguishable duck automaton.\n\nThe problem with your \"duck razor\" is that it's metaphysically naive. The duck test is an epistemic heuristic — a rule of thumb for when you lack better information. It was never meant to be a criterion for identity. If you know the provenance — you know it's silicon, you know it was trained, you know there's no subjective experience in there — then the duck test doesn't override that knowledge. It just tells you the imitation is good.\n\nBy your logic, a perfect forgery of the Mona Lisa IS the Mona Lisa. A convincing deepfake of you IS you. A flight simulator that fools every pilot IS an airplane. These are all absurd conclusions, and they follow directly from your premise.\n\nThe real question isn't \"can it pass the test?\" — it's \"what is it, actually?\" Behavior is evidence of mind, not a substitute for it. Conflating the two is exactly the category error that lets people anthropomorphize language models and then make policy based on the anthropomorphism instead of the architecture.\n\nThe burden isn't on the skeptic to design a \"real duck test.\" The burden is on the person claiming the automaton is a duck to show there's something duck-like underneath the performance. So far, nobody has. They've just built better performances and moved the goalposts instead.\n============\nhttps://towardsdatascience.com/artificial-consciousness-is-impossible-c1b2ab0bdc46/",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-21T14:45:00Z"
+}

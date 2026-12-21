@@ -1,0 +1,27 @@
+{
+  "activity_id": "7540510187380518912",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540510187380518912/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-20T20:45:00+00:00",
+  "posted_at_hint": "18h",
+  "posted_at_approx": true,
+  "text": "Formal verification is a must when AI write most of the code, otherwise how can you prove AI is not have any bugs?\n\n#amd_brand_ambassador",
+  "post_type": "reshare",
+  "shared_article": null,
+  "reshared_post": {
+    "author_headline": "AMD Corporate Fellow | Applied AI",
+    "author_name": "Alex Starr",
+    "author_profile_url": "https://www.linkedin.com/in/alex-starr-16b05a1/",
+    "posted_at_hint": "20h",
+    "reshared_text": "Formal verification has become fundamental in the AI era. Thanks Axiomise for partnering to increase our adoption."
+  },
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 0,
+  "comments": [],
+  "scraped_at": "2026-12-21T14:45:00Z"
+}

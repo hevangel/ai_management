@@ -1,0 +1,52 @@
+{
+  "activity_id": "7540487789436633089",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540487789436633089/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-20T19:45:00+00:00",
+  "posted_at_hint": "(edited) 19h",
+  "posted_at_approx": true,
+  "text": "We should ban AI working on useless stuff, like creating Excel, PowerPoint, Word, etc.\n\nAI should focus on creating music, movies, videos.",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 8,
+  "reposts": 0,
+  "comment_count": 2,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Daniel Johnson",
+        "profile_url": "https://www.linkedin.com/in/daniel-johnson-cissp-cism/",
+        "headline": "Identity Automation Engineer at GM Financial"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-20T19:45:00+00:00",
+      "posted_at_hint": "19h",
+      "posted_at_approx": true,
+      "text": "Right?? No Anthropic, we don’t want to see your version of Excel!",
+      "likes": 1,
+      "replies": []
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Gonçalo Melo",
+        "profile_url": "https://www.linkedin.com/in/goncalomelo/",
+        "headline": "CEO Planta Smart Homes 🌱 | Physical AI for buildings | Rock in Rio Lisboa 2026 | Swarm Intelligence"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-21T06:45:00+00:00",
+      "posted_at_hint": "8h",
+      "posted_at_approx": true,
+      "text": "😂😂😂",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-21T14:45:00Z"
+}

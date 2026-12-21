@@ -1,0 +1,43 @@
+{
+  "activity_id": "7540444566232023041",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540444566232023041/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-20T16:45:00+00:00",
+  "posted_at_hint": "22h",
+  "posted_at_approx": true,
+  "text": "The new MIRNC license",
+  "post_type": "reshare",
+  "shared_article": null,
+  "reshared_post": {
+    "author_headline": "Member of Technical Staff at Doctronic",
+    "author_name": "Jung Hoon Son, M.D.",
+    "author_profile_url": "https://www.linkedin.com/in/jung-hoon-son/",
+    "posted_at_hint": "1d",
+    "reshared_text": "Open source community is fed up with Anthropic.\n\n“MIT License, but exclude Anthropic” has entered the picture."
+  },
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Craig Gagnon BSc",
+        "profile_url": "https://www.linkedin.com/in/craig-gagnon-chemist/",
+        "headline": "De-Risking Critical Infrastructure at Speed (Telcarion) | Chemist | Vendor to BHP, TetraTech | $100M+/40b litres water treated Client Impact"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-20T21:45:00+00:00",
+      "posted_at_hint": "17h",
+      "posted_at_approx": true,
+      "text": "Hell yes",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-21T14:45:00Z"
+}

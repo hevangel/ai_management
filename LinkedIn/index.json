@@ -3,11 +3,65 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-20T14:50:34.401066+00:00",
-  "total_posts": 1085,
-  "total_comments": 565,
+  "generated_at": "2026-12-21T14:52:10.832503+00:00",
+  "total_posts": 1091,
+  "total_comments": 569,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7540619866060361728",
+      "file": "posts/post_7540619866060361728.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540619866060361728/",
+      "posted_at": "2026-12-21T03:45:00+00:00",
+      "title": "Doom with FPGA? You know you can run Doom in anything. #amd_brand_ambassador",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540565232159563779",
+      "file": "posts/post_7540565232159563779.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540565232159563779/",
+      "posted_at": "2026-12-21T00:45:00+00:00",
+      "title": "Finally, Squadron 42 has a launch date, it is coming Jun 30, 2027. It has been m…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540542929593970688",
+      "file": "posts/post_7540542929593970688.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540542929593970688/",
+      "posted_at": "2026-12-20T22:45:00+00:00",
+      "title": "If it swim like a duck, quack like a duck, taste like a duck, then it is a duck.…",
+      "likes": 1,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7540510187380518912",
+      "file": "posts/post_7540510187380518912.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540510187380518912/",
+      "posted_at": "2026-12-20T20:45:00+00:00",
+      "title": "Formal verification is a must when AI write most of the code, otherwise how can…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7540487789436633089",
+      "file": "posts/post_7540487789436633089.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540487789436633089/",
+      "posted_at": "2026-12-20T19:45:00+00:00",
+      "title": "We should ban AI working on useless stuff, like creating Excel, PowerPoint, Word…",
+      "likes": 8,
+      "comment_count": 2
+    },
+    {
+      "activity_id": "7540444566232023041",
+      "file": "posts/post_7540444566232023041.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540444566232023041/",
+      "posted_at": "2026-12-20T16:45:00+00:00",
+      "title": "The new MIRNC license",
+      "likes": 4,
+      "comment_count": 1
+    },
     {
       "activity_id": "7540334325674967040",
       "file": "posts/post_7540334325674967040.json",
