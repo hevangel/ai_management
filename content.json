@@ -213,6 +213,58 @@
       "description_zh": "有關 AI 策略、組織設計與價值創造的管理文章。",
       "items": [
         {
+          "slug": "end-of-manufactured-desire",
+          "title": "The End of the Manufactured Desire Economy",
+          "title_zh": "被製造的欲望經濟的終結",
+          "summary": "B2B pricing power has rested on scarcity; B2C pricing power has also monetized perception, habit, and status. This report argues that independent buying agents and cheap synthetic media can commoditize both — and that companies will have to compete on outcomes customers actually value.",
+          "summary_zh": "B2B 定價能力建立在稀缺之上；B2C 定價能力還變現感知、習慣與地位。本報告主張，獨立購買代理與廉價合成媒體可以令兩者商品化——企業將不得不以顧客真正珍視的結果競爭。",
+          "path": "articles/end-of-manufactured-desire/index.md",
+          "cover": "articles/end-of-manufactured-desire/cover.png",
+          "cover_zh_text": [
+            "被製造的欲望經濟的終結",
+            "AI 如何改變 B2B 與 B2C 定價能力"
+          ],
+          "date": "2026-12-20"
+        },
+        {
+          "slug": "second-sourcing-intelligence",
+          "title": "From Second Sourcing to the Commoditization of Intelligence: Can AI Sustain a Monopoly?",
+          "title_zh": "從第二貨源到智能商品化：AI 能否維持壟斷？",
+          "summary": "Semiconductor second sourcing constrained hold-up after a design win. This report asks whether AI can play the same role for instruction-set lock-in and for AI itself — through synthetic second sourcing, layered substitutability, and the migration cost that actually measures supplier power.",
+          "summary_zh": "半導體第二貨源約束了設計勝出之後的套牢。本報告追問 AI 能否對指令集鎖定以及 AI 本身扮演同一角色——透過合成第二貨源、分層可替代性，以及真正量度供應商權力的遷移成本。",
+          "path": "articles/second-sourcing-intelligence/index.md",
+          "cover": "articles/second-sourcing-intelligence/cover.png",
+          "cover_zh_text": [
+            "從第二貨源到智能商品化",
+            "AI 能否維持壟斷？"
+          ],
+          "date": "2026-12-20"
+        },
+        {
+          "slug": "who-owns-the-customer",
+          "title": "Who Owns the Customer When the Customer Has an AI Agent?",
+          "title_zh": "當顧客擁有 AI 代理，誰才擁有顧客？",
+          "summary": "The advertising industry’s deeper AI risk is not cheaper copy or video. It is that a capable personal agent can make exposure to advertising unnecessary, while a conflicted shopping agent can capture the buying decision itself. A strategic report on principal–agent incentives, four possible equilibria, and who captures the surplus when attention is no longer compulsory.",
+          "summary_zh": "廣告業更深層的 AI 風險，不是更便宜的文案或影片，而是能幹的個人代理可以令暴露於廣告變得不再必要；而利益衝突的購物代理，則可能奪取購買決定本身。本報告分析委託—代理誘因、四種可能均衡，以及當注意力不再是強制時，剩餘由誰奪取。",
+          "path": "articles/who-owns-the-customer/index.md",
+          "cover": "articles/who-owns-the-customer/cover.png",
+          "cover_zh_text": [
+            "當顧客擁有 AI 代理",
+            "誰才擁有顧客？"
+          ],
+          "date": "2026-12-20"
+        },
+        {
+          "slug": "beyond-the-moat",
+          "title": "Beyond the Moat: Embracing Commoditization, Shaping Demand, and Building Adaptive Advantage in the US–China AI Era",
+          "title_zh": "超越護城河：在美中 AI 競爭時代擁抱商品化、塑造需求與建立適應性優勢",
+          "summary": "The strategy canon says to defend the moat. This research report develops the opposite discipline: treat every moat as a wasting asset, use temporary rents to expand structural demand, and measure organizational learning as seriously as gross margin — drawing on oil, Intel, NVIDIA, and US–China geopolitics.",
+          "summary_zh": "傳統策略理論叫人守護護城河。本報告提出相反的紀律：把每道護城河視為會折舊的資產，用暫時的租金去擴大結構性需求，並以衡量毛利的認真程度去衡量組織學習——借鑑石油、Intel、NVIDIA 與美中地緣政治的歷史。",
+          "path": "articles/beyond-the-moat/index.md",
+          "cover": "articles/beyond-the-moat/cover.png",
+          "date": "2026-12-10"
+        },
+        {
           "slug": "capture-value-for-your-company",
           "title": "Your Job Is to Capture Value for Your Company",
           "title_zh": "你的工作，是為公司奪取價值",
