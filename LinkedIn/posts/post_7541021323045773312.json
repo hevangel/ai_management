@@ -1,0 +1,37 @@
+{
+  "activity_id": "7541021323045773312",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541021323045773312/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-22T06:50:00+00:00",
+  "posted_at_hint": "(edited) 8h",
+  "posted_at_approx": true,
+  "text": "Which AI is smarter?  \n\nHere is my test, the rack of my fridge door is broken, I took a photo of it and ask AI to find me the cheapest replacement including shipping.\n\nAll five (GPT, Claude, Gemini, Grok, Muse) can identify the part from the photo, then I ask them to find me the cheapest place to buy a replacement.\n\n#1 Muse - it find me the cheapest with shipping cost\n\n#2 Gemini - it find me the cheapest, but it doesn't know the shipping cost\n\n#3 GPT - the first quote an even cheaper price, but when click to order, it turns on the price is out of date.  The 2nd quote is same place as Muse/Gemini, but it knows with shipping cost.  It also found a local store, only GPT found a local one, but it is more expensive than buying online.\n\n#4 Claude - the first quote is from eBay, it is the only AI look at eBay, but the listing is hallucination, then 2nd quote is the same place as Muse/Gemini.  \n\n#5 Grok - it is the dumbest, it doesn't quote me the cheapest place.  It even quote me official GE parts in the list, did Elon get a kick back from GE?\n\nI don't care AI can solve millennium prize math problems, I only want AI help me save money (or even better help me make more money)",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 2,
+  "reposts": 0,
+  "comment_count": 1,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Craig Gagnon BSc",
+        "profile_url": "https://www.linkedin.com/in/craig-gagnon-chemist/",
+        "headline": "De-Risking Critical Infrastructure at Speed (Telcarion) | Chemist | Vendor to BHP, TetraTech | $100M+/40b litres water treated Client Impact"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-22T11:50:00+00:00",
+      "posted_at_hint": "3h",
+      "posted_at_approx": true,
+      "text": "I find chatgpt constantly references old listings",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-22T14:50:00Z"
+}

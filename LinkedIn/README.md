@@ -6,8 +6,8 @@ links, comment text, timestamps, nested replies, and Horace's own replies).
 
 ## Coverage
 
-- **1091 posts**, 2025-09-14 → 2026-12-21 (newest first in `index.json`)
-- 569 top-level comments, 387 nested replies, all threads fully expanded
+- **1098 posts**, 2025-09-14 → 2026-12-22 (newest first in `index.json`)
+- 572 top-level comments, 387 nested replies, all threads fully expanded
 - LinkedIn renders only relative timestamps ("2w", "Jun 2"), never an
   absolute `<time datetime>` — so for feed-scraped posts `posted_at` is
   approximated from the relative hint anchored at each post's

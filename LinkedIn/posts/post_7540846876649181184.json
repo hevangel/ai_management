@@ -1,0 +1,52 @@
+{
+  "activity_id": "7540846876649181184",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540846876649181184/",
+  "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan",
+    "headline": "Expert in applying AI in verification"
+  },
+  "posted_at": "2026-12-21T18:50:00+00:00",
+  "posted_at_hint": "20h",
+  "posted_at_approx": true,
+  "text": "We may come to the end of AI enhancement in an unexpected way. \n\nBorris from Anthropic is saying that why bother work on the hard problem today, AI can easily solve it in a few months \n\nI have experienced the same myself, everything I learned on how to use AI better in the past 2 years is obsoleted by the next model release, so I come to the same conclusion, give up trying and just wait for the next model\n\nHere is the paradox, it is precisely that millions of people try to push yesterday's AI to its limit, generate the training data for today's AI.  If everyone stops trying harder, where will tomorrow's training data come from?",
+  "post_type": "original",
+  "shared_article": null,
+  "reshared_post": null,
+  "likes": 4,
+  "reposts": 0,
+  "comment_count": 2,
+  "comments": [
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Hin chun",
+        "profile_url": "https://www.linkedin.com/in/hin-c-a1b6a1112/",
+        "headline": "Design verification engineer"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-22T14:17:00+00:00",
+      "posted_at_hint": "33m",
+      "posted_at_approx": true,
+      "text": "Training data come from other ai agent? Btw, As LLMs get stronger, do you think skills are becoming less important?",
+      "likes": 0,
+      "replies": []
+    },
+    {
+      "comment_id": null,
+      "author": {
+        "name": "Mojtaba Bagheri, PhD",
+        "profile_url": "https://www.linkedin.com/in/mojtaba-bagheri-phd-85923a57/",
+        "headline": "Daytime engineer, nighttime innovator"
+      },
+      "is_author_reply": false,
+      "posted_at": "2026-12-21T19:50:00+00:00",
+      "posted_at_hint": "19h",
+      "posted_at_approx": true,
+      "text": "Next stop: open-weight",
+      "likes": 0,
+      "replies": []
+    }
+  ],
+  "scraped_at": "2026-12-22T14:50:00Z"
+}
