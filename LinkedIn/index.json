@@ -3,11 +3,20 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-24T07:11:09.756028+00:00",
-  "total_posts": 1106,
+  "generated_at": "2026-12-24T14:45:18.799906+00:00",
+  "total_posts": 1107,
   "total_comments": 579,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7541779320252485632",
+      "file": "posts/post_7541779320252485632.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541779320252485632/",
+      "posted_at": "2026-12-24T08:18:29.431Z",
+      "title": "The difference between GPT-6.3 Astra medium vs xhigh Same simple prompt, huge di…",
+      "likes": 2,
+      "comment_count": 0
+    },
     {
       "activity_id": "7541754001768271873",
       "file": "posts/post_7541754001768271873.json",
