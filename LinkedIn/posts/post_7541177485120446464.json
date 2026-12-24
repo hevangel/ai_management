@@ -1,0 +1,38 @@
+{
+ "activity_id": "7541177485120446464",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541177485120446464/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-22T16:27:00.754Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "AI writing code is fast, but it is still slower than git clone\n\nWhy write the code if someone else has already wrote it?   \n\nJust reuse someone else's burnt tokens.",
+ "likes": 9,
+ "reposts": 0,
+ "comment_count": 4,
+ "comments": [
+  {
+   "comment_id": "7541186540291461120",
+   "author": {
+    "name": "Bondan Rufen",
+    "profile_url": "https://www.linkedin.com/in/bondan-rufen/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-22T17:02:59.676Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "License incompatibility can be an issue",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-24T07:11:08Z",
+ "source": "brightdata"
+}

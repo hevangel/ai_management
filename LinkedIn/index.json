@@ -3,11 +3,83 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-22T15:39:21.978865+00:00",
-  "total_posts": 1098,
-  "total_comments": 572,
+  "generated_at": "2026-12-24T07:11:09.756028+00:00",
+  "total_posts": 1106,
+  "total_comments": 579,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7541754001768271873",
+      "file": "posts/post_7541754001768271873.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541754001768271873/",
+      "posted_at": "2026-12-24T06:37:53.034Z",
+      "title": "I must admit Claude 2x token with Opus 5.6 is pretty neat. I got Quake working i…",
+      "likes": 0,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7541731376346345472",
+      "file": "posts/post_7541731376346345472.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541731376346345472/",
+      "posted_at": "2026-12-24T05:07:58.713Z",
+      "title": "Stop saying AI has consciousness, unless you are willing to accept the consequen…",
+      "likes": 2,
+      "comment_count": 2
+    },
+    {
+      "activity_id": "7541720845099065344",
+      "file": "posts/post_7541720845099065344.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541720845099065344/",
+      "posted_at": "2026-12-24T04:26:07.868Z",
+      "title": "I totally don't get the story of Doomsday, and its visual is way too AI.",
+      "likes": 1,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7541238458049077248",
+      "file": "posts/post_7541238458049077248.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541238458049077248/",
+      "posted_at": "2026-12-22T20:29:17.833Z",
+      "title": "Both Starship and Heavy Booster comes back. The whole rocket is now reusable. Ad…",
+      "likes": 6,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7541194334969442305",
+      "file": "posts/post_7541194334969442305.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541194334969442305/",
+      "posted_at": "2026-12-22T17:33:58.071Z",
+      "title": "I think we are doing LLM benchmark wrong to the frontier model Instead of giving…",
+      "likes": 3,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7541177485120446464",
+      "file": "posts/post_7541177485120446464.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541177485120446464/",
+      "posted_at": "2026-12-22T16:27:00.754Z",
+      "title": "AI writing code is fast, but it is still slower than git clone Why write the cod…",
+      "likes": 9,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7541177153137238016",
+      "file": "posts/post_7541177153137238016.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541177153137238016/",
+      "posted_at": "2026-12-22T16:25:41.585Z",
+      "title": "The software development skill that gives you job security AI nowadays is learn…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7541175461280804864",
+      "file": "posts/post_7541175461280804864.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541175461280804864/",
+      "posted_at": "2026-12-22T16:18:58.233Z",
+      "title": "When your AI is writing the code, looping, instead open another session to work…",
+      "likes": 7,
+      "comment_count": 1
+    },
     {
       "activity_id": "7541021323045773312",
       "file": "posts/post_7541021323045773312.json",

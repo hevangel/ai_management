@@ -1,0 +1,22 @@
+{
+ "activity_id": "7541194334969442305",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541194334969442305/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-22T17:33:58.071Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "I think we are doing LLM benchmark wrong to the frontier model \n\nInstead of giving it all the information to get the task done, we should withholding information from the LLM and see what questions would it ask",
+ "likes": 3,
+ "reposts": 0,
+ "comment_count": 0,
+ "comments": [],
+ "scraped_at": "2026-12-24T07:11:08Z",
+ "source": "brightdata"
+}

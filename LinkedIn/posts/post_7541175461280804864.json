@@ -1,0 +1,38 @@
+{
+ "activity_id": "7541175461280804864",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541175461280804864/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-22T16:18:58.233Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "When your AI is writing the code, looping, instead open another session to work on a new task, ask the AI to teach you what you don't know about the code it is writing.  You can go deep, very deep in learning while you wait.",
+ "likes": 7,
+ "reposts": 0,
+ "comment_count": 1,
+ "comments": [
+  {
+   "comment_id": "7541538446012497920",
+   "author": {
+    "name": "Steve Howell",
+    "profile_url": "https://www.linkedin.com/in/stevehowell/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-23T16:21:20.538Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "I highly recommend this practice! I have an essay surface for Claude for this kind of stuff. In addition to teaching me stuff (OCaml lately), I also encourage Claude to go off on minor tangents for status reports. It gives me ideas at times (in the context of the work I'm doing). https://github.com/showell/essay-surface (UPL)",
+   "likes": 1,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-24T07:11:08Z",
+ "source": "brightdata"
+}

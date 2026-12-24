@@ -6,8 +6,14 @@ links, comment text, timestamps, nested replies, and Horace's own replies).
 
 ## Coverage
 
-- **1098 posts**, 2025-09-14 → 2026-12-22 (newest first in `index.json`)
-- 572 top-level comments, 387 nested replies, all threads fully expanded
+- **1106 posts**, 2025-09-14 → 2026-12-24 (newest first in `index.json`)
+- 579 top-level comments, 387 nested replies
+- Since 2026-12-23 new posts come from the Bright Data Web Scraper API
+  (public pages, `tools/assemble_brightdata.py`, `"source": "brightdata"`):
+  exact timestamps, but only the top logged-out comments, so a post's
+  `comment_count` can exceed its archived `comments`. The earlier
+  signed-in browser method was retired after LinkedIn temporarily
+  restricted the account on 2026-12-23.
 - LinkedIn renders only relative timestamps ("2w", "Jun 2"), never an
   absolute `<time datetime>` — so for feed-scraped posts `posted_at` is
   approximated from the relative hint anchored at each post's

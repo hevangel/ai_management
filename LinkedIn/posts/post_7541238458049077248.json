@@ -1,0 +1,38 @@
+{
+ "activity_id": "7541238458049077248",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541238458049077248/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-22T20:29:17.833Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Both Starship and Heavy Booster comes back.  The whole rocket is now reusable. \n\nAdvancements in rockets is more exciting that yet another AI model release that can generate more slop.",
+ "likes": 6,
+ "reposts": 0,
+ "comment_count": 1,
+ "comments": [
+  {
+   "comment_id": "7541517050641268736",
+   "author": {
+    "name": "Henry Meneguini",
+    "profile_url": "https://www.linkedin.com/in/henry-meneguini/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-23T14:56:19.484Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "I always wonder if they got better, or they made the last model dumber before coming out with a new one",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-24T07:11:08Z",
+ "source": "brightdata"
+}

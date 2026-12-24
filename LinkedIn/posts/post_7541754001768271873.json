@@ -1,0 +1,38 @@
+{
+ "activity_id": "7541754001768271873",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541754001768271873/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-24T06:37:53.034Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "I must admit Claude 2x token with Opus 5.6 is pretty neat.\n\nI got Quake working in my Pentium (with U/V pipe and pipelined FPU) RTL working in 3 days, where Claude Code is working non-stop round the clock.  Burnt all my weekly limit so I can use the reset before it expires.",
+ "likes": 0,
+ "reposts": 0,
+ "comment_count": 2,
+ "comments": [
+  {
+   "comment_id": "7541755392792551424",
+   "author": {
+    "name": "Niro Dobicky",
+    "profile_url": "https://www.linkedin.com/in/niroknox/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-24T06:43:24.681Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Impressive result for an RTL project. Long unattended runs like that only work if the agent has a hard pass/fail check, and a simulator running the real game gives it one. I've found the verification loop matters more than the model. Did you gate each step on a testbench?",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-24T07:11:08Z",
+ "source": "brightdata"
+}
