@@ -1,0 +1,53 @@
+{
+ "activity_id": "7541817373561913346",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541817373561913346/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-24T10:49:42.047Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Guys. We need to build a robot that plays tennis before Serena Williams shows us all up.",
+ "likes": 4,
+ "reposts": 0,
+ "comment_count": 2,
+ "comments": [
+  {
+   "comment_id": "7541818644893188097",
+   "author": {
+    "name": "Maria Sukhareva",
+    "profile_url": "https://www.linkedin.com/in/msukhareva/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-24T10:54:45.157Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "And remember she has enough budget to use Astra 6.3 on Max indefinitely!",
+   "likes": 3,
+   "replies": []
+  },
+  {
+   "comment_id": "7541872439585304576",
+   "author": {
+    "name": "Anne Cantera",
+    "profile_url": "https://www.linkedin.com/in/anne-cantera/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-24T14:28:30.811Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Oh good more women who don't work in the space getting the mic. 🤦🏻♀️",
+   "likes": 1,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-25T02:47:04Z",
+ "source": "brightdata"
+}

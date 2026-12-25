@@ -1,0 +1,22 @@
+{
+ "activity_id": "7542024408174063616",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542024408174063616/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-25T00:32:22.946Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Requirements is not the same as specifications \n\nRequirements is what you wish AI gives you.\n \nSpecifications is what you feed into AI to generate the code for you, this is mostly a solved problem today.\n\nCan AI map requirements to specifications correctly?",
+ "likes": 0,
+ "reposts": 0,
+ "comment_count": 0,
+ "comments": [],
+ "scraped_at": "2026-12-25T02:47:04Z",
+ "source": "brightdata"
+}

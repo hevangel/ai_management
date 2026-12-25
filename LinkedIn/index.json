@@ -3,11 +3,56 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-24T14:45:18.799906+00:00",
-  "total_posts": 1107,
-  "total_comments": 579,
+  "generated_at": "2026-12-25T02:47:12.044265+00:00",
+  "total_posts": 1112,
+  "total_comments": 584,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7542024408174063616",
+      "file": "posts/post_7542024408174063616.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542024408174063616/",
+      "posted_at": "2026-12-25T00:32:22.946Z",
+      "title": "Requirements is not the same as specifications Requirements is what you wish AI…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7541985317558550528",
+      "file": "posts/post_7541985317558550528.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541985317558550528/",
+      "posted_at": "2026-12-24T21:57:03.016Z",
+      "title": "If it looks like a duck, quack like a duck, swim like a duck, is it a real duck?…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7541982478459191296",
+      "file": "posts/post_7541982478459191296.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541982478459191296/",
+      "posted_at": "2026-12-24T21:45:46.122Z",
+      "title": "There are two forms of tokens anxiety Form A - I am burning tokens too fast, I a…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7541881589253857280",
+      "file": "posts/post_7541881589253857280.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541881589253857280/",
+      "posted_at": "2026-12-24T15:04:52.261Z",
+      "title": "Nothing in the Compiler Stack Is Disappearing. Over the past year, four overlapp…",
+      "likes": 25,
+      "comment_count": 3
+    },
+    {
+      "activity_id": "7541817373561913346",
+      "file": "posts/post_7541817373561913346.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541817373561913346/",
+      "posted_at": "2026-12-24T10:49:42.047Z",
+      "title": "Guys. We need to build a robot that plays tennis before Serena Williams shows us…",
+      "likes": 4,
+      "comment_count": 2
+    },
     {
       "activity_id": "7541779320252485632",
       "file": "posts/post_7541779320252485632.json",

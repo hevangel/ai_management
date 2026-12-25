@@ -1,0 +1,68 @@
+{
+ "activity_id": "7541881589253857280",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541881589253857280/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-24T15:04:52.261Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Nothing in the Compiler Stack Is Disappearing. Over the past year, four overlapping predictions have dominated conversations around AI and systems software:\n\n- Formal verification will swallow software engineering, because models can now grind out Lean, Verus, and Dafny proofs cheaply.\n\n- Programming languages will fade into legacy artifacts, replaced by natural-language prompts fed straight into models\n\n- Compilers themselves will disappear, because models will translate intent or high-level code straight into raw machine binaries.\n\n- Handwritten assembly will either take over via AI kernel synthesis or vanish completely.\n\nEach layer of the modern compilation stack (legacy and domain-specific source languages, fast decidable type checkers, heavy proof assistants, multi-tier optimizing compilers, and handwritten assembly kernels) evolved to survive hard physical constraints.\n\nAI changes the marginal authoring cost of moving between layers. It does not repeal computational complexity, quantized floating-point non-determinism, or operating-system ABI contracts.\n\nThe relative share of each vertical may shift by a few percentage points at the edges, but the overall distribution five years from now will look remarkably close to the one running production today.\n\nFull post in the link below 👇",
+ "likes": 25,
+ "reposts": 0,
+ "comment_count": 5,
+ "comments": [
+  {
+   "comment_id": "7541881666584129536",
+   "author": {
+    "name": "Aditya K.",
+    "profile_url": "https://www.linkedin.com/in/adityazero/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-24T15:05:10.699Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "https://hiraditya.github.io/posts/nothing-in-the-compiler-stack-is-disappearing /",
+   "likes": 2,
+   "replies": []
+  },
+  {
+   "comment_id": "7541910457134264320",
+   "author": {
+    "name": "Santosh Ahuja",
+    "profile_url": "https://www.linkedin.com/in/santoshnahuja/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-24T16:59:34.901Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "The fundamental problem is accountability. When something goes wrong, you cannot hold an AI model accountable. For the foreseeable future, programming languages will remain essential because they provide an explicit, inspectable representation of intent that humans can reason about, audit, and take responsibility for. Secondly, formal verification is only as good as the specification it verifies against. Many real-world problems have ambiguous requirements, subjective outcomes, and a spectrum of acceptable behaviors rather than a binary notion of correctness.",
+   "likes": 2,
+   "replies": []
+  },
+  {
+   "comment_id": "7541985655338389504",
+   "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan/",
+    "headline": null
+   },
+   "is_author_reply": true,
+   "posted_at": "2026-12-24T21:58:23.550Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "It turns out it is an optimization problem and no one size fit all solution",
+   "likes": 1,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-25T02:47:04Z",
+ "source": "brightdata"
+}
