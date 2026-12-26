@@ -3,11 +3,56 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-25T02:47:12.044265+00:00",
-  "total_posts": 1112,
-  "total_comments": 584,
+  "generated_at": "2026-12-26T14:46:53.241737+00:00",
+  "total_posts": 1117,
+  "total_comments": 588,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7542520079352082432",
+      "file": "posts/post_7542520079352082432.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542520079352082432/",
+      "posted_at": "2026-12-26T09:22:00.163Z",
+      "title": "Claude token reset is very dumb. It doesn't reset the weekly deadline. Now I hav…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7542508788356952064",
+      "file": "posts/post_7542508788356952064.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542508788356952064/",
+      "posted_at": "2026-12-26T08:37:08.180Z",
+      "title": "GPT Skydive can't play games, I asked it to play my vibe coded 1942 clone, it do…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7542459856755220480",
+      "file": "posts/post_7542459856755220480.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542459856755220480/",
+      "posted_at": "2026-12-26T05:22:41.977Z",
+      "title": "This is ONE advantage human has over AI in the foreseeable future Can I use a ch…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7542459075834396672",
+      "file": "posts/post_7542459075834396672.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542459075834396672/",
+      "posted_at": "2026-12-26T05:19:35.791Z",
+      "title": "I use AI to write games. Instead of playing the games myself, I just ask AI to p…",
+      "likes": 3,
+      "comment_count": 2
+    },
+    {
+      "activity_id": "7542117734529224704",
+      "file": "posts/post_7542117734529224704.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542117734529224704/",
+      "posted_at": "2026-12-25T06:43:13.682Z",
+      "title": "Part 1: The simple simulator A few people called my SystemVerilog simulator a “n…",
+      "likes": 27,
+      "comment_count": 2
+    },
     {
       "activity_id": "7542024408174063616",
       "file": "posts/post_7542024408174063616.json",

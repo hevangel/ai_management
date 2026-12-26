@@ -1,0 +1,22 @@
+{
+ "activity_id": "7542520079352082432",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542520079352082432/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-26T09:22:00.163Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Claude token reset is very dumb.  It doesn't reset the weekly deadline.  Now I have to burn a full week worth of tokens in 2 days, before my normal weekly reset schedule",
+ "likes": 0,
+ "reposts": 0,
+ "comment_count": 0,
+ "comments": [],
+ "scraped_at": "2026-12-26T14:46:26Z",
+ "source": "brightdata"
+}

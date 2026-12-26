@@ -1,0 +1,53 @@
+{
+ "activity_id": "7542117734529224704",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542117734529224704/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-25T06:43:13.682Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Part 1: The simple simulator \n\nA few people called my SystemVerilog simulator a “nice toy simulator”. I was a bit taken aback. Then I looked at the name I had given it.\n\nThis is the history of Xezim, part 1 of 6.\n\nIn November 2025 I had some discussions about how to use AI for chip design and verification. I was skeptical. I had tried early versions of ChatGPT to design RTL, and that experience had left me with doubts.\n\nBut I was also intrigued. What should I try first?\n\nThe answer came from the news. In February, Anthropic described how a team of Claude agents had written a C compiler. That made me want to try it myself.\n\nI started small, with a Verilog simulator that only handled Boolean logic. Then I moved up to a state machine, a traffic light controller. Both worked properly on the first try.\n\nThat gave me the confidence to go for SystemVerilog. You need a simulator from the very beginning of chip design, so that was the tool to build first.\n\nI called it sisvsim, short for “simple SV simulator”. It worked on most basic Verilog and SystemVerilog RTL.\n\nThen a kind of euphoria set in. Why not build the whole AI-native chip design flow?\n\nI added a synthesis tool, a waveform viewer, an AI-powered simulation debugger, physics simulation and more. Soon I was overwhelmed by so many tools. So I stopped starting new ones and focused only on the simulator.\n\nNext I tried to make it multithreaded, to speed it up. Guess what? It failed. The multithreaded version was slower.\n\nI kept improving sisvsim, and that is when the “nice toy simulator” messages came in. Why did people presume it was a toy?\n\nBecause I had named it “simple”.\n\nIt needed a new name.\n\nTo be continued in part 2.",
+ "likes": 27,
+ "reposts": 0,
+ "comment_count": 3,
+ "comments": [
+  {
+   "comment_id": "7542395964771319808",
+   "author": {
+    "name": "Inderpreet Singh",
+    "profile_url": "https://www.linkedin.com/in/inderpreet-singh-a8978223b/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-26T01:08:48.942Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "I’m not sure if it’s just the name. Chip design is too expensive, and the cost of failure is too high, for semiconductor companies to trust an unproven, vibe-coded tool in their production design flow. What can sisvsim do that Verilator cannot, and why would an engineering team choose it over Verilator?",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7542497848769134592",
+   "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan/",
+    "headline": null
+   },
+   "is_author_reply": true,
+   "posted_at": "2026-12-26T07:53:39.980Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "people think leapfrog was a toy back then too",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-26T14:46:26Z",
+ "source": "brightdata"
+}

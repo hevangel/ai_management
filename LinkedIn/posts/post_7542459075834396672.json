@@ -1,0 +1,53 @@
+{
+ "activity_id": "7542459075834396672",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542459075834396672/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-26T05:19:35.791Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "I use AI to write games.  Instead of playing the games myself, I just ask AI to play the game and record a video for me to watch.\n\nSomething seems wrong, but I can't tell what is the problem.\n\nThat is the most efficient way to vibe code and vibe play your vibe games.",
+ "likes": 3,
+ "reposts": 0,
+ "comment_count": 3,
+ "comments": [
+  {
+   "comment_id": "7542489493359017985",
+   "author": {
+    "name": "Job K Joseph",
+    "profile_url": "https://www.linkedin.com/in/jobkjoseph/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-26T07:20:27.895Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "You can as well watch YT srreamers play other games?",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7542522364258086912",
+   "author": {
+    "name": "Anthony Burns",
+    "profile_url": "https://www.linkedin.com/in/anthony-burns-8a269b97/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-26T09:31:04.928Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "why bother asking the ai yourself? just get an agent to do it and watch the big bucks roll in",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-26T14:46:26Z",
+ "source": "brightdata"
+}
