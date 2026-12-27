@@ -1,0 +1,25 @@
+{
+ "activity_id": "7542792291367968768",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542792291367968768/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-27T03:23:40.565Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "article_share",
+ "shared_article": {
+  "title": null,
+  "url": null
+ },
+ "reshared_post": null,
+ "text": "Norton Antivirus is dumb.  I blocked <a class=\"link\" href=\"https://www.linkedin.com/redir/redirect?url=http%3A%2F%2Fgithub%2Eio&urlhash=qeaS&trk=public_post-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"public_post-text\" data-tracking-will-navigate>github.io</a> saying it is dangerous.\n\nI have no idea how to disable security check on <a class=\"link\" href=\"https://www.linkedin.com/redir/redirect?url=http%3A%2F%2Fgithub%2Eio&urlhash=qeaS&trk=public_post-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"public_post-text\" data-tracking-will-navigate>github.io</a> in Norton, Skydive comes to help.   That's it the ONLY use I can think of using Skydive.   Pretty much I can use CLI for everything else",
+ "likes": 0,
+ "reposts": 0,
+ "comment_count": 0,
+ "comments": [],
+ "scraped_at": "2026-12-27T14:45:23Z",
+ "source": "brightdata"
+}

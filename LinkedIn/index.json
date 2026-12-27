@@ -3,11 +3,38 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-27T02:56:40.763880+00:00",
-  "total_posts": 1120,
-  "total_comments": 593,
+  "generated_at": "2026-12-27T14:45:36.572005+00:00",
+  "total_posts": 1124,
+  "total_comments": 595,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7542793675437916160",
+      "file": "posts/post_7542793675437916160.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542793675437916160/",
+      "posted_at": "2026-12-27T03:29:10.554Z",
+      "title": "Bus Evolution - an interactive tutorial on how to move bits from point A to poin…",
+      "likes": 3,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7542792291367968768",
+      "file": "posts/post_7542792291367968768.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542792291367968768/",
+      "posted_at": "2026-12-27T03:23:40.565Z",
+      "title": "Norton Antivirus is dumb. I blocked <a class=\"link\" href=\"https://www.linkedin.c…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7542788063173935104",
+      "file": "posts/post_7542788063173935104.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542788063173935104/",
+      "posted_at": "2026-12-27T03:06:52.472Z",
+      "title": "Is it just me?",
+      "likes": 0,
+      "comment_count": 0
+    },
     {
       "activity_id": "7542730954109411328",
       "file": "posts/post_7542730954109411328.json",
@@ -61,6 +88,15 @@
       "title": "I use AI to write games. Instead of playing the games myself, I just ask AI to p…",
       "likes": 3,
       "comment_count": 2
+    },
+    {
+      "activity_id": "7542454151876894720",
+      "file": "posts/post_7542454151876894720.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542454151876894720/",
+      "posted_at": "2026-12-26T05:00:01.829Z",
+      "title": "Part 2: Finding a new name I renamed my simulator so people would stop calling i…",
+      "likes": 15,
+      "comment_count": 1
     },
     {
       "activity_id": "7542397688055717888",

@@ -1,0 +1,38 @@
+{
+ "activity_id": "7542793675437916160",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542793675437916160/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-27T03:29:10.554Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Bus Evolution - an interactive tutorial on how to move bits from point A to point B\n\nThat's how I burnt my tokens reset, use it or loose it. \n\n<a class=\"link\" href=\"https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Flnkd%2Ein%2Fg-qkHfRu&urlhash=GGeB&trk=public_post-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"public_post-text\" data-tracking-will-navigate>https://lnkd.in/g-qkHfRu</a>",
+ "likes": 3,
+ "reposts": 0,
+ "comment_count": 3,
+ "comments": [
+  {
+   "comment_id": "7542835563087937536",
+   "author": {
+    "name": "Lewis Sternberg",
+    "profile_url": "https://www.linkedin.com/in/lewissternberg/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-27T06:15:37.348Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "So much of chip design is just moving data around with a few transformations (if any) along the way. 🤔",
+   "likes": 1,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-27T14:45:23Z",
+ "source": "brightdata"
+}

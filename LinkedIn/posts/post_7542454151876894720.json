@@ -1,0 +1,38 @@
+{
+ "activity_id": "7542454151876894720",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542454151876894720/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-26T05:00:01.829Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Part 2: Finding a new name\n\nI renamed my simulator so people would stop calling it a toy. Then, to my surprise, a big fabless company got in touch about using it.\n\nThis is the history of Xezim, part 2 of 6.\n\nIn part 1, my simple SV simulator, sisvsim, had a name problem. I needed something short and easy to remember.\n\nAt the time I was studying the LRM, the SystemVerilog language reference manual. Well, not me, frankly. I asked Claude to read it and explain it to me.\n\nMy goal was a SystemVerilog simulator that could be part of an AI-native flow. So I listed words related to simulators, AI and SystemVerilog. AI agents need a simulator they can customize and tweak to fit their flow. The right word came to mind: extensible.\n\nXsim would have been a good match, but that name belongs to Xilinx/AMD. So I took XE from eXtEnsible, then “sim” with a Z in place of the S to make it sound exotic :)\nXezim.\n\nThen came the surprise. I got a message about deploying Xezim at a big fabless company. \n\nAs usual in a big company, the approvals took time, but Xezim has since been approved.\n\nWhile I was still waiting, an engineer at a mid-size fabless company wrote to me too. They asked about using Xezim in their existing flow, alongside commercial SystemVerilog simulators.\n\nThat gave me the confidence to go after complex designs. I started with the complex syntax, deep in the LRM.\n\nThe bug rate started to climb. I kept hitting my AI usage limits.\n\nAnd then, suddenly, Xezim ran real designs.\n\nIt was a proud moment. In a few months, Xezim had achieved something big.\n\nTo be continued in part 3.",
+ "likes": 15,
+ "reposts": 0,
+ "comment_count": 2,
+ "comments": [
+  {
+   "comment_id": "7542517163786444800",
+   "author": {
+    "name": "Dave Keeshan",
+    "profile_url": "https://www.linkedin.com/in/davekeeshan/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-26T09:10:25.039Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "I would go with the X is undefined and the Z is tristate, don't let the truth get in the way of a good story",
+   "likes": 1,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-27T14:45:23Z",
+ "source": "brightdata"
+}
