@@ -22,6 +22,7 @@ Mapping notes (verified 2026-12-23):
 """
 import html
 import json
+import re
 import os
 import sys
 from datetime import datetime, timezone
@@ -33,6 +34,13 @@ AUTHOR = {
     "profile_url": "https://www.linkedin.com/in/horacechan",
     "headline": "Expert in applying AI in verification",
 }
+
+
+def strip_markup(text):
+    # Bright Data sometimes embeds raw HTML link markup in the text fields.
+    text = re.sub(r'<a\b[^>]*>(.*?)</a>', r'\1', text, flags=re.S)
+    text = re.sub(r'<[^>]+>', '', text)
+    return text
 
 
 def load_records(path):
@@ -69,7 +77,7 @@ def convert_comment(c):
         "posted_at": c.get("comment_date"),
         "posted_at_hint": None,
         "posted_at_approx": False,
-        "text": html.unescape(c.get("comment") or "(image-only comment)"),
+        "text": strip_markup(html.unescape(c.get("comment") or "(image-only comment)")),
         "likes": c.get("num_reactions") or 0,
         "replies": [],
     }
@@ -77,7 +85,7 @@ def convert_comment(c):
 
 def convert_record(r, scraped_at):
     activity_id = str(r["id"])
-    text = html.unescape(r.get("original_post_text") or r.get("post_text") or r.get("headline") or "")
+    text = strip_markup(html.unescape(r.get("original_post_text") or r.get("post_text") or r.get("headline") or ""))
     ext = r.get("external_link_data")
     if ext:
         post_type = "article_share"
