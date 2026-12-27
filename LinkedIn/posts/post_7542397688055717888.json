@@ -1,0 +1,86 @@
+{
+ "activity_id": "7542397688055717888",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542397688055717888/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-26T01:15:39.805Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "article_share",
+ "shared_article": {
+  "title": null,
+  "url": null
+ },
+ "reshared_post": null,
+ "text": "Ever since I first saw what AI agents were capable of, I've been wondering what software engineering would look like if the cost of inference approached zero and generating software became almost instantaneous.\n\nHow much of what we consider good software engineering today is simply a reflection of our own cognitive limitations and the cost of writing and maintaining software?\n\nOver the holidays, I finally got around to turning this thought experiment into an interactive essay.\n\n<strong>Code is just a cache.</strong>\n\n<a class=\"link\" href=\"https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Flnkd%2Ein%2Fg9BA6dJj&urlhash=8Rhb&trk=public_post-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"public_post-text\" data-tracking-will-navigate>https://lnkd.in/g9BA6dJj</a>",
+ "likes": 8,
+ "reposts": 0,
+ "comment_count": 6,
+ "comments": [
+  {
+   "comment_id": "7542633561972129792",
+   "author": {
+    "name": "Mark Richter",
+    "profile_url": "https://www.linkedin.com/in/mark-richter-b774b9451/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-26T16:52:56.529Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "You're not including the cost to society of environmental externalities. It's why I'd like to see a 1000% tarrif in data centers.",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7542732697300021248",
+   "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan/",
+    "headline": null
+   },
+   "is_author_reply": true,
+   "posted_at": "2026-12-26T23:26:52.233Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "You forgot the executable aspect of code. Code is just instructions on how to move the bits. How the bits move is fundamentally that matters",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7542663485277757440",
+   "author": {
+    "name": "Steve Howell",
+    "profile_url": "https://www.linkedin.com/in/stevehowell/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-26T18:51:50.801Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Yes, you work like I do! I'm not afraid of rewrites.",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7542779666651271169",
+   "author": {
+    "name": "Samuel A. Gray III",
+    "profile_url": "https://www.linkedin.com/in/samuel-a-gray-iii-1667b238b/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-27T02:33:30.599Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "\"Ever since I first saw what AI agents were capable of, I've been wondering what software engineering would look like if the cost of inference approached zero and generating software became almost instantaneous.\" The cost of inference is not the issue. The real issue as always is the appropriate use of resources. We don't need agentic AI to work at the speed of light, virtually for free. We just need for it to pay for the investment in the technology. I would happily pay $5k for a new Dell, HP or Supermicro AI workstation with enough GPU hardware inside to run a local model at 10,000 tk/s as long as I'm generating $5k/hr worth of revenue with it. Surprisingly the Chinese seem to think so also. #AllInGoodTime #JustGenerateADecentROI #VibecodingMafia",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-27T02:56:12Z",
+ "source": "brightdata"
+}

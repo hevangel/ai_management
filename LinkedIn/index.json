@@ -3,11 +3,29 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-26T14:46:53.241737+00:00",
-  "total_posts": 1117,
-  "total_comments": 588,
+  "generated_at": "2026-12-27T02:56:40.763880+00:00",
+  "total_posts": 1120,
+  "total_comments": 593,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7542730954109411328",
+      "file": "posts/post_7542730954109411328.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542730954109411328/",
+      "posted_at": "2026-12-26T23:19:56.623Z",
+      "title": "I speed run making games with the Claude and GPT tokens reset. I built an Outrun…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7542654957699678208",
+      "file": "posts/post_7542654957699678208.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542654957699678208/",
+      "posted_at": "2026-12-26T18:17:57.667Z",
+      "title": "Hurray to Tibo, two tokens resets back to back. I am struggling to come up with…",
+      "likes": 5,
+      "comment_count": 1
+    },
     {
       "activity_id": "7542520079352082432",
       "file": "posts/post_7542520079352082432.json",
@@ -43,6 +61,15 @@
       "title": "I use AI to write games. Instead of playing the games myself, I just ask AI to p…",
       "likes": 3,
       "comment_count": 2
+    },
+    {
+      "activity_id": "7542397688055717888",
+      "file": "posts/post_7542397688055717888.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542397688055717888/",
+      "posted_at": "2026-12-26T01:15:39.805Z",
+      "title": "Ever since I first saw what AI agents were capable of, I've been wondering what…",
+      "likes": 8,
+      "comment_count": 4
     },
     {
       "activity_id": "7542117734529224704",

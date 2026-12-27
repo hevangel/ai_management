@@ -1,0 +1,38 @@
+{
+ "activity_id": "7542654957699678208",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542654957699678208/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-26T18:17:57.667Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Hurray to Tibo, two tokens resets back to back.\n\nI am struggling to come up with ideas to burn all those tokens.  \n\nI can't build newer chips after K6/P6, since Pentium 2 and Athlon are path dependent of K6/P6.  I can only work step by step.  Opus is still grinding on K6/P6.   So I have to reach back in the history and start building all the PDP computers in SystemVerilog to burn all the GPT reset tokens",
+ "likes": 5,
+ "reposts": 0,
+ "comment_count": 2,
+ "comments": [
+  {
+   "comment_id": "7542700251325898752",
+   "author": {
+    "name": "Bondan Rufen",
+    "profile_url": "https://www.linkedin.com/in/bondan-rufen/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-26T21:17:56.510Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "try to implement Netburst microarch. It can reach 10GHz 😀",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-27T02:56:12Z",
+ "source": "brightdata"
+}
