@@ -3,11 +3,29 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-27T14:48:06.988093+00:00",
-  "total_posts": 1124,
+  "generated_at": "2026-12-28T02:47:58.662732+00:00",
+  "total_posts": 1126,
   "total_comments": 595,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7543084086395940864",
+      "file": "posts/post_7543084086395940864.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543084086395940864/",
+      "posted_at": "2026-12-27T22:43:09.921Z",
+      "title": "For the $20 GPT plan, you can only talk to your AI continuously for about 1.5 ho…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7543081376888213504",
+      "file": "posts/post_7543081376888213504.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543081376888213504/",
+      "posted_at": "2026-12-27T22:32:23.924Z",
+      "title": "I tried my best, I still have 37% of my weekly GPT tokens and I already run out…",
+      "likes": 0,
+      "comment_count": 0
+    },
     {
       "activity_id": "7542793675437916160",
       "file": "posts/post_7542793675437916160.json",

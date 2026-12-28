@@ -1,0 +1,22 @@
+{
+ "activity_id": "7543081376888213504",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543081376888213504/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-27T22:32:23.924Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "I tried my best, I still have 37% of my weekly GPT tokens and I already run out of 5 hrs limit before the 4pm reset.\n\nHonestly, I am not even sure what I am building with the GPT reset, I don't really need those code and I don't think anyone in this world need those code at all.   I use the token reset to rebuild all the ancient PDP software in Rust.   \n\nWhy would anyone want to run a Fortran in Rust, not just a normal modern day Fortran, but the original PDP-7 Fortran.  I wonder how many of the token resets ends up turning into crazy useless ideas.",
+ "likes": 0,
+ "reposts": 0,
+ "comment_count": 0,
+ "comments": [],
+ "scraped_at": "2026-12-28T02:47:49Z",
+ "source": "brightdata"
+}
