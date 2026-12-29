@@ -3,11 +3,20 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-28T02:47:58.662732+00:00",
-  "total_posts": 1126,
+  "generated_at": "2026-12-29T02:45:18.876752+00:00",
+  "total_posts": 1127,
   "total_comments": 595,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7543336453817430016",
+      "file": "posts/post_7543336453817430016.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543336453817430016/",
+      "posted_at": "2026-12-28T15:25:59.004Z",
+      "title": "Windows 3.1 source code is leaked !!! Someone please tell Claude/GPT rewrite it…",
+      "likes": 1,
+      "comment_count": 0
+    },
     {
       "activity_id": "7543084086395940864",
       "file": "posts/post_7543084086395940864.json",
