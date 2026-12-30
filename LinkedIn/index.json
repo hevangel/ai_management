@@ -3,11 +3,29 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-30T02:45:23.464553+00:00",
-  "total_posts": 1130,
-  "total_comments": 598,
+  "generated_at": "2026-12-30T14:46:33.273127+00:00",
+  "total_posts": 1132,
+  "total_comments": 599,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7543923131602681856",
+      "file": "posts/post_7543923131602681856.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543923131602681856/",
+      "posted_at": "2026-12-30T06:17:13.887Z",
+      "title": "When you are developing your anime show from scratch, here is a VERY good prompt…",
+      "likes": 2,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7543889989953142784",
+      "file": "posts/post_7543889989953142784.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543889989953142784/",
+      "posted_at": "2026-12-30T04:05:32.302Z",
+      "title": "I am using Opus 5.6 and Astra 6.3 to develop my 26 episodes mecha sci-fi anime.…",
+      "likes": 5,
+      "comment_count": 1
+    },
     {
       "activity_id": "7543851455514918912",
       "file": "posts/post_7543851455514918912.json",

@@ -1,0 +1,38 @@
+{
+ "activity_id": "7543889989953142784",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543889989953142784/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-30T04:05:32.302Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "I am using Opus 5.6 and Astra 6.3 to develop my 26 episodes mecha sci-fi anime.\n\nI am pretty sure AI can't write good story.  Whatever plot it suggests, it is always lame and sound out of place.  It should have my full series bible in its context, but it always suggest scenes that contradict to previous written down canon world view.\n\nUsing AI for character design is really great, I just keep asking it to give me suggestions, mutate on familiar tropes until I see something I like, then I said \"lock it down\". \n\nThe plot and characters are done.  The hardest part is mecha design.   It seems AI can't design new robots style, it always give me something looks like a Gundam.",
+ "likes": 5,
+ "reposts": 0,
+ "comment_count": 1,
+ "comments": [
+  {
+   "comment_id": "7543962037958123522",
+   "author": {
+    "name": "Nick Pelling",
+    "profile_url": "https://www.linkedin.com/in/nick-pelling-2b8384/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T08:51:49.886Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Maybe that's what it thinks the coming wave of killer robots should look like. 🤔",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-30T14:46:28Z",
+ "source": "brightdata"
+}
