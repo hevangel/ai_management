@@ -1,0 +1,68 @@
+{
+ "activity_id": "7543699205568229376",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543699205568229376/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-29T15:27:25.760Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "My most common prompt to Claude is: \"What decisions await my judgment?\"",
+ "likes": 15,
+ "reposts": 0,
+ "comment_count": 4,
+ "comments": [
+  {
+   "comment_id": "7543703718614204416",
+   "author": {
+    "name": "Santosh Ahuja",
+    "profile_url": "https://www.linkedin.com/in/santoshnahuja/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-29T15:45:21.755Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Or in many cases the judgement has already been taken, what awaits your approval ?",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7543715569217327105",
+   "author": {
+    "name": "Ali Omar",
+    "profile_url": "https://www.linkedin.com/in/ali-omar-3a990129a/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-29T16:32:27.159Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "I, too, converse with my LLM like a medieval monarch addressing his chancellor.",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7543704023577751552",
+   "author": {
+    "name": "Lee Lisle",
+    "profile_url": "https://www.linkedin.com/in/lee-lisle-35932459/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-29T15:46:34.464Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Epic phrasing",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-30T02:45:11Z",
+ "source": "brightdata"
+}

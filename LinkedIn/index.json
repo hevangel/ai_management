@@ -3,11 +3,38 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-29T02:45:18.876752+00:00",
-  "total_posts": 1127,
-  "total_comments": 595,
+  "generated_at": "2026-12-30T02:45:23.464553+00:00",
+  "total_posts": 1130,
+  "total_comments": 598,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7543851455514918912",
+      "file": "posts/post_7543851455514918912.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543851455514918912/",
+      "posted_at": "2026-12-30T01:32:24.976Z",
+      "title": "What have you built with Tibo's daily reset? I run out of useful project ideas,…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7543777058322272256",
+      "file": "posts/post_7543777058322272256.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543777058322272256/",
+      "posted_at": "2026-12-29T20:36:47.303Z",
+      "title": "I tried my best to burn Tobi's tokens reset. A little bit more than 60% of the w…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7543699205568229376",
+      "file": "posts/post_7543699205568229376.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543699205568229376/",
+      "posted_at": "2026-12-29T15:27:25.760Z",
+      "title": "My most common prompt to Claude is: \"What decisions await my judgment?\"",
+      "likes": 15,
+      "comment_count": 3
+    },
     {
       "activity_id": "7543336453817430016",
       "file": "posts/post_7543336453817430016.json",
