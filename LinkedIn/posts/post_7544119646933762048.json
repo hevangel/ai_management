@@ -1,0 +1,38 @@
+{
+ "activity_id": "7544119646933762048",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544119646933762048/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-30T19:18:06.794Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Stop saying you can't understand AI, please honestly admit that you are unwilling to spend the money and GPU cycles to understand AI.   AI is just a giant software running on a giant computer, if you spend enough resource to study it, there is no secret in it.  If you don't want to study your AI, please open source it and let other smarter people help, and simply admit you are incompetent.",
+ "likes": 0,
+ "reposts": 0,
+ "comment_count": 1,
+ "comments": [
+  {
+   "comment_id": "7544122248723619840",
+   "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan/",
+    "headline": null
+   },
+   "is_author_reply": true,
+   "posted_at": "2026-12-30T19:28:27.109Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Amanda Askell which escape route would you choose?",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-31T02:46:39Z",
+ "source": "brightdata"
+}

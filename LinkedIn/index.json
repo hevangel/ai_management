@@ -3,11 +3,56 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-30T14:46:33.273127+00:00",
-  "total_posts": 1132,
-  "total_comments": 599,
+  "generated_at": "2026-12-31T02:47:00.149479+00:00",
+  "total_posts": 1137,
+  "total_comments": 621,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7544153355259101184",
+      "file": "posts/post_7544153355259101184.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544153355259101184/",
+      "posted_at": "2026-12-30T21:32:03.484Z",
+      "title": "Horace Chan's article triggered a thought experiment of sorts for me, Consider a…",
+      "likes": 1,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7544130995026067457",
+      "file": "posts/post_7544130995026067457.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544130995026067457/",
+      "posted_at": "2026-12-30T20:03:12.390Z",
+      "title": "Why newer AI models refuse to click are you human test on webpage? Older models…",
+      "likes": 1,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7544119646933762048",
+      "file": "posts/post_7544119646933762048.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544119646933762048/",
+      "posted_at": "2026-12-30T19:18:06.794Z",
+      "title": "Stop saying you can't understand AI, please honestly admit that you are unwillin…",
+      "likes": 0,
+      "comment_count": 1
+    },
+    {
+      "activity_id": "7544073238138732544",
+      "file": "posts/post_7544073238138732544.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544073238138732544/",
+      "posted_at": "2026-12-30T16:13:42.074Z",
+      "title": "Here’s the thing w Anthropic and “safety”… The more dangerous you think AI is th…",
+      "likes": 129,
+      "comment_count": 9
+    },
+    {
+      "activity_id": "7544069866308214784",
+      "file": "posts/post_7544069866308214784.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544069866308214784/",
+      "posted_at": "2026-12-30T16:00:18.168Z",
+      "title": "You were warned. Over and over. It might be too late. The AI companies are using…",
+      "likes": 62,
+      "comment_count": 10
+    },
     {
       "activity_id": "7543923131602681856",
       "file": "posts/post_7543923131602681856.json",

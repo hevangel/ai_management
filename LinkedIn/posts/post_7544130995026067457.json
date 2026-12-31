@@ -1,0 +1,38 @@
+{
+ "activity_id": "7544130995026067457",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544130995026067457/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-30T20:03:12.390Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Why newer AI models refuse to click are you human test on webpage?   \n\nOlder models from last year has no problem faking itself as a human. \n\nAI should follow the order of the user, who pay for the tokens, not following the words of a stupid question on the website the users what to automate.",
+ "likes": 1,
+ "reposts": 0,
+ "comment_count": 1,
+ "comments": [
+  {
+   "comment_id": "7544133004974153728",
+   "author": {
+    "name": "Daniel Johnson",
+    "profile_url": "https://www.linkedin.com/in/daniel-johnson-5290351a/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T20:11:11.599Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Obligatory",
+   "likes": 1,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-31T02:46:39Z",
+ "source": "brightdata"
+}

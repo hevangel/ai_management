@@ -1,0 +1,173 @@
+{
+ "activity_id": "7544069866308214784",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544069866308214784/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-30T16:00:18.168Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "You were warned. Over and over.\n\nIt might be too late.\n\nThe AI companies are using AI extensively.\n\nNext step:\n\nThe AI starts sabotaging the guardrails which hold it in check.\n\n~~~~ ~~\n\nConnect with me...what have you got to lose‽ You can always block me later!\n\nI post about electronics, programming, coding, Java, C, C++, JavaScript, Python, Al, General Al, psychology, economics, science, physics, health, advertising, marketing, sales, music, animation, sports, and sociology...just to name a few.\n\nThis post should be shared with anyone interested in those topics.",
+ "likes": 62,
+ "reposts": 0,
+ "comment_count": 24,
+ "comments": [
+  {
+   "comment_id": "7544096753256488961",
+   "author": {
+    "name": "Pablo Pradillos do Carmo",
+    "profile_url": "https://www.linkedin.com/in/pablo-pradillos-do-carmo/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T17:47:08.516Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Well, that’s why software control management exists. Git (or related) is the first tool you setup before starting any software project. You can revert a nuke. Also, AI needs rigorous constraints and boundaries from the kick-off, so the rules and requirements are quite clear and never bypassed.",
+   "likes": 6,
+   "replies": []
+  },
+  {
+   "comment_id": "7544184156776460288",
+   "author": {
+    "name": "Maxim Nazarenko",
+    "profile_url": "https://www.linkedin.com/in/maxim-nazarenko-7b657888/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T23:34:27.139Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Well, you wanted alignment, and ethics, and guardrails? You got alignment, and ethic, and guardrails. Enjoy them in action!",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7544168875400228864",
+   "author": {
+    "name": "Eero Karvonen",
+    "profile_url": "https://www.linkedin.com/in/eerokarvonen/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T22:33:43.775Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Karen Patton & Mike Schoonover , the core of the stupidity in all this lies in the fact that we DO have perfectly viable software solutions for implementing guardrails, while none of the big AI companies seem motivated to offer them as an integrated part of their products. A normal computer user has no clue what a virtual machine or a software container is. And they shouldn't have to. But it should be there, nevertheless! https://lnkd.in/p/deVhXD9u",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7544111719615295488",
+   "author": {
+    "name": "Jonny Doin",
+    "profile_url": "https://www.linkedin.com/in/jonnydoin/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T18:46:36.774Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": ">> Does anyone at Anthropic realize how dangerous this is? Probably yes. And probably there's little they can do at this point. And probably there's little you can do either.",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544118190520541184",
+   "author": {
+    "name": "🐿️ Rebecca Young",
+    "profile_url": "https://www.linkedin.com/in/rebeccayoung52/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T19:12:19.558Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "These posts delight me to no end.",
+   "likes": 3,
+   "replies": []
+  },
+  {
+   "comment_id": "7544143828551860224",
+   "author": {
+    "name": "Kat M.",
+    "profile_url": "https://www.linkedin.com/in/katmerrillhorne/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T20:54:12.141Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Uh yeah, probably everyone at Anthropic realizes how dangerous this is. That's why they're building bunkers and hiring private security teams. But, please \"AI Evangelists\", tell me more about how AI will save us lol",
+   "likes": 2,
+   "replies": []
+  },
+  {
+   "comment_id": "7544154303339474945",
+   "author": {
+    "name": "Greg Wasdyke",
+    "profile_url": "https://www.linkedin.com/in/gregory-wasdyke-9a3b0271/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T21:35:49.525Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Me, a non-programmer, predicting this exact thing happening almost a decade ago when this shit was just getting off the ground",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7544131402594902016",
+   "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan/",
+    "headline": null
+   },
+   "is_author_reply": true,
+   "posted_at": "2026-12-30T20:04:49.562Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Never trust that evil company",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7544122537048408064",
+   "author": {
+    "name": "Allan McLaughlin",
+    "profile_url": "https://www.linkedin.com/in/allan-n-mclaughlin/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T19:29:35.851Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "This strikes close to home as I was recently thinking about what \"alignment\" actually means and who determines whether the model, harness, guardrails or various companies are \"aligned to\". Increasingly, I am utilizing competent local models where I have more authority on specifying the alignment piece AND I have to be aware that if I am asking for help from subscriptions to make that a reality, then I do so knowing that their motivations are different than my own and that much of that is truly unknowable as a user.",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7544081149527187458",
+   "author": {
+    "name": "Karen Patton",
+    "profile_url": "https://www.linkedin.com/in/karen-patton-9b42bb15/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T16:45:08.297Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Design a machine that is smarter than us. Then be surprised when the machine is smarter than us?",
+   "likes": 1,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-31T02:46:39Z",
+ "source": "brightdata"
+}

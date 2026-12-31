@@ -6,8 +6,8 @@ links, comment text, timestamps, nested replies, and Horace's own replies).
 
 ## Coverage
 
-- **1132 posts**, 2025-09-14 → 2026-12-29 (newest first in `index.json`)
-- 599 top-level comments, 387 nested replies
+- **1137 posts**, 2025-09-14 → 2026-12-30 (newest first in `index.json`)
+- 621 top-level comments, 387 nested replies
 - Since 2026-12-23 new posts come from the Bright Data Web Scraper API
   (public pages, `tools/assemble_brightdata.py`, `"source": "brightdata"`):
   exact timestamps, but only the top logged-out comments, so a post's

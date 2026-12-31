@@ -1,0 +1,38 @@
+{
+ "activity_id": "7544153355259101184",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544153355259101184/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-30T21:32:03.484Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Horace Chan's article triggered a thought experiment of sorts for me,\n\n\nConsider a hypothetical computer consisting of 10 billion NAND gates. If during a one-minute inference we recorded the output of every NAND gate at one-nanosecond intervals during, we would accumulate 75 million terabytes of data. How long would it take a human, even with AI assistance, to conceptually reconstruct how the inference was arrived at? Days, weeks, months,.....  Is it computationally reachable?\n\nIn conventional deterministic logic it has been and continues to be because we can with deterministic architectures, with certainty assume the collective activity of millions of NAND gates through functional abstractions which were fixed during design. \n\nWith neural network architectures (NNA), we have deliberately permitted the effective computational relationships to be established and re-establisjed recursively during computation.\n\nAlthough the physical circuit remains fixed, computationally we can think of this as repeated rewiring. Each effective circuit configuration participates in establishing subsequent circuit configurations, potentially billions of times during an inference.\n\nBut, computers have always operated at ir near the computational limits permitted by any given contemporary technology. What has changed is the degree and speed of the functional reconfiguration we permit. \n\nThe conceptual reconstruction of an inference is a computational problem many orders of magnitude larger than the original inference, which is already at the limit. \n\nDo you think there will be an solution in the form of a \"new curcuit\", as has been the neural-net curcuit itself. \n\nWhat do you think?",
+ "likes": 1,
+ "reposts": 0,
+ "comment_count": 2,
+ "comments": [
+  {
+   "comment_id": "7544210862224580608",
+   "author": {
+    "name": "Horace Chan",
+    "profile_url": "https://www.linkedin.com/in/horacechan/",
+    "headline": null
+   },
+   "is_author_reply": true,
+   "posted_at": "2026-12-31T01:20:34.214Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Just do experiment. Like cut out a part of the brain and see what changes. If you dissect enough AI, you will get another abstraction of statistical understanding of AI",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-31T02:46:39Z",
+ "source": "brightdata"
+}
