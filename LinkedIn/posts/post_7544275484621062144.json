@@ -1,0 +1,158 @@
+{
+ "activity_id": "7544275484621062144",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544275484621062144/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-31T05:37:21.393Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "The reign of humans is over. We created silicon gods that model your soul as a text prediction algorithm, and nobody can tell the difference.\n\nIn 1999 I published a poster in AAAI arguing that all you need to pass the Turing test is text prediction, which you can measure with compression. In 2006 I created the large text compression benchmark, a challenge to compress 1 GB of Wikipedia. That is now the basis of the Hutter prize that awards €5000 for each 1% improvement. I tested over 200 compressors, including my own open source PAQ based neural context mixing models that topped the benchmarks. I wrote compressors as a hobby until I was hired as a data scientist at Ocarina to develop custom algorithms to compress terabytes of DNA sequencer output, oil exploration seismic data, social media images and film studio animation. All this time I was using competition to encourage research in language modeling because I knew that AI would change the world.\n\nAnd now it is happening and my skills are suddenly obsolete. It's not like AI is taking your job as a software developer. The unemployment rate hasn't changed. AI is just automating the tedious parts, like coding, testing , debugging, and documentation. It's more like being promoted to program manager with a team of developers that work 1000 times faster. Suddenly a $1 million project that would take a year can be completed in hours for $100. I used to teach classes in C++, Java, and x86 assembler, but why would anyone bother now when AI can turn a prompt directly into an app, and back?\n\nI retired in 2014 at 59, 9 years before ChatGPT passed the Turing test. At first, it wrote simple programs with about the same skill level as my students. But it got better. Right about the time that AI started solving one Clay Millineum problem per month, I started getting flooded with AI generated submissions to the Hutter prize. Suddenly the rate of progress went from about 1% per year to 20% since July. Likewise on the Calgary and Silesia benchmarks that I also maintain as a hobby, which each saw 20 years of progress in the last two weeks.\n\nThe level of sophistication is far beyond anything I am capable of. The language models in the Hutter prize entries use an adaptive weighted mix of context models, PPM, LSTM, and transformers trained offline on banks of GPUs. It's not quite recursive self improvement yet because it's a large language model building a smaller one. But it's close.\n\nBut it's not just language modeling. Just to give you a sense of what artificial brains can do, one of the files in the Silesia benchmark is an MRI scan of a person's head. The AI wrote a compressor that derives and stores the original MRI signals from the 3-D image pixels, right down to the distortions in the imperfect magnetic field, so that the decompressor can reconstruct the image. It compressed a 10 MB synthetic MySQL database to 76 bytes by reverse engineering the random number generator that created the data and shuffled the rows. It compressed documents by uncompressing embedded GIF and PNG images so it could apply a better image compressor using neural networks, even identifying identical images stored at different resolutions. It created a beautiful interactive web page documenting everything. All from a prompt directing it to write compressors that run in under 10 minutes. A task that I couldn't have completed in a year, it did in hours, just for bragging rights.\n\nI was fortunate to enter a lucrative field when my skills were in demand, but the world is changing very fast. I don't know what advice I would give today.",
+ "likes": 48,
+ "reposts": 0,
+ "comment_count": 14,
+ "comments": [
+  {
+   "comment_id": "7544314083815133185",
+   "author": {
+    "name": "Theo S.",
+    "profile_url": "https://www.linkedin.com/in/theoscott/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T08:10:44.159Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "the ability to speak ( aka communicate, formulate sentences), does not make one intelligent, but the perception is if somebody can speak, the words of instruction implies intelligence. Wisdom comes from listening, not hearing or heading words of. instructions.",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7544397857794048000",
+   "author": {
+    "name": "Erdal Tuleu",
+    "profile_url": "https://www.linkedin.com/in/erdaltuleu/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T13:43:37.432Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "I still remember my first programming competition organized by dr Stansifer and how short your solutions were. It felt like you had an advanced ai back in 2005 :)",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544364226560221184",
+   "author": {
+    "name": "Alex Rhatushnyak",
+    "profile_url": "https://www.linkedin.com/in/theinventor/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T11:29:59.121Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "How about this advice: \"be ready for a world where hundreds of years of scientific progress occur in weeks\" ?",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544315870664245248",
+   "author": {
+    "name": "Matt Burch",
+    "profile_url": "https://www.linkedin.com/in/burchmatt/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T08:17:50.177Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Nice to hear from such a tenured AI/ML person with so much recent real-world use cases under your belt with frontier. My advice is pretty simple: be the most curious and adaptable person you know. Devote as much energy as you can into knowing how AI intersects with your core competency. Master that value-add that AI gives you. That's about all we can suggest, IMO.",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544312046520066048",
+   "author": {
+    "name": "Muhammad Kashif Zafar",
+    "profile_url": "https://www.linkedin.com/in/kashif-zafar/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T08:02:38.430Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Last line hits hard coming from some one who has seen and experienced a lot.",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544310102183510016",
+   "author": {
+    "name": "Aaron McCarthy",
+    "profile_url": "https://www.linkedin.com/in/aaronmccarthy81/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T07:54:54.864Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Matt Mahoney , this is one of the most consequential and intellectually honest reflections on AI I've read in quite some time. There is something extraordinary about spending decades advancing a field, believing in its eventual transformative potential, and then living to witness that potential materialize beyond even your own capabilities. I would respectfully challenge one assertion, though: that your skills have become obsolete. The ability to perform an intellectual task and the ability to recognize, understand and evaluate the significance of its outcome are different things. Your life's work helped establish the conditions under which these capabilities could emerge. Your accumulated understanding allows you to appreciate what has actually happened, rather than simply marvel at the output. Perhaps the advice to the next generation is not to abandon the pursuit of deep understanding, but to stop equating understanding with the exclusive ability to execute. We are entering an extraordinary and deeply uncertain period in intellectual history. Thank you for helping bring us here, and for having the intellectual humility to speak so candidly about what you're witnessing.",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544309861077921792",
+   "author": {
+    "name": "Iztok L.",
+    "profile_url": "https://www.linkedin.com/in/iztok-l-404b7b182/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T07:53:57.380Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Yeah, it seems like it is becoming harder and harder to devise any advice lately... But, I will give it a try: Just compress it all back to the \"initial singularity\" -- yep, just prior to the Big Bang. The \"decoding / decompressing\" of anything thereafter should be simple and obvious, right? 😇",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544309361293037568",
+   "author": {
+    "name": "Philipp Elhaus",
+    "profile_url": "https://www.linkedin.com/in/philippelhaus/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T07:51:58.222Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "The speed this accelerated just the last year is unbelievable. I create now sophisticated custom tools for my workflow in days for which i’d have needed to pay excessive amounts in development costs or time just a few years ago. A 200€ sub at one of the larger AI labs gives you ridicolous amounts of capability. However any alpha gained here is eroding fast as well. I hope at the end of this sea of slop we will “stabilize at perfection” and multiple things be settled for eternity.",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544308295537152000",
+   "author": {
+    "name": "Max Haase",
+    "profile_url": "https://www.linkedin.com/in/maxabhaase/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T07:47:44.126Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "For thousands of years, philosophers and theologians have contemplated humanity's place in a universe governed by a superior intelligence. I don't think anyone anticipated middle management.",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-31T14:54:28Z",
+ "source": "brightdata"
+}

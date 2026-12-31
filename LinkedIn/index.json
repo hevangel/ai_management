@@ -3,11 +3,38 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2026-12-31T02:47:00.149479+00:00",
-  "total_posts": 1137,
-  "total_comments": 621,
+  "generated_at": "2026-12-31T14:54:35.036405+00:00",
+  "total_posts": 1142,
+  "total_comments": 642,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7544288282734612480",
+      "file": "posts/post_7544288282734612480.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544288282734612480/",
+      "posted_at": "2026-12-31T06:28:12.701Z",
+      "title": "Pentium Pro is very hard to build, I spent all Tibo's reset tokens on building P…",
+      "likes": 0,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7544281983984721920",
+      "file": "posts/post_7544281983984721920.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544281983984721920/",
+      "posted_at": "2026-12-31T06:03:10.962Z",
+      "title": "Why after I asked AI to translate my webpage from English to Chinese (the prompt…",
+      "likes": 1,
+      "comment_count": 0
+    },
+    {
+      "activity_id": "7544275484621062144",
+      "file": "posts/post_7544275484621062144.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544275484621062144/",
+      "posted_at": "2026-12-31T05:37:21.393Z",
+      "title": "The reign of humans is over. We created silicon gods that model your soul as a t…",
+      "likes": 48,
+      "comment_count": 9
+    },
     {
       "activity_id": "7544153355259101184",
       "file": "posts/post_7544153355259101184.json",
@@ -36,6 +63,15 @@
       "comment_count": 1
     },
     {
+      "activity_id": "7544114442268139521",
+      "file": "posts/post_7544114442268139521.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544114442268139521/",
+      "posted_at": "2026-12-30T18:57:25.905Z",
+      "title": "\"It's my first PR in ThreadX, please let me know if I missed something.\" I wrote…",
+      "likes": 39,
+      "comment_count": 3
+    },
+    {
       "activity_id": "7544073238138732544",
       "file": "posts/post_7544073238138732544.json",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544073238138732544/",
@@ -52,6 +88,15 @@
       "title": "You were warned. Over and over. It might be too late. The AI companies are using…",
       "likes": 62,
       "comment_count": 10
+    },
+    {
+      "activity_id": "7544053607671828480",
+      "file": "posts/post_7544053607671828480.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544053607671828480/",
+      "posted_at": "2026-12-30T14:55:41.806Z",
+      "title": "I’m happy to share that I have not obtained any certificates this year.",
+      "likes": 244,
+      "comment_count": 9
     },
     {
       "activity_id": "7543923131602681856",

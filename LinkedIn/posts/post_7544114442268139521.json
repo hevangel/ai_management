@@ -1,0 +1,68 @@
+{
+ "activity_id": "7544114442268139521",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544114442268139521/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-30T18:57:25.905Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "\"It's my first PR in ThreadX, please let me know if I missed something.\"\n\nI wrote that in December 2025 in my first PR. Today I maintain the RISC-V ports of ThreadX, an RTOS running on 12 billion+ devices.\n\n2026 has been crazy for me. Most of it was open source:\n\n• ThreadX: that first PR added the 32-bit RISC-V port. 9 more got merged after it.\n• Atesor: I lead this one. It's an AI tool that ports Linux software to RISC-V. \n• seL4: I ported it to the Banana Pi BPI-F3. The chip manual gave two different addresses for the same UART. I had a hard time figuring that out.\n• Linux kernel: my first patch got in. It only removes one function call. Still counts.\n• Spike: found and fixed 4 bugs in the RISC-V simulator. \n• Talks & Papers: 2 papers accepted at RISC-V Summit Europe, and I gave my first international talk, on ThreadX, at OCX'27 Webinar Week.\n\nWhat I learned: you don't need to know everything before you start. Send the small fix. Ask what you missed.\n\nThanks to Bilal Zafar, my team at 10xEngineers, Frédéric Desbiens and everyone who was involved with me in projects.\n\nalso thanks to:\nEclipse Foundation, Eclipse ThreadX, RISC-V International, seL4 Foundation, Open Community Experience for reviewing, supporting and accepting my work. \n\nWhat was your first open source PR?\n\n#RISCV #OpenSource #Linux #EmbeddedSystems #RTOS",
+ "likes": 39,
+ "reposts": 0,
+ "comment_count": 4,
+ "comments": [
+  {
+   "comment_id": "7544116697675276290",
+   "author": {
+    "name": "Akif Ejaz",
+    "profile_url": "https://www.linkedin.com/in/akifejaz/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-30T19:06:23.636Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "My first ThreadX PR: https://github.com/eclipse-threadx/threadx/pull/490 Eclipse Atesor: https://eclipse.dev/atesor / My GitHub: https://github.com/akifejaz",
+   "likes": 0,
+   "replies": []
+  },
+  {
+   "comment_id": "7544204938625826817",
+   "author": {
+    "name": "Frédéric Desbiens",
+    "profile_url": "https://www.linkedin.com/in/fredericdesbiens/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T00:57:01.918Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "2026 has been great. 2027 will be even better. Thank you for your contributions, Akif !",
+   "likes": 1,
+   "replies": []
+  },
+  {
+   "comment_id": "7544362470300270592",
+   "author": {
+    "name": "Hamza Hayee",
+    "profile_url": "https://www.linkedin.com/in/hamzahayee/",
+    "headline": null
+   },
+   "is_author_reply": false,
+   "posted_at": "2026-12-31T11:23:00.396Z",
+   "posted_at_hint": null,
+   "posted_at_approx": false,
+   "text": "Amazing stuff",
+   "likes": 0,
+   "replies": []
+  }
+ ],
+ "scraped_at": "2026-12-31T14:54:28Z",
+ "source": "brightdata"
+}
