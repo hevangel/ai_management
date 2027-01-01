@@ -1,0 +1,22 @@
+{
+ "activity_id": "7544500173343965184",
+ "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544500173343965184/",
+ "author": {
+  "name": "Horace Chan",
+  "profile_url": "https://www.linkedin.com/in/horacechan",
+  "headline": "Expert in applying AI in verification"
+ },
+ "posted_at": "2026-12-31T20:30:11.359Z",
+ "posted_at_hint": null,
+ "posted_at_approx": false,
+ "post_type": "original",
+ "shared_article": null,
+ "reshared_post": null,
+ "text": "Xezim 2026 – What a journey! 🚀\n\nWhen I made the first commit in March, I never imagined how far Xezim would come in just nine months.\n\nWhat started as a personal project to build an open-source SystemVerilog simulator in Rust has grown into a mixed-language simulator supporting SystemVerilog, VHDL, UVM and real-world RISC-V designs.\n\nWhat surprised me most was the community.\n\n57 people opened 1,900 issues and submitted 1,185 pull requests. Behind those numbers are engineers who spent their time testing Xezim, finding bugs, sharing testcases and helping me make it better.\n\nA special thank you to Ganesh T S, Horace Chan, Thomas Burg and Chen Ben Haroosh for believing in Xezim early on, and to everyone who contributed along the way.\n\nThere were many late nights, difficult bugs and moments of frustration, but seeing people use Xezim in their own verification environments made it all worthwhile.\n\nWe ended the year with the release of Xezim 0.12.0, with 13,986 regression tests passing.\nThere is still so much to improve, and I'm excited to continue this journey in 2027.\n\nThank you for being part of it. Happy New Year! 🎉\n\n📖 I've attached the full 2026 Year in Review for those interested in the details.",
+ "likes": 7,
+ "reposts": 0,
+ "comment_count": 0,
+ "comments": [],
+ "scraped_at": "2027-01-01T02:45:01Z",
+ "source": "brightdata"
+}
