@@ -3,11 +3,20 @@
     "name": "Horace Chan",
     "url": "https://www.linkedin.com/in/horacechan"
   },
-  "generated_at": "2027-01-01T02:45:12.343165+00:00",
-  "total_posts": 1148,
+  "generated_at": "2027-01-02T02:46:02.635262+00:00",
+  "total_posts": 1149,
   "total_comments": 642,
   "total_replies": 387,
   "posts": [
+    {
+      "activity_id": "7544953872289677312",
+      "file": "posts/post_7544953872289677312.json",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544953872289677312/",
+      "posted_at": "2027-01-02T02:33:01.599Z",
+      "title": "Have the software/hardware developers survived the on slaughting of AI?",
+      "likes": 0,
+      "comment_count": 0
+    },
     {
       "activity_id": "7544573330184454144",
       "file": "posts/post_7544573330184454144.json",
